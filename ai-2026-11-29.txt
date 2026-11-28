@@ -1,5 +1,8 @@
 🤖 26년 11월 29일 일요일 AI 뉴스
 
+정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽
+https://www.aitimes.com/news/articleView.html?idxno=217901
+
 유발 하라리 "AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것"
 https://www.aitimes.com/news/articleView.html?idxno=217900
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217893
 
 사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도
 https://www.aitimes.com/news/articleView.html?idxno=217892
-
-앨리스 황 관련 중국 데이터센터서 블랙웰 확인…일련번호까지 추적
-https://www.aitimes.com/news/articleView.html?idxno=217891
