@@ -1,5 +1,11 @@
 🤖 26년 11월 29일 일요일 AI 뉴스
 
+벤지오 "AI 위험 행동 줄면 오히려 경계해야"...'배신적 전환' 경고
+https://www.aitimes.com/news/articleView.html?idxno=217913
+
+오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
+https://www.aitimes.com/news/articleView.html?idxno=217911
+
 'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
 https://www.aitimes.com/news/articleView.html?idxno=217910
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217904
 
 머스크 "구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심"
 https://www.aitimes.com/news/articleView.html?idxno=217903
-
-미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대
-https://www.aitimes.com/news/articleView.html?idxno=217902
-
-정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽
-https://www.aitimes.com/news/articleView.html?idxno=217901
