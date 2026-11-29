@@ -1,31 +1,31 @@
-🤖 26년 11월 23일 월요일 AI 뉴스
+🤖 26년 11월 30일 월요일 AI 뉴스
 
-AI 에이전트가 CPU 아키텍처 직접 설계…전력 효율 4.59배 주장
-https://www.aitimes.com/news/articleView.html?idxno=217705
+벤지오 "AI 위험 행동 줄면 오히려 경계해야"...'배신적 전환' 경고
+https://www.aitimes.com/news/articleView.html?idxno=217913
 
-뉴럴링크 뇌 칩 환자, 손가락 움직임 상상해 'GTA 6' 조작
-https://www.aitimes.com/news/articleView.html?idxno=217704
+오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
+https://www.aitimes.com/news/articleView.html?idxno=217911
 
-오픈AI 연구책임자 "AGI 달성까지 80% 진전…RSI는 25~50% 수준"
-https://www.aitimes.com/news/articleView.html?idxno=217703
+'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
+https://www.aitimes.com/news/articleView.html?idxno=217910
 
-"AI 컨텍스트 창만 키워선 오답 못 줄여"…정보 선별이 핵심
-https://www.aitimes.com/news/articleView.html?idxno=217701
+글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전
+https://www.aitimes.com/news/articleView.html?idxno=217909
 
-엔비디아, 차량에서 직접 추론하는 자율주행 모델 '알파마요 2 엣지' 공개
-https://www.aitimes.com/news/articleView.html?idxno=217700
+일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충
+https://www.aitimes.com/news/articleView.html?idxno=217908
 
-머스크, AI 업계 자금난 재차 경고..."2027년 수천억달러 추가 필요"
-https://www.aitimes.com/news/articleView.html?idxno=217699
+중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자
+https://www.aitimes.com/news/articleView.html?idxno=217907
 
-구글 AI 검색에 애플·레딧도 영향…검색 광고 수익성 저하
-https://www.aitimes.com/news/articleView.html?idxno=217698
+유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개
+https://www.aitimes.com/news/articleView.html?idxno=217906
 
-오픈AI 이사 "1년 내 AI 재앙 위험 4%→10% 수준"…개발 중단 촉구
-https://www.aitimes.com/news/articleView.html?idxno=217696
+앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
+https://www.aitimes.com/news/articleView.html?idxno=217905
 
-[게시판] AI 지팡이·노인용 로봇 등...LG CNS, 고교생 대상 AI 경연 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=217695
+텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가
+https://www.aitimes.com/news/articleView.html?idxno=217904
 
-'네온'이 3주 만에 '카본'을 추월한 이유…구글 "3개 세대 동시 개발"
-https://www.aitimes.com/news/articleView.html?idxno=217693
+머스크 "구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심"
+https://www.aitimes.com/news/articleView.html?idxno=217903
