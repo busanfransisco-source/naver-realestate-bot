@@ -1,8 +1,12 @@
 {
-  "updated_at_kst": "2026-11-29 12:07:53",
+  "updated_at_kst": "2026-11-29 12:20:43",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 11월 29일 일요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "작년 건설 매출 -7.3% 줄어 10년 새 최저…건협, 경영 분석 보고서",
+      "url": "https://n.news.naver.com/mnews/article/023/0004012313"
+    },
     {
       "title": "아파트에 멧돼지 출몰…강동 '숲세권'서 벌어진 일 [이송렬의 부동산한입]",
       "url": "https://n.news.naver.com/mnews/article/015/0005359412"
@@ -38,10 +42,6 @@
     {
       "title": "서울 신길음1구역, 지하철 연결 통로 설치 않기로… 339가구 주택 공급 탄력",
       "url": "https://n.news.naver.com/mnews/article/366/0001207992"
-    },
-    {
-      "title": "신길음1구역, '지하철 연결통로' 계획 없애고 339가구 공급 탄력",
-      "url": "https://n.news.naver.com/mnews/article/018/0006417024"
     }
   ]
 }
