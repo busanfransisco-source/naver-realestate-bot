@@ -1,5 +1,8 @@
 🤖 26년 11월 29일 일요일 AI 뉴스
 
+앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
+https://www.aitimes.com/news/articleView.html?idxno=217905
+
 미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대
 https://www.aitimes.com/news/articleView.html?idxno=217902
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217895
 
 바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감
 https://www.aitimes.com/news/articleView.html?idxno=217894
-
-프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상
-https://www.aitimes.com/news/articleView.html?idxno=217893
