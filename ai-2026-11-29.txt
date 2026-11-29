@@ -1,31 +1,31 @@
 🤖 26년 11월 29일 일요일 AI 뉴스
 
+'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
+https://www.aitimes.com/news/articleView.html?idxno=217910
+
+글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전
+https://www.aitimes.com/news/articleView.html?idxno=217909
+
+일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충
+https://www.aitimes.com/news/articleView.html?idxno=217908
+
+중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자
+https://www.aitimes.com/news/articleView.html?idxno=217907
+
+유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개
+https://www.aitimes.com/news/articleView.html?idxno=217906
+
 앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
 https://www.aitimes.com/news/articleView.html?idxno=217905
+
+텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가
+https://www.aitimes.com/news/articleView.html?idxno=217904
+
+머스크 "구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심"
+https://www.aitimes.com/news/articleView.html?idxno=217903
 
 미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대
 https://www.aitimes.com/news/articleView.html?idxno=217902
 
 정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽
 https://www.aitimes.com/news/articleView.html?idxno=217901
-
-유발 하라리 "AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것"
-https://www.aitimes.com/news/articleView.html?idxno=217900
-
-샤오펑 "휴머노이드 가격 전기차 수준"...자동차 기술로 양산·수익화
-https://www.aitimes.com/news/articleView.html?idxno=217899
-
-앤트로픽, 주가 11% 급등해 공모가 회복…12월 보호예수 해제가 변수
-https://www.aitimes.com/news/articleView.html?idxno=217898
-
-스페이스X 우주 데이터센터 100만기 승인에 과학계 반발
-https://www.aitimes.com/news/articleView.html?idxno=217897
-
-앤트로픽 전·현직 50여명 '수입 10% 기부' 서약…창업자 지분 80% 기부
-https://www.aitimes.com/news/articleView.html?idxno=217896
-
-[AI카툰] Bob, Senior IT guy - 밥, 휴먼러닝하기
-https://www.aitimes.com/news/articleView.html?idxno=217895
-
-바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감
-https://www.aitimes.com/news/articleView.html?idxno=217894
