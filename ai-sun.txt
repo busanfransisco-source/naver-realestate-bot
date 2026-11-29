@@ -1,5 +1,8 @@
 🤖 26년 11월 29일 일요일 AI 뉴스
 
+미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대
+https://www.aitimes.com/news/articleView.html?idxno=217902
+
 정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽
 https://www.aitimes.com/news/articleView.html?idxno=217901
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217894
 
 프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상
 https://www.aitimes.com/news/articleView.html?idxno=217893
-
-사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도
-https://www.aitimes.com/news/articleView.html?idxno=217892
