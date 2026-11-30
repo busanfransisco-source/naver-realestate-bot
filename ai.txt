@@ -1,5 +1,11 @@
 🤖 26년 12월 1일 화요일 AI 뉴스
 
+앤트로픽, AI 개발 &apos;14일 대기&apos; 도입...차세대 모델 학습 6주 연기
+https://www.aitimes.com/news/articleView.html?idxno=217958
+
+앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박
+https://www.aitimes.com/news/articleView.html?idxno=217957
+
 중국, 로켓용 방화복 입힌 로봇견…1000도 시험서 10분 작동
 https://www.aitimes.com/news/articleView.html?idxno=217956
 
@@ -9,7 +15,7 @@ https://www.aitimes.com/news/articleView.html?idxno=217954
 라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개
 https://www.aitimes.com/news/articleView.html?idxno=217953
 
-현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입
+현대차·기아 로봇 플랫폼 &apos;모베드&apos; 양산 1호 첫 인도...방사성폐기물 관리에 투입
 https://www.aitimes.com/news/articleView.html?idxno=217952
 
 AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다
@@ -18,14 +24,8 @@ https://www.aitimes.com/news/articleView.html?idxno=217951
 알리바바, 사진 한 장으로 탐험하는 월드 모델 ‘A봇-월드’ 공개
 https://www.aitimes.com/news/articleView.html?idxno=217950
 
-[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 '포스' 출시 등 단신
+[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 &apos;포스&apos; 출시 등 단신
 https://www.aitimes.com/news/articleView.html?idxno=217949
 
-소비자 AI 역량 첫 진단… '10명 중 7명 거래과정 문제 경험'
+소비자 AI 역량 첫 진단… &apos;10명 중 7명 거래과정 문제 경험&apos;
 https://www.aitimes.com/news/articleView.html?idxno=217948
-
-리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선
-https://www.aitimes.com/news/articleView.html?idxno=217947
-
-엔비디아 GPU 배분 기준은...고객 구성·자금력·데이터센터 구축 능력
-https://www.aitimes.com/news/articleView.html?idxno=217945
