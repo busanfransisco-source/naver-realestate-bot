@@ -1,31 +1,31 @@
-🤖 26년 11월 24일 화요일 AI 뉴스
+🤖 26년 12월 1일 화요일 AI 뉴스
 
-내년 정부 AI 예산 1.6배 확대…풀스택 AX 수출 추진
-https://www.aitimes.com/news/articleView.html?idxno=217751
+중국, 로켓용 방화복 입힌 로봇견…1000도 시험서 10분 작동
+https://www.aitimes.com/news/articleView.html?idxno=217956
 
-삼성SDS, 임원 인사 AX 진용 재편…부사장 4명·상무 6명 승진
-https://www.aitimes.com/news/articleView.html?idxno=217750
+구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호
+https://www.aitimes.com/news/articleView.html?idxno=217954
 
-젠슨 황 부활에 국내 AI 인프라 서비스 관련 주가도 반등
-https://www.aitimes.com/news/articleView.html?idxno=217749
+라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개
+https://www.aitimes.com/news/articleView.html?idxno=217953
 
-말레이시아, 미국 제재 기업 데이터센터 제한…싱가포르도 칩 우회 차단
-https://www.aitimes.com/news/articleView.html?idxno=217748
+현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입
+https://www.aitimes.com/news/articleView.html?idxno=217952
 
-고객 서비스 AI 기업 시에라, 17.5억달러 투자 유치…기업가치 두 배로
-https://www.aitimes.com/news/articleView.html?idxno=217747
+AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다
+https://www.aitimes.com/news/articleView.html?idxno=217951
 
-멤텐서·엔비디아, 기억 내장 AI ‘멤T-1.0 프로’ 공개…과거 대화 재입력 줄인다
-https://www.aitimes.com/news/articleView.html?idxno=217746
+알리바바, 사진 한 장으로 탐험하는 월드 모델 ‘A봇-월드’ 공개
+https://www.aitimes.com/news/articleView.html?idxno=217950
 
-[게시판] KT, 육군교육사령부와 AI 기반 지휘통제체계 고도화 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=217745
+[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 '포스' 출시 등 단신
+https://www.aitimes.com/news/articleView.html?idxno=217949
 
-[AI 모델 신작] 호요버스의 게임 AI·엔비디아의 확산언어모델 등 7종
-https://www.aitimes.com/news/articleView.html?idxno=217742
+소비자 AI 역량 첫 진단… '10명 중 7명 거래과정 문제 경험'
+https://www.aitimes.com/news/articleView.html?idxno=217948
 
-구글, AI 검색에 월렛·드라이브 연결…결제 내역·개인 문서까지 활용
-https://www.aitimes.com/news/articleView.html?idxno=217741
+리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선
+https://www.aitimes.com/news/articleView.html?idxno=217947
 
-미 2개 주, 그록의 아동 성착취물 생성 문제로 스페이스X 제소
-https://www.aitimes.com/news/articleView.html?idxno=217740
+엔비디아 GPU 배분 기준은...고객 구성·자금력·데이터센터 구축 능력
+https://www.aitimes.com/news/articleView.html?idxno=217945
