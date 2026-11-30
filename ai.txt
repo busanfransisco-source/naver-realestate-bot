@@ -1,31 +1,31 @@
 🤖 26년 11월 30일 월요일 AI 뉴스
 
+네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴
+https://www.aitimes.com/news/articleView.html?idxno=217937
+
+삼성전자, 사진 촬영 후 각도 바꾸는 AI 기능 개발
+https://www.aitimes.com/news/articleView.html?idxno=217935
+
 일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월
 https://www.aitimes.com/news/articleView.html?idxno=217933
 
 AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출
 https://www.aitimes.com/news/articleView.html?idxno=217931
 
+젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁
+https://www.aitimes.com/news/articleView.html?idxno=217930
+
+KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개
+https://www.aitimes.com/news/articleView.html?idxno=217929
+
+국토부, AI로 도시문제 해결할 인재 육성…4개 대학 선정
+https://www.aitimes.com/news/articleView.html?idxno=217928
+
+백악관 "AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사"
+https://www.aitimes.com/news/articleView.html?idxno=217927
+
 드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개
 https://www.aitimes.com/news/articleView.html?idxno=217926
 
 와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원
 https://www.aitimes.com/news/articleView.html?idxno=217924
-
-차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습
-https://www.aitimes.com/news/articleView.html?idxno=217921
-
-삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술
-https://www.aitimes.com/news/articleView.html?idxno=217915
-
-벤지오 "AI 위험 행동 줄면 오히려 경계해야"...'배신적 전환' 경고
-https://www.aitimes.com/news/articleView.html?idxno=217913
-
-[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁
-https://www.aitimes.com/news/articleView.html?idxno=217912
-
-오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
-https://www.aitimes.com/news/articleView.html?idxno=217911
-
-'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
-https://www.aitimes.com/news/articleView.html?idxno=217910
