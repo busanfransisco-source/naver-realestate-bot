@@ -1,31 +1,31 @@
 🤖 26년 12월 1일 화요일 AI 뉴스
 
+애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴
+https://www.aitimes.com/news/articleView.html?idxno=217984
+
+중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제
+https://www.aitimes.com/news/articleView.html?idxno=217982
+
+엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락
+https://www.aitimes.com/news/articleView.html?idxno=217980
+
+오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한
+https://www.aitimes.com/news/articleView.html?idxno=217979
+
 가온전선 미국 생산법인, 530억 규모 AIDC 배전케이블 계약 수주
 https://www.aitimes.com/news/articleView.html?idxno=217978
 
+아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전
+https://www.aitimes.com/news/articleView.html?idxno=217972
+
 삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권
 https://www.aitimes.com/news/articleView.html?idxno=217970
+
+스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합
+https://www.aitimes.com/news/articleView.html?idxno=217969
 
 엔비디아, 해외 AI 클라우드에 GPU 추적 의무화...준법감시 책임자 신설
 https://www.aitimes.com/news/articleView.html?idxno=217968
 
 AI 보안 솔루션 '안랩 AI 플러스' 출시...AI가 위협 분석·대응
 https://www.aitimes.com/news/articleView.html?idxno=217967
-
-한국딥러닝, 모듈형 문서 AI 통합 플랫폼 '딥 허브' 출시
-https://www.aitimes.com/news/articleView.html?idxno=217966
-
-앤트로픽, 미공개 '클로드' 암호 연구 공개..."실질적 위협 없어"
-https://www.aitimes.com/news/articleView.html?idxno=217963
-
-앤트로픽, 양자내성암호 취약점 발견...전문가 "당장 위협은 없어"
-https://www.aitimes.com/news/articleView.html?idxno=217961
-
-오픈AI "AI가 인간보다 얼마나 똑똑해질지 제한해야"...공동 기준 제안
-https://www.aitimes.com/news/articleView.html?idxno=217959
-
-앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기
-https://www.aitimes.com/news/articleView.html?idxno=217958
-
-앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박
-https://www.aitimes.com/news/articleView.html?idxno=217957
