@@ -1,31 +1,31 @@
-🤖 26년 11월 25일 수요일 AI 뉴스
+🤖 26년 12월 2일 수요일 AI 뉴스
 
-최첨단 AI, 글 하나만으로 작성자 실명까지 알아내…익명성 위협
-https://www.aitimes.com/news/articleView.html?idxno=217785
+노타, SBVA·SK네트웍스 등서 334억 투자 유치…"AI 추론 최적화 글로벌 확대"
+https://www.aitimes.com/news/articleView.html?idxno=218003
 
-로이터 "앨리스 황 관련 기업, 중국서 3억달러 규모 AI 장비 금융 거래 확인"
-https://www.aitimes.com/news/articleView.html?idxno=217784
+오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파
+https://www.aitimes.com/news/articleView.html?idxno=218001
 
-MS, 자체 강화학습 인프라 '로켓' 공개…"외부 모델 증류 없이 성능 향상"
-https://www.aitimes.com/news/articleView.html?idxno=217783
+'슬로파간다', 옥스퍼드 올해의 단어 선정..."AI로 만든 저품질 선전물"
+https://www.aitimes.com/news/articleView.html?idxno=217999
 
-음악 플랫폼 타이달, AI 생성곡 전면 금지…연말까지 2900만곡 삭제
-https://www.aitimes.com/news/articleView.html?idxno=217782
+크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립
+https://www.aitimes.com/news/articleView.html?idxno=217998
 
-[게시판] LGU+, AI 통화 앱 '익시오' 보이스피싱 기능 강화 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=217781
+EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진
+https://www.aitimes.com/news/articleView.html?idxno=217997
 
-브릴스, 디와이에이에 로봇 솔루션 공급...AI 고속 비전 로봇으로 공정 고도화
-https://www.aitimes.com/news/articleView.html?idxno=217780
+메타 '뮤즈', AI 쇼핑 실험서 한계 드러내...11차례 구매 난항
+https://www.aitimes.com/news/articleView.html?idxno=217996
 
-xAI 창립 멤버들, 미래 예측 AI 개발 나서…30년치 인터넷 활용
-https://www.aitimes.com/news/articleView.html?idxno=217779
+구글, 검색 기록 유지하면서 AI 학습 거부 가능
+https://www.aitimes.com/news/articleView.html?idxno=217995
 
-오픈AI, 기업용 AI 에이전트 정확도 높이는 데이터 도구 '아테나' 개발 중
-https://www.aitimes.com/news/articleView.html?idxno=217778
+사카나 AI CEO "파운데이션 모델, 사상 가장 빠른 가치 하락 자산"
+https://www.aitimes.com/news/articleView.html?idxno=217994
 
-정부, 공공 AI 상담 기준 마련…뉴욕선 같은 질문에도 다른 답변
-https://www.aitimes.com/news/articleView.html?idxno=217777
+딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대
+https://www.aitimes.com/news/articleView.html?idxno=217993
 
-네이버클라우드, 한수원·한전KDN과 원전 AX 체계 구축
-https://www.aitimes.com/news/articleView.html?idxno=217776
+LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개
+https://www.aitimes.com/news/articleView.html?idxno=217992
