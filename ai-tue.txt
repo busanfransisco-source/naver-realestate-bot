@@ -1,31 +1,31 @@
 🤖 26년 12월 1일 화요일 AI 뉴스
 
-수력발전 의존도 90% 키르기스스탄…저수지에 15MW 수상태양광 건설 추진
-https://www.aitimes.com/news/articleView.html?idxno=217985
+'슬로파간다', 옥스퍼드 올해의 단어 선정..."AI로 만든 저품질 선전물"
+https://www.aitimes.com/news/articleView.html?idxno=217999
 
-애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴
-https://www.aitimes.com/news/articleView.html?idxno=217984
+크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립
+https://www.aitimes.com/news/articleView.html?idxno=217998
 
-엔비디아, 황 CEO 복귀 후폭풍...이사진 교체·증원 검토
-https://www.aitimes.com/news/articleView.html?idxno=217983
+EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진
+https://www.aitimes.com/news/articleView.html?idxno=217997
 
-중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제
-https://www.aitimes.com/news/articleView.html?idxno=217982
+메타 '뮤즈', AI 쇼핑 실험서 한계 드러내...11차례 구매 난항
+https://www.aitimes.com/news/articleView.html?idxno=217996
 
-앤트로픽, 신약 개발 데이터 확보에 난항...바이오 기업들 제공 거부
-https://www.aitimes.com/news/articleView.html?idxno=217981
+구글, 검색 기록 유지하면서 AI 학습 거부 가능
+https://www.aitimes.com/news/articleView.html?idxno=217995
 
-엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락
-https://www.aitimes.com/news/articleView.html?idxno=217980
+사카나 AI CEO "파운데이션 모델, 역사상 가장 빠르게 가치 하락하는 자산"
+https://www.aitimes.com/news/articleView.html?idxno=217994
 
-오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한
-https://www.aitimes.com/news/articleView.html?idxno=217979
+딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대
+https://www.aitimes.com/news/articleView.html?idxno=217993
 
-가온전선 미국 생산법인, 530억 규모 AIDC 배전케이블 계약 수주
-https://www.aitimes.com/news/articleView.html?idxno=217978
+LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개
+https://www.aitimes.com/news/articleView.html?idxno=217992
 
-아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전
-https://www.aitimes.com/news/articleView.html?idxno=217972
+영국 총리 "AI 발전, 인간 통제 능력 앞지를 수도"...국제 공동 대응 추진
+https://www.aitimes.com/news/articleView.html?idxno=217990
 
-삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권
-https://www.aitimes.com/news/articleView.html?idxno=217970
+[게시판] 크루온에이아이, 모티프와 기업용 AI 사업화 협력 등 단신
+https://www.aitimes.com/news/articleView.html?idxno=217988
