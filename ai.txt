@@ -1,31 +1,31 @@
 🤖 26년 12월 2일 수요일 AI 뉴스
 
-노타, SBVA·SK네트웍스 등서 334억 투자 유치…"AI 추론 최적화 글로벌 확대"
-https://www.aitimes.com/news/articleView.html?idxno=218003
+'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
+https://www.aitimes.com/news/articleView.html?idxno=217910
 
-오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파
-https://www.aitimes.com/news/articleView.html?idxno=218001
+'GPT-6.2 아스트라', 218년 된 스케치북 작가 22분 만에 찾아
+https://www.aitimes.com/news/articleView.html?idxno=217862
 
-'슬로파간다', 옥스퍼드 올해의 단어 선정..."AI로 만든 저품질 선전물"
-https://www.aitimes.com/news/articleView.html?idxno=217999
+앤트로픽, 클로드로 누구나 PC 앱 제작·배포하도록 지원
+https://www.aitimes.com/news/articleView.html?idxno=217786
 
-크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립
-https://www.aitimes.com/news/articleView.html?idxno=217998
+'GPT-6 아스트라'로 양자 중력 이론 제안…'클로드'로 반박도 등장
+https://www.aitimes.com/news/articleView.html?idxno=217864
 
-EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진
-https://www.aitimes.com/news/articleView.html?idxno=217997
+앤트로픽, MCP 서버에 '스킬' 도입…에이전트에 업무 노하우 전달
+https://www.aitimes.com/news/articleView.html?idxno=217847
 
-메타 '뮤즈', AI 쇼핑 실험서 한계 드러내...11차례 구매 난항
-https://www.aitimes.com/news/articleView.html?idxno=217996
+앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
+https://www.aitimes.com/news/articleView.html?idxno=217905
 
-구글, 검색 기록 유지하면서 AI 학습 거부 가능
-https://www.aitimes.com/news/articleView.html?idxno=217995
+삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술
+https://www.aitimes.com/news/articleView.html?idxno=217915
 
-사카나 AI CEO "파운데이션 모델, 사상 가장 빠른 가치 하락 자산"
-https://www.aitimes.com/news/articleView.html?idxno=217994
+"피클 AI전화 거부 사태"...'모두의 AI' 전화 대행은 어디까지
+https://www.aitimes.com/news/articleView.html?idxno=217817
 
-딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대
-https://www.aitimes.com/news/articleView.html?idxno=217993
+"막을 테면 막아봐!"...AI 안경 부정행위 차단, 해커톤서 역부족 확인
+https://www.aitimes.com/news/articleView.html?idxno=217874
 
-LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개
-https://www.aitimes.com/news/articleView.html?idxno=217992
+오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
+https://www.aitimes.com/news/articleView.html?idxno=217911
