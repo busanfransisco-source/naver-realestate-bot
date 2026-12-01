@@ -1,10 +1,19 @@
 🤖 26년 12월 1일 화요일 AI 뉴스
 
+수력발전 의존도 90% 키르기스스탄…저수지에 15MW 수상태양광 건설 추진
+https://www.aitimes.com/news/articleView.html?idxno=217985
+
 애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴
 https://www.aitimes.com/news/articleView.html?idxno=217984
 
+엔비디아, 황 CEO 복귀 후폭풍...이사진 교체·증원 검토
+https://www.aitimes.com/news/articleView.html?idxno=217983
+
 중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제
 https://www.aitimes.com/news/articleView.html?idxno=217982
+
+앤트로픽, 신약 개발 데이터 확보에 난항...바이오 기업들 제공 거부
+https://www.aitimes.com/news/articleView.html?idxno=217981
 
 엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락
 https://www.aitimes.com/news/articleView.html?idxno=217980
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217972
 
 삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권
 https://www.aitimes.com/news/articleView.html?idxno=217970
-
-스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합
-https://www.aitimes.com/news/articleView.html?idxno=217969
-
-엔비디아, 해외 AI 클라우드에 GPU 추적 의무화...준법감시 책임자 신설
-https://www.aitimes.com/news/articleView.html?idxno=217968
-
-AI 보안 솔루션 '안랩 AI 플러스' 출시...AI가 위협 분석·대응
-https://www.aitimes.com/news/articleView.html?idxno=217967
