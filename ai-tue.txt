@@ -1,6 +1,12 @@
 🤖 26년 12월 1일 화요일 AI 뉴스
 
-앤트로픽, AI 개발 &apos;14일 대기&apos; 도입...차세대 모델 학습 6주 연기
+앤트로픽, 양자내성암호 취약점 발견...전문가 "당장 위협은 없어"
+https://www.aitimes.com/news/articleView.html?idxno=217961
+
+오픈AI "AI가 인간보다 얼마나 똑똑해질지 제한해야"...공동 기준 제안
+https://www.aitimes.com/news/articleView.html?idxno=217959
+
+앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기
 https://www.aitimes.com/news/articleView.html?idxno=217958
 
 앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박
@@ -15,7 +21,7 @@ https://www.aitimes.com/news/articleView.html?idxno=217954
 라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개
 https://www.aitimes.com/news/articleView.html?idxno=217953
 
-현대차·기아 로봇 플랫폼 &apos;모베드&apos; 양산 1호 첫 인도...방사성폐기물 관리에 투입
+현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입
 https://www.aitimes.com/news/articleView.html?idxno=217952
 
 AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217951
 
 알리바바, 사진 한 장으로 탐험하는 월드 모델 ‘A봇-월드’ 공개
 https://www.aitimes.com/news/articleView.html?idxno=217950
-
-[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 &apos;포스&apos; 출시 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=217949
-
-소비자 AI 역량 첫 진단… &apos;10명 중 7명 거래과정 문제 경험&apos;
-https://www.aitimes.com/news/articleView.html?idxno=217948
