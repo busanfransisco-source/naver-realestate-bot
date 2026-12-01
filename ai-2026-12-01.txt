@@ -1,5 +1,23 @@
 🤖 26년 12월 1일 화요일 AI 뉴스
 
+가온전선 미국 생산법인, 530억 규모 AIDC 배전케이블 계약 수주
+https://www.aitimes.com/news/articleView.html?idxno=217978
+
+삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권
+https://www.aitimes.com/news/articleView.html?idxno=217970
+
+엔비디아, 해외 AI 클라우드에 GPU 추적 의무화...준법감시 책임자 신설
+https://www.aitimes.com/news/articleView.html?idxno=217968
+
+AI 보안 솔루션 '안랩 AI 플러스' 출시...AI가 위협 분석·대응
+https://www.aitimes.com/news/articleView.html?idxno=217967
+
+한국딥러닝, 모듈형 문서 AI 통합 플랫폼 '딥 허브' 출시
+https://www.aitimes.com/news/articleView.html?idxno=217966
+
+앤트로픽, 미공개 '클로드' 암호 연구 공개..."실질적 위협 없어"
+https://www.aitimes.com/news/articleView.html?idxno=217963
+
 앤트로픽, 양자내성암호 취약점 발견...전문가 "당장 위협은 없어"
 https://www.aitimes.com/news/articleView.html?idxno=217961
 
@@ -11,21 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217958
 
 앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박
 https://www.aitimes.com/news/articleView.html?idxno=217957
-
-중국, 로켓용 방화복 입힌 로봇견…1000도 시험서 10분 작동
-https://www.aitimes.com/news/articleView.html?idxno=217956
-
-구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호
-https://www.aitimes.com/news/articleView.html?idxno=217954
-
-라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개
-https://www.aitimes.com/news/articleView.html?idxno=217953
-
-현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입
-https://www.aitimes.com/news/articleView.html?idxno=217952
-
-AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다
-https://www.aitimes.com/news/articleView.html?idxno=217951
-
-알리바바, 사진 한 장으로 탐험하는 월드 모델 ‘A봇-월드’ 공개
-https://www.aitimes.com/news/articleView.html?idxno=217950
