@@ -1,31 +1,31 @@
 🤖 26년 12월 2일 수요일 AI 뉴스
 
-AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출
-https://www.aitimes.com/news/articleView.html?idxno=218023
+AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
+https://www.aitimes.com/news/articleView.html?idxno=218041
 
-엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시
-https://www.aitimes.com/news/articleView.html?idxno=218018
+오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과
+https://www.aitimes.com/news/articleView.html?idxno=218040
 
-엔비디아, 경쟁사 세레브라스와 손잡고 AI 추론 가속
-https://www.aitimes.com/news/articleView.html?idxno=218017
+QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수
+https://www.aitimes.com/news/articleView.html?idxno=218038
 
-엔비디아, 스페이스X와 우주 데이터센터용 슈퍼컴퓨터 공개
-https://www.aitimes.com/news/articleView.html?idxno=218016
+메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문
+https://www.aitimes.com/news/articleView.html?idxno=218037
 
-앤트로픽, 상장 첫날 시초가 장중 돌파...나스닥100 편입 전망
-https://www.aitimes.com/news/articleView.html?idxno=218015
+오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가
+https://www.aitimes.com/news/articleView.html?idxno=218036
 
-아마존, 1.1조 매개변수 '에르고' 공개..."오픈모델 코딩 1~2위"
-https://www.aitimes.com/news/articleView.html?idxno=218011
+엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합
+https://www.aitimes.com/news/articleView.html?idxno=218034
 
-S2W, 싱가포르 정부기관과 3년 재계약…수사 AI 에이전트 추가
-https://www.aitimes.com/news/articleView.html?idxno=218009
+AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장
+https://www.aitimes.com/news/articleView.html?idxno=218033
 
-트럼프, 인텔 이어 엔비디아 지분도 인수 검토
-https://www.aitimes.com/news/articleView.html?idxno=218008
+미국 8개 주 학부모, 구글에 집단소송..."학교 AI 도입 강제"
+https://www.aitimes.com/news/articleView.html?idxno=218032
 
-젠슨 황, 미 의회서 기밀 유출 의혹 부인...트럼프도 옹호
-https://www.aitimes.com/news/articleView.html?idxno=218007
+앤트로픽, 애플워치용 '클로드' 출시...오픈AI보다 앞서
+https://www.aitimes.com/news/articleView.html?idxno=218031
 
-국가AI전략위 '글로벌 AI 협력 TF' 출범..."AI 시그니처 사업 발굴 추진"
-https://www.aitimes.com/news/articleView.html?idxno=218004
+구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개
+https://www.aitimes.com/news/articleView.html?idxno=218029
