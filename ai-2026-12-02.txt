@@ -1,5 +1,17 @@
 🤖 26년 12월 2일 수요일 AI 뉴스
 
+앤트로픽, 상장 첫날 시초가 장중 돌파...나스닥100 편입 전망
+https://www.aitimes.com/news/articleView.html?idxno=218015
+
+S2W, 싱가포르 정부기관과 3년 재계약…수사 AI 에이전트 추가
+https://www.aitimes.com/news/articleView.html?idxno=218009
+
+트럼프, 인텔 이어 엔비디아 지분도 인수 검토
+https://www.aitimes.com/news/articleView.html?idxno=218008
+
+젠슨 황, 미 의회서 기밀 유출 의혹 부인...트럼프도 옹호
+https://www.aitimes.com/news/articleView.html?idxno=218007
+
 국가AI전략위 '글로벌 AI 협력 TF' 출범..."AI 시그니처 사업 발굴 추진"
 https://www.aitimes.com/news/articleView.html?idxno=218004
 
@@ -17,15 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217998
 
 EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진
 https://www.aitimes.com/news/articleView.html?idxno=217997
-
-메타 '뮤즈', AI 쇼핑 실험서 한계 드러내...11차례 구매 난항
-https://www.aitimes.com/news/articleView.html?idxno=217996
-
-구글, 검색 기록 유지하면서 AI 학습 거부 가능
-https://www.aitimes.com/news/articleView.html?idxno=217995
-
-사카나 AI CEO "파운데이션 모델, 사상 가장 빠른 가치 하락 자산"
-https://www.aitimes.com/news/articleView.html?idxno=217994
-
-딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대
-https://www.aitimes.com/news/articleView.html?idxno=217993
