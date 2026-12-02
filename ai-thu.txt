@@ -1,31 +1,31 @@
-🤖 26년 11월 26일 목요일 AI 뉴스
+🤖 26년 12월 3일 목요일 AI 뉴스
 
-오픈AI 노엄 브라운 "AI 재귀적 자기개선, 인류 기술 진화와 같은 원리"
-https://www.aitimes.com/news/articleView.html?idxno=217835
+AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷
+https://www.aitimes.com/news/articleView.html?idxno=218042
 
-AI가 작성한 코드, 같은 AI가 검토...개발 조직 절반 가까이 활용
-https://www.aitimes.com/news/articleView.html?idxno=217834
+AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
+https://www.aitimes.com/news/articleView.html?idxno=218041
 
-뉴욕주, 어린이용 AI 챗봇 장난감 제조·판매 5년간 금지
-https://www.aitimes.com/news/articleView.html?idxno=217833
+오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과
+https://www.aitimes.com/news/articleView.html?idxno=218040
 
-아마존·메타, AI 에이전트 '뮤즈' 접근 차단 해제 협상
-https://www.aitimes.com/news/articleView.html?idxno=217831
+GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파
+https://www.aitimes.com/news/articleView.html?idxno=218039
 
-오픈AI, 기업 데이터 보호 강화한 '프라이빗 추론' 테스트
-https://www.aitimes.com/news/articleView.html?idxno=217828
+QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수
+https://www.aitimes.com/news/articleView.html?idxno=218038
 
-[게시판] 인핸스, 국방정보본부 'AI 민간자문기업' 위촉 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=217827
+메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문
+https://www.aitimes.com/news/articleView.html?idxno=218037
 
-코그니션, 코딩 모델 'SWE-2.1' 출시…장기 작업·사이버 보안 성능 강화
-https://www.aitimes.com/news/articleView.html?idxno=217826
+오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가
+https://www.aitimes.com/news/articleView.html?idxno=218036
 
-구글, 맞춤형 AI TV 채널 구상…사용자가 영상 속 주인공
-https://www.aitimes.com/news/articleView.html?idxno=217825
+엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합
+https://www.aitimes.com/news/articleView.html?idxno=218034
 
-아모데이 "인간 통제권 AI에 넘긴다는 주장 터무니없어"…경쟁사도 비판
-https://www.aitimes.com/news/articleView.html?idxno=217824
+AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장
+https://www.aitimes.com/news/articleView.html?idxno=218033
 
-구글, 외부 AI 에이전트에 지메일·드라이브 이용료 부과
-https://www.aitimes.com/news/articleView.html?idxno=217820
+미국 8개 주 학부모, 구글에 집단소송..."학교 AI 도입 강제"
+https://www.aitimes.com/news/articleView.html?idxno=218032

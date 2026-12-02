@@ -1,0 +1,31 @@
+🤖 26년 12월 3일 목요일 AI 뉴스
+
+AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷
+https://www.aitimes.com/news/articleView.html?idxno=218042
+
+AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
+https://www.aitimes.com/news/articleView.html?idxno=218041
+
+오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과
+https://www.aitimes.com/news/articleView.html?idxno=218040
+
+GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파
+https://www.aitimes.com/news/articleView.html?idxno=218039
+
+QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수
+https://www.aitimes.com/news/articleView.html?idxno=218038
+
+메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문
+https://www.aitimes.com/news/articleView.html?idxno=218037
+
+오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가
+https://www.aitimes.com/news/articleView.html?idxno=218036
+
+엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합
+https://www.aitimes.com/news/articleView.html?idxno=218034
+
+AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장
+https://www.aitimes.com/news/articleView.html?idxno=218033
+
+미국 8개 주 학부모, 구글에 집단소송..."학교 AI 도입 강제"
+https://www.aitimes.com/news/articleView.html?idxno=218032

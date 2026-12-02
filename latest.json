@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-02 23:53:24",
+  "updated_at_kst": "2026-12-03 00:20:24",
   "source": "https://news.naver.com/breakingnews/section/101/260",
-  "headline": "26년 12월 2일 수요일 부동산 주요뉴스",
+  "headline": "26년 12월 3일 목요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "정부가 도심 아파트 사들여…무주택자에 최장 20년 임대",
+      "url": "https://n.news.naver.com/mnews/article/025/0003569708"
+    },
+    {
+      "title": "정지선 셰프가 등촌동 113억 건물을 샀다?…어떤 건물인지 보니",
+      "url": "https://n.news.naver.com/mnews/article/003/0014360125"
+    },
     {
       "title": "실거주 1주택 종부세 공제 14억…개정안 국회 통과",
       "url": "https://n.news.naver.com/mnews/article/031/0001080659"
@@ -34,14 +42,6 @@
     {
       "title": "‘송도 대광로제비앙 모아엘가’ 본격 분양",
       "url": "https://n.news.naver.com/mnews/article/020/0003766978"
-    },
-    {
-      "title": "IPARK현산, 용산 정비사업 2곳 입찰…한강변 '아이파크 주거벨트' 추진",
-      "url": "https://n.news.naver.com/mnews/article/003/0014359941"
-    },
-    {
-      "title": "GTX 3개 노선 동시다발 구축…공사비 증가 따른 재원 조달 관건",
-      "url": "https://n.news.naver.com/mnews/article/011/0004688764"
     }
   ]
 }
