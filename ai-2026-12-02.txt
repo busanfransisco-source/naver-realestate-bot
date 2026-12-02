@@ -1,5 +1,8 @@
 🤖 26년 12월 2일 수요일 AI 뉴스
 
+국가AI전략위 '글로벌 AI 협력 TF' 출범..."AI 시그니처 사업 발굴 추진"
+https://www.aitimes.com/news/articleView.html?idxno=218004
+
 노타, SBVA·SK네트웍스 등서 334억 투자 유치…"AI 추론 최적화 글로벌 확대"
 https://www.aitimes.com/news/articleView.html?idxno=218003
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=217994
 
 딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대
 https://www.aitimes.com/news/articleView.html?idxno=217993
-
-LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개
-https://www.aitimes.com/news/articleView.html?idxno=217992
