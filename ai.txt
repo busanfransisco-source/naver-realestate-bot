@@ -1,7 +1,22 @@
 🤖 26년 12월 2일 수요일 AI 뉴스
 
+AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출
+https://www.aitimes.com/news/articleView.html?idxno=218023
+
+엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시
+https://www.aitimes.com/news/articleView.html?idxno=218018
+
+엔비디아, 경쟁사 세레브라스와 손잡고 AI 추론 가속
+https://www.aitimes.com/news/articleView.html?idxno=218017
+
+엔비디아, 스페이스X와 우주 데이터센터용 슈퍼컴퓨터 공개
+https://www.aitimes.com/news/articleView.html?idxno=218016
+
 앤트로픽, 상장 첫날 시초가 장중 돌파...나스닥100 편입 전망
 https://www.aitimes.com/news/articleView.html?idxno=218015
+
+아마존, 1.1조 매개변수 '에르고' 공개..."오픈모델 코딩 1~2위"
+https://www.aitimes.com/news/articleView.html?idxno=218011
 
 S2W, 싱가포르 정부기관과 3년 재계약…수사 AI 에이전트 추가
 https://www.aitimes.com/news/articleView.html?idxno=218009
@@ -14,18 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218007
 
 국가AI전략위 '글로벌 AI 협력 TF' 출범..."AI 시그니처 사업 발굴 추진"
 https://www.aitimes.com/news/articleView.html?idxno=218004
-
-노타, SBVA·SK네트웍스 등서 334억 투자 유치…"AI 추론 최적화 글로벌 확대"
-https://www.aitimes.com/news/articleView.html?idxno=218003
-
-오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파
-https://www.aitimes.com/news/articleView.html?idxno=218001
-
-'슬로파간다', 옥스퍼드 올해의 단어 선정..."AI로 만든 저품질 선전물"
-https://www.aitimes.com/news/articleView.html?idxno=217999
-
-크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립
-https://www.aitimes.com/news/articleView.html?idxno=217998
-
-EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진
-https://www.aitimes.com/news/articleView.html?idxno=217997
