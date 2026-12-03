@@ -1,31 +1,31 @@
 🤖 26년 12월 3일 목요일 AI 뉴스
 
+바이트댄스, 영상 생성 AI를 VR로 확대...새 헤드셋 출시
+https://www.aitimes.com/news/articleView.html?idxno=218080
+
+알리바바, 대화 중에도 업무 수행하는 전이중 음성 AI 공개
+https://www.aitimes.com/news/articleView.html?idxno=218079
+
+"AI 안전 명분으로 개발 경쟁 가속"...앤트로픽에 잇따르는 비판
+https://www.aitimes.com/news/articleView.html?idxno=218078
+
+타이니 창업자 "소프트웨어 산업은 끝났다"...AI에 무너지는 구독 모델
+https://www.aitimes.com/news/articleView.html?idxno=218076
+
+경북대 AICOSS, 산학협력 5년의 성과…"학생·기업 협력 산업현장 해법 선도"
+https://www.aitimes.com/news/articleView.html?idxno=218074
+
+이란의 AI 데이터센터 공격 위협에 일부 미국인 호응..."여기도 있다"
+https://www.aitimes.com/news/articleView.html?idxno=218073
+
+메타 AI 영상 제작 솔루션 '드림 렌더', 국내 시장 본격 진출
+https://www.aitimes.com/news/articleView.html?idxno=218072
+
+오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모
+https://www.aitimes.com/news/articleView.html?idxno=218070
+
+정부·LG전자, 로봇 데이터팩토리 개소…AI 학습 데이터 병목 해소
+https://www.aitimes.com/news/articleView.html?idxno=218069
+
 영국 의회, 스마트 안경 사용 금지...AI 웨어러블 규제 잇따라
 https://www.aitimes.com/news/articleView.html?idxno=218068
-
-KT, 오픈라우터 입점 한 달 AI 토큰 5000억개 처리...'젬마 4' 처리는 전체 20%
-https://www.aitimes.com/news/articleView.html?idxno=218067
-
-AWS, '클로드' 온프레미스로 첫 제공...오픈AI와도 협력 확대
-https://www.aitimes.com/news/articleView.html?idxno=218062
-
-영국 옥상 태양광 설치 27만건 돌파…내년 신축 주택 설치 기준 강화
-https://www.aitimes.com/news/articleView.html?idxno=218061
-
-구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1
-https://www.aitimes.com/news/articleView.html?idxno=218059
-
-오픈AI, 챗GPT 유료 사용자 1억명 돌파...'닷츠'로 소비자 매출 확대
-https://www.aitimes.com/news/articleView.html?idxno=218058
-
-과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입
-https://www.aitimes.com/news/articleView.html?idxno=218055
-
-콜롬비아 태양광발전소에 '폭탄 테러'…한 달 새 3곳 피습·직원 납치까지
-https://www.aitimes.com/news/articleView.html?idxno=218052
-
-오픈AI '닷츠', 올리브영·무신사 등 국내 8개사 연동...플러스 요금제 확대
-https://www.aitimes.com/news/articleView.html?idxno=218051
-
-젠슨 황, 엔비디아 칩 중국 유출 인정...핵심 질문엔 '모르쇠'
-https://www.aitimes.com/news/articleView.html?idxno=218050
