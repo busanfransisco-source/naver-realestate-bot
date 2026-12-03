@@ -1,8 +1,20 @@
 {
-  "updated_at_kst": "2026-12-04 06:04:17",
+  "updated_at_kst": "2026-12-04 06:13:40",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 4일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "[오늘 부동산] 강남발 내림세 번졌다…서울 아파트값 94주간 상승세 ‘스톱’",
+      "url": "https://n.news.naver.com/mnews/article/119/0003162738"
+    },
+    {
+      "title": "서울 아파트값 역대 최장 상승세 끝…강남서 한강벨트까지 번진 집값 조정[집슐랭]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004689287"
+    },
+    {
+      "title": "아파트 거래절벽에 재개발까지 연쇄 충격…입주권 프리미엄 수억 원 하락",
+      "url": "https://n.news.naver.com/mnews/article/011/0004689286"
+    },
     {
       "title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 상가, 22일 총회서 통합 공식화",
       "url": "https://n.news.naver.com/mnews/article/366/0001209327"
@@ -30,18 +42,6 @@
     {
       "title": "국토부, 항공운임 총액표시제 위반 15개 항공사 과태료",
       "url": "https://n.news.naver.com/mnews/article/003/0014362988"
-    },
-    {
-      "title": "\"전세도 월세도 없다\"…노도강으로 번진 월세 300만원 시대",
-      "url": "https://n.news.naver.com/mnews/article/003/0014362977"
-    },
-    {
-      "title": "세금·금리에 꺾인 서울 집값…하락장 시작됐나",
-      "url": "https://n.news.naver.com/mnews/article/003/0014362965"
-    },
-    {
-      "title": "항공권 검색 땐 없던 수수료…가격 표시 어긴 15곳 모두 외국 항공사",
-      "url": "https://n.news.naver.com/mnews/article/277/0005851820"
     }
   ]
 }
