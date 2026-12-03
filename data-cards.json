@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtKst": "2026-12-03T07:40:15.153209+09:00",
+  "generatedAtKst": "2026-12-03T10:59:08.651321+09:00",
   "powerExcluded": true,
   "cards": {
     "seoulcommerce": {
@@ -29,8 +29,8 @@
       "sourceDate": "2026-12-01",
       "sourceWindow": "2026-12-01",
       "expiresAtKst": "2026-12-05T09:00:00+09:00",
-      "checkedAtKst": "2026-12-03T07:40:14.994136+09:00",
-      "collectedAtKst": "2026-12-03T07:40:14.994136+09:00",
+      "checkedAtKst": "2026-12-03T10:59:08.651321+09:00",
+      "collectedAtKst": "2026-12-03T10:59:08.651321+09:00",
       "refreshStatus": "collected",
       "failureReason": null
     }

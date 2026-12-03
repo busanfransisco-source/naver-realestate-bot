@@ -1,5 +1,14 @@
 🤖 26년 12월 3일 목요일 AI 뉴스
 
+엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호
+https://www.aitimes.com/news/articleView.html?idxno=218045
+
+젠슨 황, GTC 깜짝 등장에 관객 환호..."2주간 엔비디아가 그리웠다"
+https://www.aitimes.com/news/articleView.html?idxno=218044
+
+'투자의 전설' 워렌 버핏 별세...AI 잠재력·위험 경고 재조명
+https://www.aitimes.com/news/articleView.html?idxno=218043
+
 AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷
 https://www.aitimes.com/news/articleView.html?idxno=218042
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218037
 
 오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가
 https://www.aitimes.com/news/articleView.html?idxno=218036
-
-엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합
-https://www.aitimes.com/news/articleView.html?idxno=218034
-
-AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장
-https://www.aitimes.com/news/articleView.html?idxno=218033
-
-미국 8개 주 학부모, 구글에 집단소송..."학교 AI 도입 강제"
-https://www.aitimes.com/news/articleView.html?idxno=218032

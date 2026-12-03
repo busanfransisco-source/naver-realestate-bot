@@ -1,31 +1,31 @@
 🤖 26년 12월 3일 목요일 AI 뉴스
 
-'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
-https://www.aitimes.com/news/articleView.html?idxno=217910
+엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호
+https://www.aitimes.com/news/articleView.html?idxno=218045
 
-'GPT-6.2 아스트라', 218년 된 스케치북 작가 22분 만에 찾아
-https://www.aitimes.com/news/articleView.html?idxno=217862
+젠슨 황, GTC 깜짝 등장에 관객 환호..."2주간 엔비디아가 그리웠다"
+https://www.aitimes.com/news/articleView.html?idxno=218044
 
-'GPT-6 아스트라'로 양자 중력 이론 제안…'클로드'로 반박도 등장
-https://www.aitimes.com/news/articleView.html?idxno=217864
+'투자의 전설' 워렌 버핏 별세...AI 잠재력·위험 경고 재조명
+https://www.aitimes.com/news/articleView.html?idxno=218043
 
-'모두의 AI' 15일 출시..."해외 유료 AI 성능 90%, 추론은 아직"
-https://www.aitimes.com/news/articleView.html?idxno=217986
+AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷
+https://www.aitimes.com/news/articleView.html?idxno=218042
 
-앤트로픽, MCP 서버에 '스킬' 도입…에이전트에 업무 노하우 전달
-https://www.aitimes.com/news/articleView.html?idxno=217847
+AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
+https://www.aitimes.com/news/articleView.html?idxno=218041
 
-삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권
-https://www.aitimes.com/news/articleView.html?idxno=217970
+오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과
+https://www.aitimes.com/news/articleView.html?idxno=218040
 
-앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
-https://www.aitimes.com/news/articleView.html?idxno=217905
+GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파
+https://www.aitimes.com/news/articleView.html?idxno=218039
 
-삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술
-https://www.aitimes.com/news/articleView.html?idxno=217915
+QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수
+https://www.aitimes.com/news/articleView.html?idxno=218038
 
-"피클 AI전화 거부 사태"...'모두의 AI' 전화 대행은 어디까지
-https://www.aitimes.com/news/articleView.html?idxno=217817
+메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문
+https://www.aitimes.com/news/articleView.html?idxno=218037
 
-엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락
-https://www.aitimes.com/news/articleView.html?idxno=217980
+오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가
+https://www.aitimes.com/news/articleView.html?idxno=218036
