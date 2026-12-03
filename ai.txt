@@ -9,8 +9,14 @@ https://www.aitimes.com/news/articleView.html?idxno=218079
 "AI 안전 명분으로 개발 경쟁 가속"...앤트로픽에 잇따르는 비판
 https://www.aitimes.com/news/articleView.html?idxno=218078
 
+엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배
+https://www.aitimes.com/news/articleView.html?idxno=218077
+
 타이니 창업자 "소프트웨어 산업은 끝났다"...AI에 무너지는 구독 모델
 https://www.aitimes.com/news/articleView.html?idxno=218076
+
+AI, 살아 있는 쥐의 뇌 활동 관찰...3일 만에 행동 예측 모델 구축
+https://www.aitimes.com/news/articleView.html?idxno=218075
 
 경북대 AICOSS, 산학협력 5년의 성과…"학생·기업 협력 산업현장 해법 선도"
 https://www.aitimes.com/news/articleView.html?idxno=218074
@@ -21,11 +27,5 @@ https://www.aitimes.com/news/articleView.html?idxno=218073
 메타 AI 영상 제작 솔루션 '드림 렌더', 국내 시장 본격 진출
 https://www.aitimes.com/news/articleView.html?idxno=218072
 
-오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모
-https://www.aitimes.com/news/articleView.html?idxno=218070
-
-정부·LG전자, 로봇 데이터팩토리 개소…AI 학습 데이터 병목 해소
-https://www.aitimes.com/news/articleView.html?idxno=218069
-
-영국 의회, 스마트 안경 사용 금지...AI 웨어러블 규제 잇따라
-https://www.aitimes.com/news/articleView.html?idxno=218068
+사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개
+https://www.aitimes.com/news/articleView.html?idxno=218071
