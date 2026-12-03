@@ -1,31 +1,31 @@
-🤖 26년 11월 27일 금요일 AI 뉴스
+🤖 26년 12월 4일 금요일 AI 뉴스
 
-AI 기반 해킹 확산에 올해 개인정보유출 신고 전년 2배 훌쩍
-https://www.aitimes.com/news/articleView.html?idxno=217882
+바이트댄스, 영상 생성 AI를 VR로 확대...새 헤드셋 출시
+https://www.aitimes.com/news/articleView.html?idxno=218080
 
-무디스 "젠슨 황 복귀로 엔비디아 불확실성 완화"…신용등급 유지
-https://www.aitimes.com/news/articleView.html?idxno=217878
+알리바바, 대화 중에도 업무 수행하는 전이중 음성 AI 공개
+https://www.aitimes.com/news/articleView.html?idxno=218079
 
-뉴럴링크, 미 최초 BCI 핵심 임상시험 승인…상용화 검증 돌입
-https://www.aitimes.com/news/articleView.html?idxno=217875
+"AI 안전 명분으로 개발 경쟁 가속"...앤트로픽에 잇따르는 비판
+https://www.aitimes.com/news/articleView.html?idxno=218078
 
-"막을 테면 막아봐!"...AI 안경 부정행위 차단, 해커톤서 역부족 확인
-https://www.aitimes.com/news/articleView.html?idxno=217874
+엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배
+https://www.aitimes.com/news/articleView.html?idxno=218077
 
-래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시
-https://www.aitimes.com/news/articleView.html?idxno=217872
+타이니 창업자 "소프트웨어 산업은 끝났다"...AI에 무너지는 구독 모델
+https://www.aitimes.com/news/articleView.html?idxno=218076
 
-EU, AI·양자컴퓨팅 육성에 최대 73조원 '기술 주권 펀드' 추진
-https://www.aitimes.com/news/articleView.html?idxno=217871
+AI, 살아 있는 쥐의 뇌 활동 관찰...3일 만에 행동 예측 모델 구축
+https://www.aitimes.com/news/articleView.html?idxno=218075
 
-애플, 미니맥스 AI 동반자 '토키' 앱스토어에서 삭제…아동 안전 논란
-https://www.aitimes.com/news/articleView.html?idxno=217870
+경북대 AICOSS, 산학협력 5년의 성과…"학생·기업 협력 산업현장 해법 선도"
+https://www.aitimes.com/news/articleView.html?idxno=218074
 
-중국 기업, 미국 법인 통해 엔비디아 첨단 AI 칩 확보…또 다른 규제 허점
-https://www.aitimes.com/news/articleView.html?idxno=217869
+이란의 AI 데이터센터 공격 위협에 일부 미국인 호응..."여기도 있다"
+https://www.aitimes.com/news/articleView.html?idxno=218073
 
-브이엠에스 솔루션스, AI·디지털 트윈 기반 생산계획 최적화 기술 공개
-https://www.aitimes.com/news/articleView.html?idxno=217868
+메타 AI 영상 제작 솔루션 '드림 렌더', 국내 시장 본격 진출
+https://www.aitimes.com/news/articleView.html?idxno=218072
 
-구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장
-https://www.aitimes.com/news/articleView.html?idxno=217867
+사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개
+https://www.aitimes.com/news/articleView.html?idxno=218071
