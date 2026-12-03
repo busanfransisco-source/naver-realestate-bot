@@ -1,8 +1,20 @@
 {
-  "updated_at_kst": "2026-12-04 05:21:17",
+  "updated_at_kst": "2026-12-04 05:35:45",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 4일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "거주 기간 짧은 집주인, 내후년부터 양도세 부담 급증",
+      "url": "https://n.news.naver.com/mnews/article/417/0001166698"
+    },
+    {
+      "title": "[오늘의 주요일정]국토교통부(12월4일 금요일)",
+      "url": "https://n.news.naver.com/mnews/article/003/0014362948"
+    },
+    {
+      "title": "한국도로공사, 자율주행 트럭 노선 확대 검토…화물차 사고 줄인다",
+      "url": "https://n.news.naver.com/mnews/article/421/0009326298"
+    },
     {
       "title": "강북까지 관망세 확산…\"기존 집도 안 팔려\" 갈아타기 막혔다",
       "url": "https://n.news.naver.com/mnews/article/421/0009326287"
@@ -30,18 +42,6 @@
     {
       "title": "평당 '1억' 넘길까...'디에이치 반포124' 분양가 재심의한다",
       "url": "https://n.news.naver.com/mnews/article/008/0005450631"
-    },
-    {
-      "title": "국토부 '공적주택'에 예산 절반 투입",
-      "url": "https://n.news.naver.com/mnews/article/008/0005450611"
-    },
-    {
-      "title": "서울 아파트값 95주 만에 하락",
-      "url": "https://n.news.naver.com/mnews/article/023/0004013416"
-    },
-    {
-      "title": "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
-      "url": "https://n.news.naver.com/mnews/article/023/0004013415"
     }
   ]
 }
