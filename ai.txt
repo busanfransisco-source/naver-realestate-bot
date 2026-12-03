@@ -1,31 +1,31 @@
 🤖 26년 12월 3일 목요일 AI 뉴스
 
+영국 의회, 스마트 안경 사용 금지...AI 웨어러블 규제 잇따라
+https://www.aitimes.com/news/articleView.html?idxno=218068
+
+KT, 오픈라우터 입점 한 달 AI 토큰 5000억개 처리...'젬마 4' 처리는 전체 20%
+https://www.aitimes.com/news/articleView.html?idxno=218067
+
+AWS, '클로드' 온프레미스로 첫 제공...오픈AI와도 협력 확대
+https://www.aitimes.com/news/articleView.html?idxno=218062
+
+영국 옥상 태양광 설치 27만건 돌파…내년 신축 주택 설치 기준 강화
+https://www.aitimes.com/news/articleView.html?idxno=218061
+
+구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1
+https://www.aitimes.com/news/articleView.html?idxno=218059
+
+오픈AI, 챗GPT 유료 사용자 1억명 돌파...'닷츠'로 소비자 매출 확대
+https://www.aitimes.com/news/articleView.html?idxno=218058
+
+과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입
+https://www.aitimes.com/news/articleView.html?idxno=218055
+
+콜롬비아 태양광발전소에 '폭탄 테러'…한 달 새 3곳 피습·직원 납치까지
+https://www.aitimes.com/news/articleView.html?idxno=218052
+
+오픈AI '닷츠', 올리브영·무신사 등 국내 8개사 연동...플러스 요금제 확대
+https://www.aitimes.com/news/articleView.html?idxno=218051
+
 젠슨 황, 엔비디아 칩 중국 유출 인정...핵심 질문엔 '모르쇠'
 https://www.aitimes.com/news/articleView.html?idxno=218050
-
-엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호
-https://www.aitimes.com/news/articleView.html?idxno=218045
-
-젠슨 황, GTC 깜짝 등장에 관객 환호..."2주간 엔비디아가 그리웠다"
-https://www.aitimes.com/news/articleView.html?idxno=218044
-
-'투자의 전설' 워렌 버핏 별세...AI 잠재력·위험 경고 재조명
-https://www.aitimes.com/news/articleView.html?idxno=218043
-
-AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷
-https://www.aitimes.com/news/articleView.html?idxno=218042
-
-AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
-https://www.aitimes.com/news/articleView.html?idxno=218041
-
-오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과
-https://www.aitimes.com/news/articleView.html?idxno=218040
-
-GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파
-https://www.aitimes.com/news/articleView.html?idxno=218039
-
-QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수
-https://www.aitimes.com/news/articleView.html?idxno=218038
-
-메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문
-https://www.aitimes.com/news/articleView.html?idxno=218037
