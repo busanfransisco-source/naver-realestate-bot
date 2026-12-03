@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-03 22:17:09",
+  "updated_at_kst": "2026-12-03 23:53:24",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 3일 목요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "“올리브영도 못 버티고 방 뺐다”… 도시기능 잃은 ‘1호 혁신도시’",
+      "url": "https://n.news.naver.com/mnews/article/005/0001889183"
+    },
+    {
+      "title": "[단독] 광주·전남 32% 늘고 대구 26% 줄어… ‘지역 우선구매’ 경제 활성화 온도차",
+      "url": "https://n.news.naver.com/mnews/article/005/0001889180"
+    },
     {
       "title": "서울 아파트값 140주 만에 하락 반전",
       "url": "https://n.news.naver.com/mnews/article/032/0003486968"
@@ -34,14 +42,6 @@
     {
       "title": "\"기관마다 다른 부동산 통계 기준 통일해야…컨트롤타워 필요\"(종합)",
       "url": "https://n.news.naver.com/mnews/article/003/0014362708"
-    },
-    {
-      "title": "국토장관 서울 아파트 하락반전에 \"시장 제 속도 찾아가\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419940"
-    },
-    {
-      "title": "“거래하고 싶어도 못 해요”…한강벨트 덮친 ‘거래 동맥경화’[르포]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419932"
     }
   ]
 }
