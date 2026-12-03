@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-04 05:00:07",
+  "updated_at_kst": "2026-12-04 05:13:08",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 4일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "강북까지 관망세 확산…\"기존 집도 안 팔려\" 갈아타기 막혔다",
+      "url": "https://n.news.naver.com/mnews/article/421/0009326287"
+    },
+    {
+      "title": "강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'...서울 집값 전망은",
+      "url": "https://n.news.naver.com/mnews/article/008/0005450636"
+    },
     {
       "title": "\"월세 올릴게요\" 집주인 연락 올라...종부세 개편에 세입자 떠는 이유",
       "url": "https://n.news.naver.com/mnews/article/008/0005450633"
@@ -34,14 +42,6 @@
     {
       "title": "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
       "url": "https://n.news.naver.com/mnews/article/023/0004013415"
-    },
-    {
-      "title": "전셋값은 95주 연속 올라… 올해 거래량 9년 만에 최저",
-      "url": "https://n.news.naver.com/mnews/article/023/0004013414"
-    },
-    {
-      "title": "다우·CJ, 중앙일보 새 이사회 구성 합의 마쳐",
-      "url": "https://n.news.naver.com/mnews/article/023/0004013387"
     }
   ]
 }
