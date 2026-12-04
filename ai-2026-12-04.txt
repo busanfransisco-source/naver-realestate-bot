@@ -1,31 +1,31 @@
 🤖 26년 12월 4일 금요일 AI 뉴스
 
+블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만
+https://www.aitimes.com/news/articleView.html?idxno=218125
+
+오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회
+https://www.aitimes.com/news/articleView.html?idxno=218123
+
+파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진
+https://www.aitimes.com/news/articleView.html?idxno=218122
+
+MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218121
+
+구글, AI 협업 게임 제작 도구 '필로우포트' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218120
+
+중국, 인간과 로봇의 정서적 관계까지 규제 추진
+https://www.aitimes.com/news/articleView.html?idxno=218119
+
+독일 올해 태양광 발전량 첫 100TWh 돌파…석탄화력 추월
+https://www.aitimes.com/news/articleView.html?idxno=218118
+
 노타, 아마존 '에르고' 공개 사흘 만에 최적화…"필요 GPU 절반으로"
 https://www.aitimes.com/news/articleView.html?idxno=218116
 
 메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토
 https://www.aitimes.com/news/articleView.html?idxno=218115
 
-머스크도 주목한 1인 개발 게임 '슬롯바운드'의 개발 노하우 공개
-https://www.aitimes.com/news/articleView.html?idxno=218112
-
-AI 암호화 위협에 은행권 최대 33조 부담...암호화폐 시총 263조 증발
-https://www.aitimes.com/news/articleView.html?idxno=218105
-
-딥노이드, '뉴립스'에 병리영상 생성 등 논문 3편 채택
-https://www.aitimes.com/news/articleView.html?idxno=218103
-
-NC AI, 게임 플랫폼 '버스8'에 사운드 생성 AI '바르코' 연동
-https://www.aitimes.com/news/articleView.html?idxno=218101
-
-뤼튼, IPO 주관사에 모건스탠리 추가...범용 AI 서비스 존속 '미정'
-https://www.aitimes.com/news/articleView.html?idxno=218099
-
-딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침
-https://www.aitimes.com/news/articleView.html?idxno=218098
-
-리얼월드, AWS '가장 야심찬 고객' 5곳에 선정…피지컬 AI 기업 유일
-https://www.aitimes.com/news/articleView.html?idxno=218095
-
-신세계그룹, 베이조스의 피지컬 AI 스타트업 프로메테우스에 투자
-https://www.aitimes.com/news/articleView.html?idxno=218094
+미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대
+https://www.aitimes.com/news/articleView.html?idxno=218113
