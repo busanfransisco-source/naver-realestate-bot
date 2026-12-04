@@ -12,6 +12,7 @@ import fortune_fetch as fortune
 import gen_briefing
 from morning_cloud_prepare import _run_group, read_sources
 from morning_briefing_contract import BOX_KEYS
+from verify_fortune_publication import verify_fortune_page
 
 NOW = datetime(2026, 11, 24, 6, 5, tzinfo=fortune.KST)
 
@@ -71,6 +72,30 @@ class FortuneRecoveryTests(unittest.TestCase):
                  patch.object(fortune, "fetch_document_text", return_value=("", body)), \
                  patch.object(fortune.requests, "get", side_effect=fallback_responses()):
                 self.assertEqual(fortune.build_report(NOW), report())
+
+    def test_dedicated_publication_check_ignores_other_boxes_but_checks_fortune(self):
+        body = report()
+        page = (
+            '<section class="card" data-slot="1"><h2>1. 오늘의 운세</h2>'
+            '<button class="copy-btn" onclick="copySection(&#39;fortune&#39;, this)"></button>'
+            f'<textarea id="ta-fortune">{body}</textarea>'
+            f'<script>window.__content_fortune = {json.dumps(body)};</script></section>'
+            '<section class="card" data-slot="13">자료 미확보</section>'
+            "<script>const text = window['__content_' + key] || previewValue;</script>"
+        )
+        verify_fortune_page(page, body, NOW.date())
+        for invalid in (
+            page.replace('data-slot="1"', 'data-slot="2"'),
+            page.replace('<h2>1.', '<h2>2.'),
+            page.replace('&#39;fortune&#39;', '&#39;weather&#39;'),
+            page.replace('window.__content_fortune = ', 'window.__content_weather = '),
+            page.replace(json.dumps(body), json.dumps(body + ' 변경')),
+            page.replace('</textarea>', ' 변경</textarea>'),
+        ):
+            with self.subTest(invalid=invalid[:90]), self.assertRaises(ValueError):
+                verify_fortune_page(invalid, body, NOW.date())
+        with self.assertRaisesRegex(ValueError, 'local source'):
+            verify_fortune_page(page, report(NOW-timedelta(days=1)), NOW.date())
 
     def test_wrong_date_future_release_and_partial_fallback_are_rejected(self):
         cases = [

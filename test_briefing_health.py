@@ -61,9 +61,13 @@ class HealthTests(unittest.TestCase):
         self.assertEqual(row['status'], 'failed')
 
     def test_workflows_gate_after_publish(self):
-        for name in ('manual-briefing', 'naver-realestate', 'daily-data-cards', 'transactions', 'weather', 'fortune'):
+        for name in ('manual-briefing', 'naver-realestate', 'daily-data-cards', 'transactions', 'weather'):
             text = Path(f'.github/workflows/{name}.yml').read_text(encoding='utf-8')
             self.assertIn('briefing_health.py --url', text)
+
+        fortune = Path('.github/workflows/fortune.yml').read_text(encoding='utf-8')
+        self.assertGreater(fortune.index('python verify_fortune_publication.py'), fortune.index('git push'))
+        self.assertNotIn('briefing_health.py --url', fortune)
 
     def test_seoul_previous_day_is_accepted_only_when_both_slots_exist(self):
         from production_data_cards import card_metadata

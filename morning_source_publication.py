@@ -235,26 +235,30 @@ def apply_collection(publication_path, trend_path=None, snapshot_path=None, *, r
     return dict(websiteApplied=changed, readyApplied=ready_changed)
 
 
+def verify_source_card(soup, key, number, body):
+    """Check the public textarea, fixed slot, copy target and copy body."""
+    nodes = soup.select(f'textarea#ta-{key}')
+    if len(nodes) != 1 or nodes[0].get_text().strip() != body.strip():
+        raise ValueError('website source textarea mismatch')
+    section = nodes[0].find_parent('section', class_='card')
+    if not section or str(section.get('data-slot')) != str(number):
+        raise ValueError('website source slot mismatch')
+    button = section.select_one('button.copy-btn')
+    if not button or f"copySection('{key}'," not in button.get('onclick', ''):
+        raise ValueError('website source copy target mismatch')
+    prefix = f'window.__content_{key} = '
+    script = next((node.get_text() for node in soup.select('script')
+                   if node.get_text().startswith(prefix)), None)
+    if script is None or json.loads(script[len(prefix):].rstrip(';')) != body:
+        raise ValueError('website source copy body mismatch')
+
+
 def verify_publication_page(artifact, html, now):
     """Check each published source's textarea, displayed number and copy body."""
     boxes = validate_publication(artifact, now)
     soup = BeautifulSoup(html, 'html.parser')
     for box in boxes:
-        key, body, number = box['key'], box['body'], box['number']
-        nodes = soup.select(f'textarea#ta-{key}')
-        if len(nodes) != 1 or nodes[0].get_text().strip() != body.strip():
-            raise ValueError('website source textarea mismatch')
-        section = nodes[0].find_parent('section', class_='card')
-        if not section or str(section.get('data-slot')) != str(number):
-            raise ValueError('website source slot mismatch')
-        button = section.select_one('button.copy-btn')
-        if not button or f"copySection('{key}'," not in button.get('onclick', ''):
-            raise ValueError('website source copy target mismatch')
-        prefix = f'window.__content_{key} = '
-        script = next((node.get_text() for node in soup.select('script')
-                       if node.get_text().startswith(prefix)), None)
-        if script is None or json.loads(script[len(prefix):].rstrip(';')) != body:
-            raise ValueError('website source copy body mismatch')
+        verify_source_card(soup, box['key'], box['number'], box['body'])
     return artifact['publicationSha256']
 
 
