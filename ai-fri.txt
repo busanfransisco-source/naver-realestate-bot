@@ -1,5 +1,11 @@
 🤖 26년 12월 4일 금요일 AI 뉴스
 
+AI 암호화 위협에 은행권 최대 33조 부담...암호화폐 시총 263조 증발
+https://www.aitimes.com/news/articleView.html?idxno=218105
+
+딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침
+https://www.aitimes.com/news/articleView.html?idxno=218098
+
 리얼월드, AWS '가장 야심찬 고객' 5곳에 선정…피지컬 AI 기업 유일
 https://www.aitimes.com/news/articleView.html?idxno=218095
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218079
 
 "AI 안전 명분으로 개발 경쟁 가속"...앤트로픽에 잇따르는 비판
 https://www.aitimes.com/news/articleView.html?idxno=218078
-
-엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배
-https://www.aitimes.com/news/articleView.html?idxno=218077
-
-타이니 창업자 "소프트웨어 산업은 끝났다"...AI에 무너지는 구독 모델
-https://www.aitimes.com/news/articleView.html?idxno=218076
