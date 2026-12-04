@@ -1,31 +1,31 @@
 🤖 26년 12월 5일 토요일 AI 뉴스
 
-'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
-https://www.aitimes.com/news/articleView.html?idxno=217910
+블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만
+https://www.aitimes.com/news/articleView.html?idxno=218125
 
-구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1
-https://www.aitimes.com/news/articleView.html?idxno=218059
+오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회
+https://www.aitimes.com/news/articleView.html?idxno=218123
 
-'모두의 AI' 15일 출시..."해외 유료 AI 성능 90%, 추론은 아직"
-https://www.aitimes.com/news/articleView.html?idxno=217986
+파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진
+https://www.aitimes.com/news/articleView.html?idxno=218122
 
-삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권
-https://www.aitimes.com/news/articleView.html?idxno=217970
+MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218121
 
-삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술
-https://www.aitimes.com/news/articleView.html?idxno=217915
+구글, AI 협업 게임 제작 도구 '필로우포트' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218120
 
-앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
-https://www.aitimes.com/news/articleView.html?idxno=217905
+중국, 인간과 로봇의 정서적 관계까지 규제 추진
+https://www.aitimes.com/news/articleView.html?idxno=218119
 
-엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락
-https://www.aitimes.com/news/articleView.html?idxno=217980
+독일 올해 태양광 발전량 첫 100TWh 돌파…석탄화력 추월
+https://www.aitimes.com/news/articleView.html?idxno=218118
 
-구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호
-https://www.aitimes.com/news/articleView.html?idxno=217954
+노타, 아마존 '에르고' 공개 사흘 만에 최적화…"필요 GPU 절반으로"
+https://www.aitimes.com/news/articleView.html?idxno=218116
 
-와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원
-https://www.aitimes.com/news/articleView.html?idxno=217924
+메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토
+https://www.aitimes.com/news/articleView.html?idxno=218115
 
-오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
-https://www.aitimes.com/news/articleView.html?idxno=217911
+미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대
+https://www.aitimes.com/news/articleView.html?idxno=218113
