@@ -1,5 +1,17 @@
 🤖 26년 12월 4일 금요일 AI 뉴스
 
+리얼월드, AWS '가장 야심찬 고객' 5곳에 선정…피지컬 AI 기업 유일
+https://www.aitimes.com/news/articleView.html?idxno=218095
+
+신세계그룹, 베이조스의 피지컬 AI 스타트업 프로메테우스에 투자
+https://www.aitimes.com/news/articleView.html?idxno=218094
+
+구름, 군 실무자 97명에 AI 개발 교육...5일 만에 웹서비스 97개 제작
+https://www.aitimes.com/news/articleView.html?idxno=218093
+
+젠슨 황, 상원서 여야 집중 추궁..."수출 관리, 게임용 칩 기업 수준"
+https://www.aitimes.com/news/articleView.html?idxno=218083
+
 오픈AI·앤트로픽 등 8개사 공동성명..."암호화 체계 신속 전환해야"
 https://www.aitimes.com/news/articleView.html?idxno=218082
 
@@ -17,15 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218077
 
 타이니 창업자 "소프트웨어 산업은 끝났다"...AI에 무너지는 구독 모델
 https://www.aitimes.com/news/articleView.html?idxno=218076
-
-AI, 살아 있는 쥐의 뇌 활동 관찰...3일 만에 행동 예측 모델 구축
-https://www.aitimes.com/news/articleView.html?idxno=218075
-
-경북대 AICOSS, 산학협력 5년의 성과…"학생·기업 협력 산업현장 해법 선도"
-https://www.aitimes.com/news/articleView.html?idxno=218074
-
-이란의 AI 데이터센터 공격 위협에 일부 미국인 호응..."여기도 있다"
-https://www.aitimes.com/news/articleView.html?idxno=218073
-
-메타 AI 영상 제작 솔루션 '드림 렌더', 국내 시장 본격 진출
-https://www.aitimes.com/news/articleView.html?idxno=218072
