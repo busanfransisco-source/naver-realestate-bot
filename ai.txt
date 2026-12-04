@@ -1,7 +1,25 @@
 🤖 26년 12월 4일 금요일 AI 뉴스
 
+노타, 아마존 '에르고' 공개 사흘 만에 최적화…"필요 GPU 절반으로"
+https://www.aitimes.com/news/articleView.html?idxno=218116
+
+메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토
+https://www.aitimes.com/news/articleView.html?idxno=218115
+
+머스크도 주목한 1인 개발 게임 '슬롯바운드'의 개발 노하우 공개
+https://www.aitimes.com/news/articleView.html?idxno=218112
+
 AI 암호화 위협에 은행권 최대 33조 부담...암호화폐 시총 263조 증발
 https://www.aitimes.com/news/articleView.html?idxno=218105
+
+딥노이드, '뉴립스'에 병리영상 생성 등 논문 3편 채택
+https://www.aitimes.com/news/articleView.html?idxno=218103
+
+NC AI, 게임 플랫폼 '버스8'에 사운드 생성 AI '바르코' 연동
+https://www.aitimes.com/news/articleView.html?idxno=218101
+
+뤼튼, IPO 주관사에 모건스탠리 추가...범용 AI 서비스 존속 '미정'
+https://www.aitimes.com/news/articleView.html?idxno=218099
 
 딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침
 https://www.aitimes.com/news/articleView.html?idxno=218098
@@ -11,21 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218095
 
 신세계그룹, 베이조스의 피지컬 AI 스타트업 프로메테우스에 투자
 https://www.aitimes.com/news/articleView.html?idxno=218094
-
-구름, 군 실무자 97명에 AI 개발 교육...5일 만에 웹서비스 97개 제작
-https://www.aitimes.com/news/articleView.html?idxno=218093
-
-젠슨 황, 상원서 여야 집중 추궁..."수출 관리, 게임용 칩 기업 수준"
-https://www.aitimes.com/news/articleView.html?idxno=218083
-
-오픈AI·앤트로픽 등 8개사 공동성명..."암호화 체계 신속 전환해야"
-https://www.aitimes.com/news/articleView.html?idxno=218082
-
-바이트댄스, 영상 생성 AI를 VR로 확대...새 헤드셋 출시
-https://www.aitimes.com/news/articleView.html?idxno=218080
-
-알리바바, 대화 중에도 업무 수행하는 전이중 음성 AI 공개
-https://www.aitimes.com/news/articleView.html?idxno=218079
-
-"AI 안전 명분으로 개발 경쟁 가속"...앤트로픽에 잇따르는 비판
-https://www.aitimes.com/news/articleView.html?idxno=218078
