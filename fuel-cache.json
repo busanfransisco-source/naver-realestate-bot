@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-05T10:26:36.371304+09:00",
+  "updatedAt": "2026-12-05T10:55:59.116822+09:00",
   "fuels": {
     "OIL_GSL": {
       "label": "휘발유",
-      "value": 1852.8,
-      "change": -0.1
+      "value": 1852.79,
+      "change": -0.11
     },
     "OIL_LO": {
       "label": "경유",
-      "value": 1840.13,
-      "change": -0.4
+      "value": 1840.11,
+      "change": -0.42
     }
   }
 }

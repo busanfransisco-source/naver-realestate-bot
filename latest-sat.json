@@ -1,8 +1,20 @@
 {
-  "updated_at_kst": "2026-12-05 10:26:29",
+  "updated_at_kst": "2026-12-05 10:55:51",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 5일 토요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "낡은 모텔, 리모델링할까 호스텔로 바꿀까…투자 전 따질 세 가지",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362290"
+    },
+    {
+      "title": "박찬호, 23년 전 산 도산대로 빌딩 가치 '800억' 추산",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852366"
+    },
+    {
+      "title": "반포 다음은 여기?…한강뷰 공연장 갖춘 '부촌의 공식' [이슬기의 새집다오]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362289"
+    },
     {
       "title": "대구 미분양 넉 달째 줄었지만···'악성' 3,055가구 여전히 전국 최다",
       "url": "https://n.news.naver.com/mnews/article/657/0000058174"
@@ -30,18 +42,6 @@
     {
       "title": "서울 아파트값 95주만에 내렸지만…15개구 상승",
       "url": "https://n.news.naver.com/mnews/article/648/0000053290"
-    },
-    {
-      "title": "위례 최고층 48층, 오피스텔 576실…'호반써밋 에디션 위례'[르포]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014365090"
-    },
-    {
-      "title": "경기북부 아파트값 희비 '의정부↑·고양·파주↓'…전세는 '상승'",
-      "url": "https://n.news.naver.com/mnews/article/003/0014365089"
-    },
-    {
-      "title": "[분양캘린더] 다음 주 9666가구 청약…세종 등 대단지 3곳 공급",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328350"
     }
   ]
 }
