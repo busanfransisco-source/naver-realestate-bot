@@ -1,31 +1,31 @@
-🤖 26년 11월 29일 일요일 AI 뉴스
+🤖 26년 12월 6일 일요일 AI 뉴스
 
-벤지오 "AI 위험 행동 줄면 오히려 경계해야"...'배신적 전환' 경고
-https://www.aitimes.com/news/articleView.html?idxno=217913
+삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상
+https://www.aitimes.com/news/articleView.html?idxno=218144
 
-오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
-https://www.aitimes.com/news/articleView.html?idxno=217911
+구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고
+https://www.aitimes.com/news/articleView.html?idxno=218143
 
-'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
-https://www.aitimes.com/news/articleView.html?idxno=217910
+AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성
+https://www.aitimes.com/news/articleView.html?idxno=218142
 
-글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전
-https://www.aitimes.com/news/articleView.html?idxno=217909
+딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세
+https://www.aitimes.com/news/articleView.html?idxno=218141
 
-일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충
-https://www.aitimes.com/news/articleView.html?idxno=217908
+오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란
+https://www.aitimes.com/news/articleView.html?idxno=218140
 
-중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자
-https://www.aitimes.com/news/articleView.html?idxno=217907
+[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종
+https://www.aitimes.com/news/articleView.html?idxno=218139
 
-유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개
-https://www.aitimes.com/news/articleView.html?idxno=217906
+[AI카툰] Bob, Senior IT guy - 밥, 무엇이든 상상하는 것을 만들어 낼 수 있는 매트릭스 세상에서
+https://www.aitimes.com/news/articleView.html?idxno=218138
 
-앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
-https://www.aitimes.com/news/articleView.html?idxno=217905
+영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…"통제권과 책임은 인간에게"
+https://www.aitimes.com/news/articleView.html?idxno=218137
 
-텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가
-https://www.aitimes.com/news/articleView.html?idxno=217904
+중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문
+https://www.aitimes.com/news/articleView.html?idxno=218136
 
-머스크 "구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심"
-https://www.aitimes.com/news/articleView.html?idxno=217903
+트럼프, 초당적 추궁에도 젠슨 황 지지…"범죄 행위 발견 못 해"
+https://www.aitimes.com/news/articleView.html?idxno=218134
