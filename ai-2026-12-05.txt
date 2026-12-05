@@ -1,5 +1,23 @@
 🤖 26년 12월 5일 토요일 AI 뉴스
 
+딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세
+https://www.aitimes.com/news/articleView.html?idxno=218141
+
+오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란
+https://www.aitimes.com/news/articleView.html?idxno=218140
+
+[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종
+https://www.aitimes.com/news/articleView.html?idxno=218139
+
+[AI카툰] Bob, Senior IT guy - 밥, 무엇이든 상상하는 것을 만들어 낼 수 있는 매트릭스 세상에서
+https://www.aitimes.com/news/articleView.html?idxno=218138
+
+영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…"통제권과 책임은 인간에게"
+https://www.aitimes.com/news/articleView.html?idxno=218137
+
+중국 AI 기업, 미국 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문
+https://www.aitimes.com/news/articleView.html?idxno=218136
+
 트럼프, 초당적 추궁에도 젠슨 황 지지…"범죄 행위 발견 못 해"
 https://www.aitimes.com/news/articleView.html?idxno=218134
 
@@ -11,21 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218132
 
 오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약
 https://www.aitimes.com/news/articleView.html?idxno=218131
-
-오픈AI 매출 부진에 글로벌 AI주 급락…반도체·네오클라우드 직격탄
-https://www.aitimes.com/news/articleView.html?idxno=218130
-
-EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진
-https://www.aitimes.com/news/articleView.html?idxno=218129
-
-오픈AI, IPO 앞두고 경영 전략 전환…"사용자 수보다 매출"
-https://www.aitimes.com/news/articleView.html?idxno=218128
-
-알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218127
-
-SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회
-https://www.aitimes.com/news/articleView.html?idxno=218126
-
-블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만
-https://www.aitimes.com/news/articleView.html?idxno=218125
