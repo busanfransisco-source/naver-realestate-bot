@@ -1,5 +1,14 @@
 🤖 26년 12월 6일 일요일 AI 뉴스
 
+중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹
+https://www.aitimes.com/news/articleView.html?idxno=218147
+
+오픈AI·앤트로픽, 암호화 취약점 인정..."즉각적 위협 없다" 불안 진화
+https://www.aitimes.com/news/articleView.html?idxno=218146
+
+젠슨 황 의회 조사 녹취록 공개..."모른다·기억 안 난다" 260회
+https://www.aitimes.com/news/articleView.html?idxno=218145
+
 삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상
 https://www.aitimes.com/news/articleView.html?idxno=218144
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218139
 
 [AI카툰] Bob, Senior IT guy - 밥, 무엇이든 상상하는 것을 만들어 낼 수 있는 매트릭스 세상에서
 https://www.aitimes.com/news/articleView.html?idxno=218138
-
-영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…"통제권과 책임은 인간에게"
-https://www.aitimes.com/news/articleView.html?idxno=218137
-
-중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문
-https://www.aitimes.com/news/articleView.html?idxno=218136
-
-트럼프, 초당적 추궁에도 젠슨 황 지지…"범죄 행위 발견 못 해"
-https://www.aitimes.com/news/articleView.html?idxno=218134
