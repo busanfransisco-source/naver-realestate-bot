@@ -1,5 +1,8 @@
 🤖 26년 12월 6일 일요일 AI 뉴스
 
+앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인
+https://www.aitimes.com/news/articleView.html?idxno=218152
+
 중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹
 https://www.aitimes.com/news/articleView.html?idxno=218147
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218140
 
 [AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종
 https://www.aitimes.com/news/articleView.html?idxno=218139
-
-[AI카툰] Bob, Senior IT guy - 밥, 무엇이든 상상하는 것을 만들어 낼 수 있는 매트릭스 세상에서
-https://www.aitimes.com/news/articleView.html?idxno=218138
