@@ -3,6 +3,9 @@
 앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인
 https://www.aitimes.com/news/articleView.html?idxno=218152
 
+KT, 임원 25% 줄이고 AX 조직 재편…"젊은 리더·실행 중심 확실 성장" 추진
+https://www.aitimes.com/news/articleView.html?idxno=218151
+
 중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹
 https://www.aitimes.com/news/articleView.html?idxno=218147
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218141
 
 오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란
 https://www.aitimes.com/news/articleView.html?idxno=218140
-
-[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종
-https://www.aitimes.com/news/articleView.html?idxno=218139

@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-06 11:53:19",
+  "updated_at_kst": "2026-12-06 12:22:01",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 6일 일요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362402"
+    },
+    {
+      "title": "1년 새 5억 ‘뚝’…이주 앞둔 재건축이 만든 ‘시한부 전셋집’ [부동산360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002733103"
+    },
     {
       "title": "강남 집값 약세에도 전세 불안…재건축 이주發 수급난 우려",
       "url": "https://n.news.naver.com/mnews/article/029/0003062959"
@@ -34,14 +42,6 @@
     {
       "title": "“아파트 매물 8만3000건? 보유세 확정되면 사라진다”",
       "url": "https://n.news.naver.com/mnews/article/021/0002837956"
-    },
-    {
-      "title": "\"안전고리 걸 곳, 설계부터\" …건설현장 추락예방 공모전 16점 선정",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451271"
-    },
-    {
-      "title": "서울시 건설상 대상에 ‘위례선 현장소장’…“G3 서울플랜 기여”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006420814"
     }
   ]
 }
