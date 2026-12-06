@@ -1,31 +1,31 @@
-🤖 26년 11월 30일 월요일 AI 뉴스
+🤖 26년 12월 7일 월요일 AI 뉴스
 
-중국, 로켓용 방화복 입힌 로봇견…1000도 시험서 10분 작동
-https://www.aitimes.com/news/articleView.html?idxno=217956
+[AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건
+https://www.aitimes.com/news/articleView.html?idxno=218162
 
-구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호
-https://www.aitimes.com/news/articleView.html?idxno=217954
+유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용
+https://www.aitimes.com/news/articleView.html?idxno=218161
 
-라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개
-https://www.aitimes.com/news/articleView.html?idxno=217953
+오픈AI "최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔"
+https://www.aitimes.com/news/articleView.html?idxno=218157
 
-현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입
-https://www.aitimes.com/news/articleView.html?idxno=217952
+아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건
+https://www.aitimes.com/news/articleView.html?idxno=218155
 
-AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다
-https://www.aitimes.com/news/articleView.html?idxno=217951
+중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매
+https://www.aitimes.com/news/articleView.html?idxno=218154
 
-알리바바, 사진 한 장으로 탐험하는 월드 모델 ‘A봇-월드’ 공개
-https://www.aitimes.com/news/articleView.html?idxno=217950
+퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해
+https://www.aitimes.com/news/articleView.html?idxno=218153
 
-[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 '포스' 출시 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=217949
+앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인
+https://www.aitimes.com/news/articleView.html?idxno=218152
 
-소비자 AI 역량 첫 진단… '10명 중 7명 거래과정 문제 경험'
-https://www.aitimes.com/news/articleView.html?idxno=217948
+KT, 임원 25% 줄이고 AX 조직 재편…"젊은 리더·실행 중심 확실 성장"
+https://www.aitimes.com/news/articleView.html?idxno=218151
 
-리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선
-https://www.aitimes.com/news/articleView.html?idxno=217947
+알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열
+https://www.aitimes.com/news/articleView.html?idxno=218150
 
-엔비디아 GPU 배분 기준은...고객 구성·자금력·데이터센터 구축 능력
-https://www.aitimes.com/news/articleView.html?idxno=217945
+중국 스텝펀 등 AI 기업 2곳, 상하이 당서기 실각으로 IPO 중단
+https://www.aitimes.com/news/articleView.html?idxno=218149
