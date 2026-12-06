@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-06 10:02:51",
+  "updated_at_kst": "2026-12-06 10:20:00",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 6일 일요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "GS건설, 여의도 삼익아파트 재건축 시공권 수주…5300억 규모",
+      "url": "https://n.news.naver.com/mnews/article/421/0009328905"
+    },
+    {
+      "title": "상계주공12단지도 재건축 시동…\"동의율 50% 목표\"",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852458"
+    },
     {
       "title": "승객 달랑 8명…열차는 달리는데 탈 사람 없는 서해선 왜[짤막영상]",
       "url": "https://n.news.naver.com/mnews/article/003/0014365793"
@@ -34,14 +42,6 @@
     {
       "title": "[프리즘] 주거비도 빨간불…종부세 부담, 전월세로 번지나",
       "url": "https://n.news.naver.com/mnews/article/422/0000933427"
-    },
-    {
-      "title": "용인 '팜앤포레스트 타운' 내년 6월 건축 착공…2029년 개장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016482446"
-    },
-    {
-      "title": "회장님, 직원을 한밤중 불러내면 될까요? 안될까요?",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053298"
     }
   ]
 }
