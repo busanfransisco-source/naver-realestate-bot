@@ -1,31 +1,31 @@
 🤖 26년 12월 7일 월요일 AI 뉴스
 
-구글, '제미나이 4 네온'으로 기업 시장 약진...안티그래비티 500만명
-https://www.aitimes.com/news/articleView.html?idxno=218180
+아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영
+https://www.aitimes.com/news/articleView.html?idxno=218194
 
-SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담
-https://www.aitimes.com/news/articleView.html?idxno=218179
+무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모
+https://www.aitimes.com/news/articleView.html?idxno=218193
 
-앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체
-https://www.aitimes.com/news/articleView.html?idxno=218178
+KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다
+https://www.aitimes.com/news/articleView.html?idxno=218192
 
-래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI 인프라 기술 시연
-https://www.aitimes.com/news/articleView.html?idxno=218177
+월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원
+https://www.aitimes.com/news/articleView.html?idxno=218191
 
-덴마크 대규모 태양광단지 지정 추진…연간 최대 757GWh 발전 전망
-https://www.aitimes.com/news/articleView.html?idxno=218176
+깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러
+https://www.aitimes.com/news/articleView.html?idxno=218190
 
-이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시
-https://www.aitimes.com/news/articleView.html?idxno=218175
+구글 딥마인드, 논문 수만 편 ‘린’으로 변환…수학 증명 라이브러리 공개
+https://www.aitimes.com/news/articleView.html?idxno=218187
 
-비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여
-https://www.aitimes.com/news/articleView.html?idxno=218174
+LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축
+https://www.aitimes.com/news/articleView.html?idxno=218186
 
-브라질 수상태양광 부유체 5년 사용 후 내구성 저하…침수 시설서 내부 균열 발견
-https://www.aitimes.com/news/articleView.html?idxno=218173
+AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식
+https://www.aitimes.com/news/articleView.html?idxno=218185
 
-텐센트, AI로 수학 난제 65개 해결…중국 오픈웨이트 모델의 약진
-https://www.aitimes.com/news/articleView.html?idxno=218171
+플리토, 실리콘밸리에 법인 설립…고품질 AI 데이터로 현지 공략
+https://www.aitimes.com/news/articleView.html?idxno=218184
 
-크래프톤, ‘뉴립스 2026’서 구두발표 포함 9편 논문 선정
-https://www.aitimes.com/news/articleView.html?idxno=218170
+AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서
+https://www.aitimes.com/news/articleView.html?idxno=218183
