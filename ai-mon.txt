@@ -1,7 +1,19 @@
 🤖 26년 12월 7일 월요일 AI 뉴스
 
+구글, '제미나이 4 네온'으로 기업 시장 약진...안티그래비티 500만명
+https://www.aitimes.com/news/articleView.html?idxno=218180
+
+SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담
+https://www.aitimes.com/news/articleView.html?idxno=218179
+
+앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체
+https://www.aitimes.com/news/articleView.html?idxno=218178
+
 래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI 인프라 기술 시연
 https://www.aitimes.com/news/articleView.html?idxno=218177
+
+덴마크 대규모 태양광단지 지정 추진…연간 최대 757GWh 발전 전망
+https://www.aitimes.com/news/articleView.html?idxno=218176
 
 이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시
 https://www.aitimes.com/news/articleView.html?idxno=218175
@@ -9,23 +21,11 @@ https://www.aitimes.com/news/articleView.html?idxno=218175
 비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여
 https://www.aitimes.com/news/articleView.html?idxno=218174
 
+브라질 수상태양광 부유체 5년 사용 후 내구성 저하…침수 시설서 내부 균열 발견
+https://www.aitimes.com/news/articleView.html?idxno=218173
+
+텐센트, AI로 수학 난제 65개 해결…중국 오픈웨이트 모델의 약진
+https://www.aitimes.com/news/articleView.html?idxno=218171
+
 크래프톤, ‘뉴립스 2026’서 구두발표 포함 9편 논문 선정
 https://www.aitimes.com/news/articleView.html?idxno=218170
-
-오픈AI, '4차원 푸앵카레 추측' 반증 주장…네이처 "손꼽히는 수학 성과"
-https://www.aitimes.com/news/articleView.html?idxno=218169
-
-'AI 브라우저' 어사이드, 80억 시드 투자 유치…YC 후속 투자
-https://www.aitimes.com/news/articleView.html?idxno=218168
-
-미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단
-https://www.aitimes.com/news/articleView.html?idxno=218165
-
-[AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건
-https://www.aitimes.com/news/articleView.html?idxno=218162
-
-유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용
-https://www.aitimes.com/news/articleView.html?idxno=218161
-
-오픈AI "최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔"
-https://www.aitimes.com/news/articleView.html?idxno=218157
