@@ -1,5 +1,8 @@
 🤖 26년 12월 7일 월요일 AI 뉴스
 
+미 NSA, AI 암호학 연구 제한 검토…구글·오픈AI 등 일시 중단
+https://www.aitimes.com/news/articleView.html?idxno=218165
+
 [AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건
 https://www.aitimes.com/news/articleView.html?idxno=218162
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218151
 
 알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열
 https://www.aitimes.com/news/articleView.html?idxno=218150
-
-중국 스텝펀 등 AI 기업 2곳, 상하이 당서기 실각으로 IPO 중단
-https://www.aitimes.com/news/articleView.html?idxno=218149
