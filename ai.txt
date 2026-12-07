@@ -1,7 +1,22 @@
 🤖 26년 12월 7일 월요일 AI 뉴스
 
+래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI 인프라 기술 시연
+https://www.aitimes.com/news/articleView.html?idxno=218177
+
+이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시
+https://www.aitimes.com/news/articleView.html?idxno=218175
+
 비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여
 https://www.aitimes.com/news/articleView.html?idxno=218174
+
+크래프톤, ‘뉴립스 2026’서 구두발표 포함 9편 논문 선정
+https://www.aitimes.com/news/articleView.html?idxno=218170
+
+오픈AI, '4차원 푸앵카레 추측' 반증 주장…네이처 "손꼽히는 수학 성과"
+https://www.aitimes.com/news/articleView.html?idxno=218169
+
+'AI 브라우저' 어사이드, 80억 시드 투자 유치…YC 후속 투자
+https://www.aitimes.com/news/articleView.html?idxno=218168
 
 미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단
 https://www.aitimes.com/news/articleView.html?idxno=218165
@@ -14,18 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218161
 
 오픈AI "최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔"
 https://www.aitimes.com/news/articleView.html?idxno=218157
-
-아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건
-https://www.aitimes.com/news/articleView.html?idxno=218155
-
-중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매
-https://www.aitimes.com/news/articleView.html?idxno=218154
-
-퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해
-https://www.aitimes.com/news/articleView.html?idxno=218153
-
-앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인
-https://www.aitimes.com/news/articleView.html?idxno=218152
-
-KT, 임원 25% 줄이고 AX 조직 재편…"젊은 리더·실행 중심 확실 성장"
-https://www.aitimes.com/news/articleView.html?idxno=218151
