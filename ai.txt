@@ -1,5 +1,8 @@
 🤖 26년 12월 7일 월요일 AI 뉴스
 
+비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여
+https://www.aitimes.com/news/articleView.html?idxno=218174
+
 미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단
 https://www.aitimes.com/news/articleView.html?idxno=218165
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218152
 
 KT, 임원 25% 줄이고 AX 조직 재편…"젊은 리더·실행 중심 확실 성장"
 https://www.aitimes.com/news/articleView.html?idxno=218151
-
-알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열
-https://www.aitimes.com/news/articleView.html?idxno=218150
