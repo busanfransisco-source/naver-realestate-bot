@@ -1,8 +1,12 @@
 {
-  "updated_at_kst": "2026-12-07 11:08:59",
+  "updated_at_kst": "2026-12-07 11:11:08",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 7일 월요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "국토부, '도시재생혁신지구'로 제주 탑동",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053331"
+    },
     {
       "title": "철도노조 10일 총파업 분수령…8일 교섭 앞두고 쟁점은",
       "url": "https://n.news.naver.com/mnews/article/421/0009330231"
@@ -38,10 +42,6 @@
     {
       "title": "제주 탑동 낡은 해변공연장, 창업·문화 복합거점으로 바뀐다",
       "url": "https://n.news.naver.com/mnews/article/016/0002733421"
-    },
-    {
-      "title": "AI로 17년 정비기록 활용…대전교통공사 철도안전 최우수",
-      "url": "https://n.news.naver.com/mnews/article/014/0005615236"
     }
   ]
 }
