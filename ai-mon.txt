@@ -1,5 +1,8 @@
 🤖 26년 12월 7일 월요일 AI 뉴스
 
+클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”
+https://www.aitimes.com/news/articleView.html?idxno=218195
+
 아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영
 https://www.aitimes.com/news/articleView.html?idxno=218194
 
@@ -15,6 +18,9 @@ https://www.aitimes.com/news/articleView.html?idxno=218191
 깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러
 https://www.aitimes.com/news/articleView.html?idxno=218190
 
+구글 "AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도"
+https://www.aitimes.com/news/articleView.html?idxno=218188
+
 구글 딥마인드, 논문 수만 편 ‘린’으로 변환…수학 증명 라이브러리 공개
 https://www.aitimes.com/news/articleView.html?idxno=218187
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218186
 
 AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식
 https://www.aitimes.com/news/articleView.html?idxno=218185
-
-플리토, 실리콘밸리에 법인 설립…고품질 AI 데이터로 현지 공략
-https://www.aitimes.com/news/articleView.html?idxno=218184
-
-AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서
-https://www.aitimes.com/news/articleView.html?idxno=218183
