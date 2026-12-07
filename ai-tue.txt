@@ -1,31 +1,31 @@
-🤖 26년 12월 1일 화요일 AI 뉴스
+🤖 26년 12월 8일 화요일 AI 뉴스
 
-노타, SBVA·SK네트웍스 등서 334억 투자 유치…"AI 추론 최적화 글로벌 확대"
-https://www.aitimes.com/news/articleView.html?idxno=218003
+클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”
+https://www.aitimes.com/news/articleView.html?idxno=218195
 
-오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파
-https://www.aitimes.com/news/articleView.html?idxno=218001
+아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영
+https://www.aitimes.com/news/articleView.html?idxno=218194
 
-'슬로파간다', 옥스퍼드 올해의 단어 선정..."AI로 만든 저품질 선전물"
-https://www.aitimes.com/news/articleView.html?idxno=217999
+무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모
+https://www.aitimes.com/news/articleView.html?idxno=218193
 
-크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립
-https://www.aitimes.com/news/articleView.html?idxno=217998
+KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다
+https://www.aitimes.com/news/articleView.html?idxno=218192
 
-EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진
-https://www.aitimes.com/news/articleView.html?idxno=217997
+월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원
+https://www.aitimes.com/news/articleView.html?idxno=218191
 
-메타 '뮤즈', AI 쇼핑 실험서 한계 드러내...11차례 구매 난항
-https://www.aitimes.com/news/articleView.html?idxno=217996
+깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러
+https://www.aitimes.com/news/articleView.html?idxno=218190
 
-구글, 검색 기록 유지하면서 AI 학습 거부 가능
-https://www.aitimes.com/news/articleView.html?idxno=217995
+구글 "AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도"
+https://www.aitimes.com/news/articleView.html?idxno=218188
 
-사카나 AI CEO "파운데이션 모델, 사상 가장 빠른 가치 하락 자산"
-https://www.aitimes.com/news/articleView.html?idxno=217994
+구글 딥마인드, 논문 수만 편 ‘린’으로 변환…수학 증명 라이브러리 공개
+https://www.aitimes.com/news/articleView.html?idxno=218187
 
-딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대
-https://www.aitimes.com/news/articleView.html?idxno=217993
+LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축
+https://www.aitimes.com/news/articleView.html?idxno=218186
 
-LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개
-https://www.aitimes.com/news/articleView.html?idxno=217992
+AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식
+https://www.aitimes.com/news/articleView.html?idxno=218185
