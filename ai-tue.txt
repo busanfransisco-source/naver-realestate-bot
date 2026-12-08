@@ -1,5 +1,8 @@
 🤖 26년 12월 8일 화요일 AI 뉴스
 
+오픈AI "학교 총격범 요청 1800회 거부"…WSJ "유해 답변도 수백건"
+https://www.aitimes.com/news/articleView.html?idxno=218225
+
 카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작
 https://www.aitimes.com/news/articleView.html?idxno=218222
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218209
 
 SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입
 https://www.aitimes.com/news/articleView.html?idxno=218206
-
-엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세
-https://www.aitimes.com/news/articleView.html?idxno=218205
