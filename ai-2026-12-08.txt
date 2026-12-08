@@ -1,5 +1,11 @@
 🤖 26년 12월 8일 화요일 AI 뉴스
 
+아모데이 "전 세계 AI 개발 일시 중단 지지...중국 동참이 조건"
+https://www.aitimes.com/news/articleView.html?idxno=218199
+
+테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질
+https://www.aitimes.com/news/articleView.html?idxno=218198
+
 클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”
 https://www.aitimes.com/news/articleView.html?idxno=218195
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218188
 
 구글 딥마인드, 논문 수만 편 ‘린’으로 변환…수학 증명 라이브러리 공개
 https://www.aitimes.com/news/articleView.html?idxno=218187
-
-LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축
-https://www.aitimes.com/news/articleView.html?idxno=218186
-
-AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식
-https://www.aitimes.com/news/articleView.html?idxno=218185
