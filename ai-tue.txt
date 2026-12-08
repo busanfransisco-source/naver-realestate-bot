@@ -3,6 +3,9 @@
 카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작
 https://www.aitimes.com/news/articleView.html?idxno=218222
 
+네이버, '서울 월드 모델 2' 공개…AI가 실제 도시 시뮬레이션
+https://www.aitimes.com/news/articleView.html?idxno=218221
+
 엔비디아 주주, 젠슨 황과 이사회 제소…복귀 결정 책임 추궁
 https://www.aitimes.com/news/articleView.html?idxno=218218
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218206
 
 엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세
 https://www.aitimes.com/news/articleView.html?idxno=218205
-
-코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시
-https://www.aitimes.com/news/articleView.html?idxno=218204
