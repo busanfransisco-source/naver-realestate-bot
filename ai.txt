@@ -1,7 +1,19 @@
 🤖 26년 12월 8일 화요일 AI 뉴스
 
+스파크랩, AI 네이티브 창업 프로그램 '스파크클로' 2기 모집
+https://www.aitimes.com/news/articleView.html?idxno=218209
+
+SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입
+https://www.aitimes.com/news/articleView.html?idxno=218206
+
+엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세
+https://www.aitimes.com/news/articleView.html?idxno=218205
+
 코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시
 https://www.aitimes.com/news/articleView.html?idxno=218204
+
+구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상
+https://www.aitimes.com/news/articleView.html?idxno=218203
 
 메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급
 https://www.aitimes.com/news/articleView.html?idxno=218202
@@ -15,17 +27,5 @@ https://www.aitimes.com/news/articleView.html?idxno=218199
 테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질
 https://www.aitimes.com/news/articleView.html?idxno=218198
 
-클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”
-https://www.aitimes.com/news/articleView.html?idxno=218195
-
-아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영
-https://www.aitimes.com/news/articleView.html?idxno=218194
-
-무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모
-https://www.aitimes.com/news/articleView.html?idxno=218193
-
-KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다
-https://www.aitimes.com/news/articleView.html?idxno=218192
-
-월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원
-https://www.aitimes.com/news/articleView.html?idxno=218191
+나델라 "최고 모델이 능사 아니다…'비용 대비 성과'가 AI 경쟁력"
+https://www.aitimes.com/news/articleView.html?idxno=218196
