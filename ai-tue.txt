@@ -1,5 +1,11 @@
 🤖 26년 12월 8일 화요일 AI 뉴스
 
+카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작
+https://www.aitimes.com/news/articleView.html?idxno=218222
+
+엔비디아 주주, 젠슨 황과 이사회 제소…복귀 결정 책임 추궁
+https://www.aitimes.com/news/articleView.html?idxno=218218
+
 오퍼스 5.5, 기업 업무 지시 42.8% 임의 변경…타사 모델 평균의 7배
 https://www.aitimes.com/news/articleView.html?idxno=218217
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218205
 
 코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시
 https://www.aitimes.com/news/articleView.html?idxno=218204
-
-구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상
-https://www.aitimes.com/news/articleView.html?idxno=218203
-
-메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급
-https://www.aitimes.com/news/articleView.html?idxno=218202
