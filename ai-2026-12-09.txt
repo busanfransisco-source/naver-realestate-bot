@@ -1,5 +1,11 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로
+https://www.aitimes.com/news/articleView.html?idxno=218236
+
+구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로
+https://www.aitimes.com/news/articleView.html?idxno=218235
+
 이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화
 https://www.aitimes.com/news/articleView.html?idxno=218233
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218227
 
 오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고
 https://www.aitimes.com/news/articleView.html?idxno=218226
-
-오픈AI "학교 총격범 요청 1800회 거부"…WSJ "유해 답변도 수백건"
-https://www.aitimes.com/news/articleView.html?idxno=218225
-
-미국 기업 74% "5년 내 지능형 로봇 도입"…현재 도입은 4% 그쳐
-https://www.aitimes.com/news/articleView.html?idxno=218224

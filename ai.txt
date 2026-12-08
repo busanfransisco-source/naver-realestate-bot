@@ -1,6 +1,9 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
-구글, &apos;나노 바나나 3&apos; 출시…이미지 생성 넘어 전문 편집 도구로
+메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로
+https://www.aitimes.com/news/articleView.html?idxno=218236
+
+구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로
 https://www.aitimes.com/news/articleView.html?idxno=218235
 
 이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화
@@ -9,10 +12,10 @@ https://www.aitimes.com/news/articleView.html?idxno=218233
 캘리포니아, AI 기업에 안전 감사관 배치 추진...모델 개발 중단 권한도
 https://www.aitimes.com/news/articleView.html?idxno=218232
 
-메타, 유럽서 AI 에이전트 &apos;뮤즈&apos; 출시...개인 AI 시장 경쟁 본격화
+메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화
 https://www.aitimes.com/news/articleView.html?idxno=218231
 
-KT·엔비디아, &apos;AI 기반 6G&apos; 공동 연구…피지컬 AI 네트워크 선점 나서
+KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서
 https://www.aitimes.com/news/articleView.html?idxno=218230
 
 AI 검색 광고 시장 내년 229억달러 전망…1년 만에 2.3배 성장
@@ -21,11 +24,8 @@ https://www.aitimes.com/news/articleView.html?idxno=218229
 뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구
 https://www.aitimes.com/news/articleView.html?idxno=218228
 
-수노, AI 음악에 &apos;인간 창작&apos; 배지 도입...수익화 제한 대응
+수노, AI 음악에 '인간 창작' 배지 도입...수익화 제한 대응
 https://www.aitimes.com/news/articleView.html?idxno=218227
 
 오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고
 https://www.aitimes.com/news/articleView.html?idxno=218226
-
-오픈AI "학교 총격범 요청 1800회 거부"…WSJ "유해 답변도 수백건"
-https://www.aitimes.com/news/articleView.html?idxno=218225
