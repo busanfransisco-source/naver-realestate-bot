@@ -3,6 +3,9 @@
 이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화
 https://www.aitimes.com/news/articleView.html?idxno=218233
 
+캘리포니아, AI 기업에 안전 감사관 배치 추진...모델 개발 중단 권한도
+https://www.aitimes.com/news/articleView.html?idxno=218232
+
 메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화
 https://www.aitimes.com/news/articleView.html?idxno=218231
 
@@ -12,20 +15,17 @@ https://www.aitimes.com/news/articleView.html?idxno=218230
 AI 검색 광고 시장 내년 229억달러 전망…1년 만에 2.3배 성장
 https://www.aitimes.com/news/articleView.html?idxno=218229
 
+뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구
+https://www.aitimes.com/news/articleView.html?idxno=218228
+
+수노, AI 음악에 '인간 창작' 배지 도입...수익화 제한 대응
+https://www.aitimes.com/news/articleView.html?idxno=218227
+
+오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고
+https://www.aitimes.com/news/articleView.html?idxno=218226
+
 오픈AI "학교 총격범 요청 1800회 거부"…WSJ "유해 답변도 수백건"
 https://www.aitimes.com/news/articleView.html?idxno=218225
 
 미국 기업 74% "5년 내 지능형 로봇 도입"…현재 도입은 4% 그쳐
 https://www.aitimes.com/news/articleView.html?idxno=218224
-
-카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작
-https://www.aitimes.com/news/articleView.html?idxno=218222
-
-네이버, '서울 월드 모델 2' 공개…AI가 실제 도시 시뮬레이션
-https://www.aitimes.com/news/articleView.html?idxno=218221
-
-엔비디아 주주, 젠슨 황과 이사회 제소…복귀 결정 책임 추궁
-https://www.aitimes.com/news/articleView.html?idxno=218218
-
-오퍼스 5.5, 기업 업무 지시 42.8% 임의 변경…타사 모델 평균의 7배
-https://www.aitimes.com/news/articleView.html?idxno=218217
