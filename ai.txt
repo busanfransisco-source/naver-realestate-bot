@@ -1,5 +1,17 @@
 🤖 26년 12월 8일 화요일 AI 뉴스
 
+오퍼스 5.5, 기업 업무 지시 42.8% 임의 변경…타사 모델 평균의 7배
+https://www.aitimes.com/news/articleView.html?idxno=218217
+
+알리바바, 한 번에 45초 영상 생성하는 '해피완' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218215
+
+오픈AI, 일부 코덱스 사용자에 'GPT-6.3 아스트라' 테스트 정황
+https://www.aitimes.com/news/articleView.html?idxno=218214
+
+엔비디아, 중국과 맺은 '비밀 협정'…딥시크 AI 개발에도 영향
+https://www.aitimes.com/news/articleView.html?idxno=218210
+
 스파크랩, AI 네이티브 창업 프로그램 '스파크클로' 2기 모집
 https://www.aitimes.com/news/articleView.html?idxno=218209
 
@@ -17,15 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218203
 
 메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급
 https://www.aitimes.com/news/articleView.html?idxno=218202
-
-엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성
-https://www.aitimes.com/news/articleView.html?idxno=218201
-
-아모데이 "전 세계 AI 개발 일시 중단 지지...중국 동참이 조건"
-https://www.aitimes.com/news/articleView.html?idxno=218199
-
-테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질
-https://www.aitimes.com/news/articleView.html?idxno=218198
-
-나델라 "최고 모델이 능사 아니다…'비용 대비 성과'가 AI 경쟁력"
-https://www.aitimes.com/news/articleView.html?idxno=218196
