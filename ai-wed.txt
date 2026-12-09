@@ -1,5 +1,11 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+앤트로픽, '클로드' 암호 해독 연구 금지...전문 연구자도 제한
+https://www.aitimes.com/news/articleView.html?idxno=218241
+
+삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수
+https://www.aitimes.com/news/articleView.html?idxno=218240
+
 AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성
 https://www.aitimes.com/news/articleView.html?idxno=218237
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218230
 
 AI 검색 광고 시장 내년 229억달러 전망…1년 만에 2.3배 성장
 https://www.aitimes.com/news/articleView.html?idxno=218229
-
-뉴욕타임스, 스페이스X 저작권 침해로 제소…수십억달러 배상 요구
-https://www.aitimes.com/news/articleView.html?idxno=218228
-
-수노, AI 음악에 '인간 창작' 배지 도입...수익화 제한 대응
-https://www.aitimes.com/news/articleView.html?idxno=218227
