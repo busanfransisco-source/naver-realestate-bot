@@ -1,5 +1,8 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성
+https://www.aitimes.com/news/articleView.html?idxno=218237
+
 메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로
 https://www.aitimes.com/news/articleView.html?idxno=218236
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218228
 
 수노, AI 음악에 '인간 창작' 배지 도입...수익화 제한 대응
 https://www.aitimes.com/news/articleView.html?idxno=218227
-
-오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고
-https://www.aitimes.com/news/articleView.html?idxno=218226
