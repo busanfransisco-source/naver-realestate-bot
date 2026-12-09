@@ -1,31 +1,31 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
-구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상
-https://www.aitimes.com/news/articleView.html?idxno=218203
+구글, &apos;제미나이 에이전트&apos; 출시...클로드·GPT·MS 365까지 품었다
+https://www.aitimes.com/news/articleView.html?idxno=218273
 
-AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성
-https://www.aitimes.com/news/articleView.html?idxno=218142
+중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동
+https://www.aitimes.com/news/articleView.html?idxno=218272
 
-네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한
-https://www.aitimes.com/news/articleView.html?idxno=218106
+독일, 주택용 태양광 고정가격 매입 2030년까지 유지 추진…10일 법안 표결
+https://www.aitimes.com/news/articleView.html?idxno=218270
 
-구글, '제미나이 4 네온'으로 기업 시장 약진...안티그래비티 500만명
-https://www.aitimes.com/news/articleView.html?idxno=218180
+앤트로픽 연구원, 클로드로 수학 난제 &apos;abc 추측&apos; 증명 주장
+https://www.aitimes.com/news/articleView.html?idxno=218269
 
-중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문
-https://www.aitimes.com/news/articleView.html?idxno=218136
+셍슈 AI, 실시간 AI 아바타·영상 편집 모델 &apos;비두 S3&apos; 공개
+https://www.aitimes.com/news/articleView.html?idxno=218268
 
-앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체
-https://www.aitimes.com/news/articleView.html?idxno=218178
+파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시
+https://www.aitimes.com/news/articleView.html?idxno=218267
 
-월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원
-https://www.aitimes.com/news/articleView.html?idxno=218191
+EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 &apos;게이트키퍼&apos; 지정
+https://www.aitimes.com/news/articleView.html?idxno=218266
 
-앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인
-https://www.aitimes.com/news/articleView.html?idxno=218152
+오픈AI, &apos;코덱스&apos;로 위험도 9.8점 보안 취약점 발견·대응 지원
+https://www.aitimes.com/news/articleView.html?idxno=218265
 
-클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”
-https://www.aitimes.com/news/articleView.html?idxno=218195
+네이버클라우드 "군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야"
+https://www.aitimes.com/news/articleView.html?idxno=218263
 
-오퍼스 5.5, 기업 업무 지시 42.8% 임의 변경…타사 모델 평균의 7배
-https://www.aitimes.com/news/articleView.html?idxno=218217
+AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서
+https://www.aitimes.com/news/articleView.html?idxno=218262
