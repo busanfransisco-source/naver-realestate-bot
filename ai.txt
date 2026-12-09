@@ -1,5 +1,11 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임
+https://www.aitimes.com/news/articleView.html?idxno=218253
+
+NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범
+https://www.aitimes.com/news/articleView.html?idxno=218252
+
 오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견
 https://www.aitimes.com/news/articleView.html?idxno=218251
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218238
 
 AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성
 https://www.aitimes.com/news/articleView.html?idxno=218237
-
-메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로
-https://www.aitimes.com/news/articleView.html?idxno=218236
-
-구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로
-https://www.aitimes.com/news/articleView.html?idxno=218235
