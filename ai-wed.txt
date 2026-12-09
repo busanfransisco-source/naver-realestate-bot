@@ -1,5 +1,17 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+미 국가안보국 "외국 정보기관, 미국 주요 AI 기업 노려"
+https://www.aitimes.com/news/articleView.html?idxno=218261
+
+업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 구현
+https://www.aitimes.com/news/articleView.html?idxno=218260
+
+SKT, '6G 비전 페스트 2026'서 하이퍼 AI 네트워크 공개
+https://www.aitimes.com/news/articleView.html?idxno=218257
+
+구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세
+https://www.aitimes.com/news/articleView.html?idxno=218255
+
 오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임
 https://www.aitimes.com/news/articleView.html?idxno=218253
 
@@ -9,23 +21,11 @@ https://www.aitimes.com/news/articleView.html?idxno=218252
 오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견
 https://www.aitimes.com/news/articleView.html?idxno=218251
 
+미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의
+https://www.aitimes.com/news/articleView.html?idxno=218249
+
 캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가
 https://www.aitimes.com/news/articleView.html?idxno=218248
 
 서울대 '인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표·전시회 개최
 https://www.aitimes.com/news/articleView.html?idxno=218246
-
-삼전닉스 출신 iHW, AA 건전지로 구동하는 뉴로모픽 AI 칩 개발
-https://www.aitimes.com/news/articleView.html?idxno=218244
-
-앤트로픽, '클로드' 암호 해독 연구 금지...전문 연구자도 제한
-https://www.aitimes.com/news/articleView.html?idxno=218241
-
-삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수
-https://www.aitimes.com/news/articleView.html?idxno=218240
-
-AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중
-https://www.aitimes.com/news/articleView.html?idxno=218238
-
-AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성
-https://www.aitimes.com/news/articleView.html?idxno=218237
