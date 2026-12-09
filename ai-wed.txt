@@ -1,10 +1,16 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+네이버클라우드 "군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야"
+https://www.aitimes.com/news/articleView.html?idxno=218263
+
 미 국가안보국 "외국 정보기관, 미국 주요 AI 기업 노려"
 https://www.aitimes.com/news/articleView.html?idxno=218261
 
 업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 구현
 https://www.aitimes.com/news/articleView.html?idxno=218260
+
+AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망
+https://www.aitimes.com/news/articleView.html?idxno=218258
 
 SKT, '6G 비전 페스트 2026'서 하이퍼 AI 네트워크 공개
 https://www.aitimes.com/news/articleView.html?idxno=218257
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218251
 
 미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의
 https://www.aitimes.com/news/articleView.html?idxno=218249
-
-캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가
-https://www.aitimes.com/news/articleView.html?idxno=218248
-
-서울대 '인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표·전시회 개최
-https://www.aitimes.com/news/articleView.html?idxno=218246
