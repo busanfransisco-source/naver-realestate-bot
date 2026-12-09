@@ -1,5 +1,8 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
+구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다
+https://www.aitimes.com/news/articleView.html?idxno=218273
+
 중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동
 https://www.aitimes.com/news/articleView.html?idxno=218272
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218263
 
 AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서
 https://www.aitimes.com/news/articleView.html?idxno=218262
-
-미 국가안보국 "외국 정보기관, 미국 주요 AI 기업 노려"
-https://www.aitimes.com/news/articleView.html?idxno=218261

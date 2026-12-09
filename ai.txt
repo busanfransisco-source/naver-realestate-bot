@@ -1,6 +1,6 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
-구글, &apos;제미나이 에이전트&apos; 출시...클로드·GPT·MS 365까지 품었다
+구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다
 https://www.aitimes.com/news/articleView.html?idxno=218273
 
 중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동
@@ -9,19 +9,19 @@ https://www.aitimes.com/news/articleView.html?idxno=218272
 독일, 주택용 태양광 고정가격 매입 2030년까지 유지 추진…10일 법안 표결
 https://www.aitimes.com/news/articleView.html?idxno=218270
 
-앤트로픽 연구원, 클로드로 수학 난제 &apos;abc 추측&apos; 증명 주장
+앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장
 https://www.aitimes.com/news/articleView.html?idxno=218269
 
-셍슈 AI, 실시간 AI 아바타·영상 편집 모델 &apos;비두 S3&apos; 공개
+셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개
 https://www.aitimes.com/news/articleView.html?idxno=218268
 
 파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시
 https://www.aitimes.com/news/articleView.html?idxno=218267
 
-EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 &apos;게이트키퍼&apos; 지정
+EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정
 https://www.aitimes.com/news/articleView.html?idxno=218266
 
-오픈AI, &apos;코덱스&apos;로 위험도 9.8점 보안 취약점 발견·대응 지원
+오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원
 https://www.aitimes.com/news/articleView.html?idxno=218265
 
 네이버클라우드 "군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야"
