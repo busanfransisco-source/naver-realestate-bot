@@ -1,31 +1,31 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+독일, 주택용 태양광 고정가격 매입 2030년까지 유지 추진…10일 법안 표결
+https://www.aitimes.com/news/articleView.html?idxno=218270
+
+앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장
+https://www.aitimes.com/news/articleView.html?idxno=218269
+
+셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218268
+
+파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시
+https://www.aitimes.com/news/articleView.html?idxno=218267
+
+EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정
+https://www.aitimes.com/news/articleView.html?idxno=218266
+
+오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원
+https://www.aitimes.com/news/articleView.html?idxno=218265
+
 네이버클라우드 "군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야"
 https://www.aitimes.com/news/articleView.html?idxno=218263
+
+AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서
+https://www.aitimes.com/news/articleView.html?idxno=218262
 
 미 국가안보국 "외국 정보기관, 미국 주요 AI 기업 노려"
 https://www.aitimes.com/news/articleView.html?idxno=218261
 
 업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 구현
 https://www.aitimes.com/news/articleView.html?idxno=218260
-
-AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망
-https://www.aitimes.com/news/articleView.html?idxno=218258
-
-SKT, '6G 비전 페스트 2026'서 하이퍼 AI 네트워크 공개
-https://www.aitimes.com/news/articleView.html?idxno=218257
-
-구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세
-https://www.aitimes.com/news/articleView.html?idxno=218255
-
-오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임
-https://www.aitimes.com/news/articleView.html?idxno=218253
-
-NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범
-https://www.aitimes.com/news/articleView.html?idxno=218252
-
-오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견
-https://www.aitimes.com/news/articleView.html?idxno=218251
-
-미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의
-https://www.aitimes.com/news/articleView.html?idxno=218249
