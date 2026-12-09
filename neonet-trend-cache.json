@@ -1,99 +1,99 @@
 {
   "schemaVersion": 1,
   "sourceUrl": "https://www.neonet.co.kr/novo-rebank/view/market_price/RegionMarketPrice.neo",
-  "checkedAtKst": "2026-12-09T23:53:35.371561+09:00",
+  "checkedAtKst": "2026-12-10T01:22:40.564847+09:00",
   "data": {
     "national": {
-      "sale": "0.07",
+      "sale": "0.02",
       "salePrice": 1905,
-      "jeonse": "0.09",
-      "jeonsePrice": 1068
+      "jeonse": "0.08",
+      "jeonsePrice": 1069
     },
     "regions": [
       {
         "region": "서울특별시",
-        "sale": "-0.04",
-        "jeonse": "0.03"
+        "sale": "-0.05",
+        "jeonse": "0.05"
       },
       {
         "region": "신도시",
-        "sale": "0.25",
-        "jeonse": "0.08"
+        "sale": "0.20",
+        "jeonse": "0.20"
       },
       {
         "region": "경기도",
-        "sale": "0.22",
-        "jeonse": "0.16"
+        "sale": "0.19",
+        "jeonse": "0.20"
       },
       {
         "region": "인천광역시",
-        "sale": "0.09",
-        "jeonse": "0.08"
+        "sale": "0.29",
+        "jeonse": "0.29"
       },
       {
         "region": "부산광역시",
-        "sale": "0.14",
-        "jeonse": "0.26"
+        "sale": "-0.05",
+        "jeonse": "-0.04"
       },
       {
         "region": "대구광역시",
-        "sale": "0.04",
-        "jeonse": "0.16"
-      },
-      {
-        "region": "전남광주통합특별시",
-        "sale": "-0.10",
-        "jeonse": "-0.01"
-      },
-      {
-        "region": "대전광역시",
-        "sale": "0.22",
-        "jeonse": "0.10"
-      },
-      {
-        "region": "울산광역시",
-        "sale": null,
+        "sale": "-0.20",
         "jeonse": null
       },
       {
+        "region": "전남광주통합특별시",
+        "sale": "0.23",
+        "jeonse": "0.19"
+      },
+      {
+        "region": "대전광역시",
+        "sale": "0.02",
+        "jeonse": "0.01"
+      },
+      {
+        "region": "울산광역시",
+        "sale": "0.09",
+        "jeonse": "0.03"
+      },
+      {
         "region": "세종특별자치시",
-        "sale": "0.51",
-        "jeonse": "0.53"
+        "sale": "0.02",
+        "jeonse": null
       },
       {
         "region": "경상남도",
-        "sale": "-0.04",
+        "sale": "-0.01",
         "jeonse": "-0.01"
       },
       {
         "region": "경상북도",
-        "sale": null,
-        "jeonse": "0.02"
+        "sale": "-0.01",
+        "jeonse": null
       },
       {
         "region": "전북도",
-        "sale": "0.30",
-        "jeonse": "-0.02"
+        "sale": "0.08",
+        "jeonse": "0.08"
       },
       {
         "region": "충청남도",
-        "sale": "0.01",
-        "jeonse": "0.03"
+        "sale": "-0.23",
+        "jeonse": "0.11"
       },
       {
         "region": "충청북도",
-        "sale": "0.01",
-        "jeonse": "0.09"
+        "sale": "-0.08",
+        "jeonse": "-0.10"
       },
       {
         "region": "강원도",
-        "sale": "-0.06",
-        "jeonse": "0.02"
+        "sale": "0.06",
+        "jeonse": null
       },
       {
         "region": "제주특별자치도",
-        "sale": null,
-        "jeonse": null
+        "sale": "-0.05",
+        "jeonse": "-0.10"
       }
     ]
   }
