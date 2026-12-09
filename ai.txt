@@ -1,5 +1,8 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견
+https://www.aitimes.com/news/articleView.html?idxno=218251
+
 캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가
 https://www.aitimes.com/news/articleView.html?idxno=218248
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218236
 
 구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로
 https://www.aitimes.com/news/articleView.html?idxno=218235
-
-이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화
-https://www.aitimes.com/news/articleView.html?idxno=218233
