@@ -1,10 +1,22 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가
+https://www.aitimes.com/news/articleView.html?idxno=218248
+
+서울대 '인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표·전시회 개최
+https://www.aitimes.com/news/articleView.html?idxno=218246
+
+삼전닉스 출신 iHW, AA 건전지로 구동하는 뉴로모픽 AI 칩 개발
+https://www.aitimes.com/news/articleView.html?idxno=218244
+
 앤트로픽, '클로드' 암호 해독 연구 금지...전문 연구자도 제한
 https://www.aitimes.com/news/articleView.html?idxno=218241
 
 삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수
 https://www.aitimes.com/news/articleView.html?idxno=218240
+
+AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중
+https://www.aitimes.com/news/articleView.html?idxno=218238
 
 AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성
 https://www.aitimes.com/news/articleView.html?idxno=218237
@@ -17,15 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218235
 
 이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화
 https://www.aitimes.com/news/articleView.html?idxno=218233
-
-캘리포니아, AI 기업에 안전 감사관 배치 추진...모델 개발 중단 권한도
-https://www.aitimes.com/news/articleView.html?idxno=218232
-
-메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화
-https://www.aitimes.com/news/articleView.html?idxno=218231
-
-KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서
-https://www.aitimes.com/news/articleView.html?idxno=218230
-
-AI 검색 광고 시장 내년 229억달러 전망…1년 만에 2.3배 성장
-https://www.aitimes.com/news/articleView.html?idxno=218229
