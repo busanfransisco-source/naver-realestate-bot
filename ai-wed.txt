@@ -1,5 +1,8 @@
 🤖 26년 12월 9일 수요일 AI 뉴스
 
+중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동
+https://www.aitimes.com/news/articleView.html?idxno=218272
+
 독일, 주택용 태양광 고정가격 매입 2030년까지 유지 추진…10일 법안 표결
 https://www.aitimes.com/news/articleView.html?idxno=218270
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218262
 
 미 국가안보국 "외국 정보기관, 미국 주요 AI 기업 노려"
 https://www.aitimes.com/news/articleView.html?idxno=218261
-
-업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 구현
-https://www.aitimes.com/news/articleView.html?idxno=218260
