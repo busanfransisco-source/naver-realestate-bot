@@ -1,31 +1,31 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
+이재명 정부, 정부 합동 '국가 사이버안보 전략' 발표
+https://www.aitimes.com/news/articleView.html?idxno=218309
+
+챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로
+https://www.aitimes.com/news/articleView.html?idxno=218308
+
+AI 활용 과학문제 해결 겨루는 'ASK 2027' 참가팀 모집
+https://www.aitimes.com/news/articleView.html?idxno=218306
+
+영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥
+https://www.aitimes.com/news/articleView.html?idxno=218305
+
 미국인 AI 반감 커졌다...젠슨 황에도 부정적 여론 우세
 https://www.aitimes.com/news/articleView.html?idxno=218304
 
+오픈AI, '챗GPT' 폭력 위험 감지 시 대화 종료·계정 정지
+https://www.aitimes.com/news/articleView.html?idxno=218303
+
+오픈AI "챗GPT 일반 질문에 TV 15초 분량 전력...평균은 2분"
+https://www.aitimes.com/news/articleView.html?idxno=218302
+
+앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발
+https://www.aitimes.com/news/articleView.html?idxno=218300
+
+메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'
+https://www.aitimes.com/news/articleView.html?idxno=218299
+
 국세청, AI 검색 장착한 ‘홈택스' 앱 개통
 https://www.aitimes.com/news/articleView.html?idxno=218297
-
-에이티넘, 1조 규모 초대형 벤처펀드 결성
-https://www.aitimes.com/news/articleView.html?idxno=218295
-
-구글, 비트코인 개인 키 해독 시간 '21초'로 줄이는 양자 알고리즘 공개
-https://www.aitimes.com/news/articleView.html?idxno=218293
-
-메가스피드, 엔비디아 칩 중국 밀반출 관여 의혹 부인
-https://www.aitimes.com/news/articleView.html?idxno=218290
-
-모레, 프리뉴와 국방·공공 분야 피지컬AI 사업 협력
-https://www.aitimes.com/news/articleView.html?idxno=218289
-
-SBVA, 로봇 학습 데이터 전문 메카 1700억원 시리즈 C 참여
-https://www.aitimes.com/news/articleView.html?idxno=218288
-
-LGU+, '유독'에 AI 회의록 '티로' 탑재...구독 AI 라인업 확대
-https://www.aitimes.com/news/articleView.html?idxno=218287
-
-딥노이드, KMI에 검진 결과지 오류 탐지 AI ‘딥리뷰’ 첫 공급
-https://www.aitimes.com/news/articleView.html?idxno=218286
-
-오픈AI 이어 클로드로 밀레니엄 난제 '양-밀스 문제' 일부 해결
-https://www.aitimes.com/news/articleView.html?idxno=218285
