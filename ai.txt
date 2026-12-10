@@ -1,5 +1,11 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
+오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진
+https://www.aitimes.com/news/articleView.html?idxno=218313
+
+오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임
+https://www.aitimes.com/news/articleView.html?idxno=218310
+
 이재명 정부, 정부 합동 '국가 사이버안보 전략' 발표
 https://www.aitimes.com/news/articleView.html?idxno=218309
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218302
 
 앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발
 https://www.aitimes.com/news/articleView.html?idxno=218300
-
-메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'
-https://www.aitimes.com/news/articleView.html?idxno=218299
-
-국세청, AI 검색 장착한 ‘홈택스' 앱 개통
-https://www.aitimes.com/news/articleView.html?idxno=218297
