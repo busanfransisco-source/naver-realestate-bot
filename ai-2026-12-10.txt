@@ -1,5 +1,11 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
+메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화
+https://www.aitimes.com/news/articleView.html?idxno=218278
+
+[기고] AI가 학과는 추천해 줘도, 길까지 정해 줄 수 있을까?
+https://www.aitimes.com/news/articleView.html?idxno=218275
+
 구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다
 https://www.aitimes.com/news/articleView.html?idxno=218273
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218266
 
 오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원
 https://www.aitimes.com/news/articleView.html?idxno=218265
-
-네이버클라우드 "군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야"
-https://www.aitimes.com/news/articleView.html?idxno=218263
-
-AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서
-https://www.aitimes.com/news/articleView.html?idxno=218262
