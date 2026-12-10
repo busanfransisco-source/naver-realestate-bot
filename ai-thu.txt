@@ -1,5 +1,11 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
+LGU+, '유독'에 AI 회의록 '티로' 탑재...구독 AI 라인업 확대
+https://www.aitimes.com/news/articleView.html?idxno=218287
+
+SKT, 노타와 'A.X K2' 경량화...'모두의 AI' 응답 속도 높인다
+https://www.aitimes.com/news/articleView.html?idxno=218281
+
 메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화
 https://www.aitimes.com/news/articleView.html?idxno=218278
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218268
 
 파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시
 https://www.aitimes.com/news/articleView.html?idxno=218267
-
-EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정
-https://www.aitimes.com/news/articleView.html?idxno=218266
-
-오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원
-https://www.aitimes.com/news/articleView.html?idxno=218265
