@@ -1,8 +1,12 @@
 {
-  "updated_at_kst": "2026-12-10 18:50:57",
+  "updated_at_kst": "2026-12-10 19:00:03",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 10일 목요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "'안성 교량 붕괴' 현대엔지니어링, 8개월 영업정지 피했다",
+      "url": "https://n.news.naver.com/mnews/article/003/0014376706"
+    },
     {
       "title": "DL이앤씨, CDP 기후변화 대응 평가 ‘A등급’",
       "url": "https://n.news.naver.com/mnews/article/014/0005617554"
@@ -38,10 +42,6 @@
     {
       "title": "LH, 병상 아이들에 크리스마스 선물",
       "url": "https://n.news.naver.com/mnews/article/014/0005617519"
-    },
-    {
-      "title": "퇴근 후 호스텔 운영 가능할까…직장인이 놓치기 쉬운 숙박업의 현실",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364422"
     }
   ]
 }
