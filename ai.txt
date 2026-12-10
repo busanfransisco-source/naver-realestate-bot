@@ -1,5 +1,8 @@
 🤖 26년 12월 10일 목요일 AI 뉴스
 
+미국인 AI 반감 커졌다...젠슨 황에도 부정적 여론 우세
+https://www.aitimes.com/news/articleView.html?idxno=218304
+
 국세청, AI 검색 장착한 ‘홈택스' 앱 개통
 https://www.aitimes.com/news/articleView.html?idxno=218297
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218286
 
 오픈AI 이어 클로드로 밀레니엄 난제 '양-밀스 문제' 일부 해결
 https://www.aitimes.com/news/articleView.html?idxno=218285
-
-SKT, 노타와 'A.X K2' 경량화...'모두의 AI' 응답 속도 높인다
-https://www.aitimes.com/news/articleView.html?idxno=218281
