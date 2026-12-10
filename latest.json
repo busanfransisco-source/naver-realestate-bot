@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-10 19:52:39",
+  "updated_at_kst": "2026-12-10 20:53:21",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 10일 목요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "92주 만에…분당 아파트도 하락",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488327"
+    },
+    {
+      "title": "[인사] 국토교통부",
+      "url": "https://n.news.naver.com/mnews/article/119/0003165177"
+    },
     {
       "title": "'안성 교량 붕괴' 현대엔지니어링, 8개월 영업정지 피했다",
       "url": "https://n.news.naver.com/mnews/article/003/0014376706"
@@ -34,14 +42,6 @@
     {
       "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
       "url": "https://n.news.naver.com/mnews/article/015/0005364428"
-    },
-    {
-      "title": "과천·분당·용인 집값도 떨어졌다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364427"
-    },
-    {
-      "title": "LH, 병상 아이들에 크리스마스 선물",
-      "url": "https://n.news.naver.com/mnews/article/014/0005617519"
     }
   ]
 }
