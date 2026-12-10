@@ -51,16 +51,17 @@ class ProductionDataCardsTests(unittest.TestCase):
             self.assertEqual(cards.load_contents(path, now=self.now)['seoulcommerce'], self.seoul)
             self.assertEqual(cards.load_contents(path, now=self.now + timedelta(hours=1))['seoulcommerce'], self.seoul)
 
-    def test_production_main_always_requests_all_data_cards(self):
+    def test_production_main_does_not_read_retired_data(self):
         with patch('production_data_cards.load_contents', return_value={key: cards.pending_body(key) for key in cards.KEYS}), patch('gen_briefing.build_html', return_value='rendered') as build, patch('builtins.open', unittest.mock.mock_open()):
             gen_briefing.main()
-        self.assertEqual(set(build.call_args.kwargs['new_data_contents']), set(cards.KEYS))
+        self.assertEqual(build.call_args.kwargs, {})
 
-    def test_html_has_browser_expiry_gate(self):
+    def test_legacy_inputs_cannot_restore_retired_cards(self):
         content = gen_briefing.build_html(new_data_contents={key: cards.pending_body(key) for key in cards.KEYS})
-        self.assertEqual(content.count('data-data-card="true"'), 3)
+        self.assertEqual(content.count('data-data-card="true"'), 0)
+        for key in cards.KEYS:
+            self.assertNotIn('id="ta-'+key+'"',content)
         self.assertIn('setInterval(refreshDataCardExpiry, 15000)', content)
-        self.assertIn("업데이트됩니다.\\n자동공유 비활성'", content)
 
     def test_non_object_cache_fails_closed(self):
         with tempfile.TemporaryDirectory() as temp:

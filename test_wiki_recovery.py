@@ -111,16 +111,9 @@ class WikiRecoveryTests(unittest.TestCase):
             from bs4 import BeautifulSoup
             soup = BeautifulSoup(page, 'html.parser')
             textarea = soup.select_one('#ta-wikiinterest')
-            self.assertEqual(textarea.get_text().strip(), body)
-            self.assertIn('제외 1개: 재건축', textarea.get_text())
-            button = textarea.find_parent('section').select_one('button.copy-btn')
-            self.assertEqual(button['onclick'], "copySection('wikiinterest', this)")
-            script = next(node.get_text() for node in soup.select('script')
-                          if node.get_text().startswith('window.__content_wikiinterest = '))
-            self.assertEqual(json.loads(script.partition(' = ')[2].rstrip(';')), body)
-            health = next(row for row in inspect(page, self.now) if row['key']=='wikiinterest')
-            self.assertEqual(health['status'], 'ok')
-            self.assertNotIn(cards.WIKI_DELAY_NOTICE, textarea.get_text())
+            self.assertIsNone(textarea)
+            self.assertNotIn('window.__content_wikiinterest',page)
+            self.assertFalse(any(row['key']=='wikiinterest' for row in inspect(page,self.now)))
 
     def test_corrupt_or_future_snapshot_is_not_used_for_display(self):
         for entry in (dict(self.old, expiresAtKst='2099-01-01T00:00:00+09:00'),
@@ -133,12 +126,8 @@ class WikiRecoveryTests(unittest.TestCase):
         entry = dict(self.old, ready=False)
         body = cards.wiki_display_body(entry, self.now)
         page = self.render(body)
-        row = next(r for r in inspect(page, self.now) if r['key'] == 'wikiinterest')
-        self.assertEqual(row['status'], 'delayed')
-        self.assertTrue(row['sourceDelayed'])
-        self.assertFalse(row['issues'])
-        self.assertIn('data-preserve-source="true"', page)
-        self.assertEqual(REPAIR['wikiinterest'], 'ensure_wiki_daily.py')
+        self.assertFalse(any(row['key']=='wikiinterest' for row in inspect(page,self.now)))
+        self.assertNotIn('wikiinterest',REPAIR)
 
     def test_old_page_gets_browser_retention_instead_of_erasing_body(self):
         page = self.render(self.fresh)
@@ -186,8 +175,7 @@ assert.equal(ta.value, EXPECTED);
         with patch.object(audit, 'load_contents', return_value=expected):
             result = audit.assess(cache, self.render(body), cache, self.now)
         self.assertTrue(result['deploymentMatched'])
-        self.assertTrue(result['cards']['wikiinterest']['retainedForDisplay'])
-        self.assertFalse(result['cards']['wikiinterest']['sourceUsableNow'])
+        self.assertNotIn('wikiinterest',result['cards'])
 
     def test_only_production_opt_in_can_retrieve_a_delayed_digest(self):
         from preview_daily_data_cards import preview_contents
@@ -220,18 +208,16 @@ assert.equal(ta.value, EXPECTED);
                 self.assertTrue(recover(path, now=self.now))
                 collect.assert_not_called()
 
-    def test_existing_daytime_workflows_recheck_wiki_and_keep_cache(self):
-        for workflow in ('manual-briefing', 'daily-data-cards'):
-            text = Path(f'.github/workflows/{workflow}.yml').read_text(encoding='utf-8')
-            if workflow == 'manual-briefing':
-                from collect_briefing import GROUPS
-                self.assertIn('python collect_briefing.py', text)
-                self.assertIn(('data_cards', ('ensure_wiki_daily.py', 'ensure_seoul_daily.py')), GROUPS)
-            else:
-                self.assertIn('python ensure_wiki_daily.py', text)
-            self.assertIn('git add data-cards.json', text)
-        text = Path('.github/workflows/naver-realestate.yml').read_text(encoding='utf-8')
-        self.assertIn('git add data-cards.json', text[text.index('briefing_health.py --repair'):])
+    def test_live_workflows_no_longer_schedule_retired_sources(self):
+        from collect_briefing import SCRIPTS
+        self.assertNotIn('ensure_wiki_daily.py',SCRIPTS)
+        self.assertNotIn('ensure_seoul_daily.py',SCRIPTS)
+        text=Path('.github/workflows/daily-data-cards.yml').read_text(encoding='utf-8')
+        self.assertNotIn('python ensure_wiki_daily.py',text)
+        self.assertNotIn('python ensure_seoul_daily.py',text)
+        self.assertIn('python supply_demand.py',text)
+        capture=Path('.github/workflows/seoul-time-capture.yml').read_text(encoding='utf-8')
+        self.assertNotIn('  schedule:',capture)
 
 
 if __name__ == '__main__':

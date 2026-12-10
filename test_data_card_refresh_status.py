@@ -23,12 +23,14 @@ class RefreshStatusTests(unittest.TestCase):
         self.assertEqual(failure_reason(SourceUnavailable('서울 상권 최근 30분 자료가 대상 장소의 75%에 못 미칩니다')),
                          '원자료 기준시각 또는 최신 표본 부족')
 
-    def test_workflow_retry_and_failed_status_preserve_publish(self):
+    def test_retired_source_refreshes_are_removed_but_kb_keeps_failure_reporting(self):
         workflow = Path('.github/workflows/daily-data-cards.yml').read_text(encoding='utf-8')
-        self.assertIn('for attempt in 1 2', workflow)
-        self.assertIn('--require-fresh', workflow)
+        self.assertNotIn('production_data_cards.py --collect', workflow)
+        self.assertNotIn('ensure_wiki_daily.py', workflow)
+        self.assertNotIn('ensure_seoul_daily.py', workflow)
+        self.assertIn('python supply_demand.py',workflow)
         self.assertIn('continue-on-error: true', workflow)
-        self.assertIn("steps.collect.outcome == 'failure'", workflow)
+        self.assertIn("steps.supply.outcome == 'failure'", workflow)
 
 
 if __name__ == '__main__':

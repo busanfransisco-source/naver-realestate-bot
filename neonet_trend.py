@@ -67,6 +67,9 @@ def display(value):
 
 
 def format_digest(snapshot):
+    if snapshot.get('mode') == 'regional_max_latest':
+        from regional_weekly import format_digest as regional_digest
+        return regional_digest(snapshot)
     checked = datetime.fromisoformat(snapshot['checkedAtKst'])
     data = snapshot['data']
     national = data['national']
@@ -133,7 +136,10 @@ def publish(content, now):
         Path(name).write_text(content + '\n', encoding='utf-8')
 
 
-def collect(*, now=None, path=CACHE, session=requests):
+def collect(*, now=None, path=CACHE, session=requests, include_kb=True):
+    if include_kb:
+        from regional_weekly import collect as regional_collect
+        return regional_collect(now=now, path=path, session=session)
     now = now or datetime.now(KST)
     try:
         data = fetch_snapshot(session)

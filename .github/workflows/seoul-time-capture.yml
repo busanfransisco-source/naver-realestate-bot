@@ -7,11 +7,7 @@ on:
         type: choice
         options: ['12', '18']
         default: '12'
-  schedule:
-    # Start early to absorb schedule delay; the runner waits for actual source time.
-    # UTC23:47 = KST08:47 -> noon; UTC05:47 = KST14:47 ->18:00.
-    - cron: '47 23 * * *'
-    - cron: '47 5 * * *'
+  # Retired from the briefing on 2026-12-10. No scheduled collection.
 permissions:
   contents: write
 jobs:

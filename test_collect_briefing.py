@@ -52,7 +52,9 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(outcomes["weather_fetch.py"], "failed")
         self.assertEqual(outcomes["market_fetch.py"], "failed")
         self.assertEqual(outcomes["fortune_fetch.py"], "ok")
-        self.assertEqual(outcomes["ensure_seoul_daily.py"], "ok")
+        self.assertEqual(outcomes["supply_demand.py"], "ok")
+        self.assertNotIn('ensure_seoul_daily.py',outcomes)
+        self.assertNotIn('ensure_wiki_daily.py',outcomes)
         self.assertEqual(len(outcomes), len(collection.SCRIPTS))
 
     def test_source_credentials_stay_with_their_existing_collectors(self):

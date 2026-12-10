@@ -12,9 +12,10 @@ class HealthTests(unittest.TestCase):
         return ''.join(f'<section class="card" data-slot="{SLOT_BY_KEY[k]}"><textarea id="ta-{k}">2026-10-06\n' +
                        '자료 설명입니다. ' * 40 + '</textarea></section>' for k in KEYS)
 
-    def test_all_30_checked_and_partial_gold_rejected(self):
+    def test_all_27_active_cards_checked_and_partial_gold_rejected(self):
         rows = inspect(self.page(), datetime(2026, 10, 6, 15, tzinfo=KST))
-        self.assertEqual(len(rows), 30)
+        self.assertEqual(len(rows), 27)
+        self.assertFalse({'seoulcommerce','cryptofear','wikiinterest'} & {row['key'] for row in rows})
         row = next(r for r in rows if r['key'] == 'metalcoin')
         self.assertEqual(row['status'], 'failed')
         self.assertIn('missing required item: 국제 금', row['issues'])
@@ -69,18 +70,13 @@ class HealthTests(unittest.TestCase):
         self.assertGreater(fortune.index('python verify_fortune_publication.py'), fortune.index('git push'))
         self.assertNotIn('briefing_health.py --url', fortune)
 
-    def test_seoul_previous_day_is_accepted_only_when_both_slots_exist(self):
-        from production_data_cards import card_metadata
-        body = '📍 서울 주요 상권\n기준일: 2026-10-05 (전날 · KST)\n🕛 전날 정오 기준\n🌆 전날 오후 6시 기준\n'+'관찰 자료입니다. '*30
-        page = self.page()
-        start = page.index('id="ta-seoulcommerce">')+len('id="ta-seoulcommerce">')
-        end = page.index('</textarea>',start)
-        page = page[:start]+body+page[end:]
-        row = inspect(page,datetime(2026,10,6,9,tzinfo=KST))[KEYS.index('seoulcommerce')]
-        self.assertEqual(row['status'],'ok')
-        page = page.replace('관찰 자료입니다.','미수집',1)
-        row = inspect(page,datetime(2026,10,6,9,tzinfo=KST))[KEYS.index('seoulcommerce')]
-        self.assertEqual(row['status'],'failed')
+    def test_retired_cards_are_not_health_or_recovery_targets(self):
+        from briefing_health import REPAIR
+        retired={'seoulcommerce','cryptofear','wikiinterest'}
+        page=self.page()+''.join('<section class="card" data-slot="20"><textarea id="ta-'+k+'">미수집</textarea></section>' for k in retired)
+        rows=inspect(page,datetime(2026,10,6,9,tzinfo=KST))
+        self.assertFalse(retired & {row['key'] for row in rows})
+        self.assertFalse(retired & set(REPAIR))
 
 
 if __name__ == '__main__':

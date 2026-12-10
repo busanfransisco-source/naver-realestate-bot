@@ -1,17 +1,14 @@
-name: Refresh daily data cards and housing supply-demand
+name: Refresh KB housing supply-demand
 on:
   workflow_dispatch:
     inputs:
       card:
         description: Card to refresh
         type: choice
-        default: seoulcommerce
-        options: [seoulcommerce, cryptofear, wikiinterest, supplydemand]
+        default: supplydemand
+        options: [supplydemand]
   schedule:
-    # KST crypto09:15 / wiki10:15. Seoul uses its independent early-start collector.
-    - cron: '15 0 * * *'
-    - cron: '15 1 * * *'
-    # PC-independent catch-up samples. Actual source clocks remain visible.
+    # Keep the existing daytime KB catch-up schedule; retired sources are not collected.
     - cron: '17,47 0-12 * * *'
 permissions:
   contents: write
@@ -30,50 +27,21 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
-      - name: Collect fresh source snapshots (no power calls)
-        if: inputs.card != 'supplydemand'
-        id: collect
-        continue-on-error: true
-        run: |
-          for attempt in 1 2; do
-            if python production_data_cards.py --collect --card "$REFRESH_CARD" --require-fresh; then
-              exit 0
-            fi
-            if [ "$attempt" = "2" ]; then
-              exit 1
-            fi
-            echo "Source refresh rejected; retrying once after 30 seconds."
-            sleep 30
-          done
-        env:
-          REFRESH_CARD: ${{ inputs.card || (github.event.schedule == '15 0 * * *' && 'cryptofear') || (github.event.schedule == '15 1 * * *' && 'wikiinterest') || 'seoulcommerce' }}
-          SEOUL_OPEN_DATA_KEY: ${{ secrets.SEOUL_OPEN_DATA_KEY }}
-      - name: Backstop economic reading interest during daytime
-        if: inputs.card != 'supplydemand'
-        run: python ensure_wiki_daily.py || echo "Wiki source delayed; dated previous content remains visible"
-      - name: Backstop missing today Seoul snapshot during daytime
-        if: inputs.card != 'supplydemand'
-        run: python ensure_seoul_daily.py || echo "Seoul source still unavailable; dated snapshot retained"
-        env:
-          SEOUL_OPEN_DATA_KEY: ${{ secrets.SEOUL_OPEN_DATA_KEY }}
       - name: Refresh KB jeonse supply-demand indices
         id: supply
         continue-on-error: true
         run: python supply_demand.py ${{ inputs.card == 'supplydemand' && '--force' || '' }}
-      - name: Publish caches and regenerate all 30 cards
+      - name: Publish KB cache and regenerate 27 active cards
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data-cards.json seoul-time-snapshots.json
           git add supply-demand-cache.json
           git diff --cached --quiet || git commit -m 'Refresh data-card and housing source snapshots'
           git pull --rebase origin main
           python gen_briefing.py
           git add briefing.html
-          git diff --cached --quiet || git commit -m 'Regenerate 30-card briefing from latest sources'
+          git diff --cached --quiet || git commit -m 'Regenerate active briefing from latest sources'
           git push origin HEAD:main
-      - name: Verify public deployment and remaining source lifetime
-        run: python audit_data_cards.py
       - name: Verify every published briefing card
         run: python briefing_health.py --url https://busanfransisco-source.github.io/naver-realestate-bot/briefing.html
       - name: Save per-card health report
@@ -84,14 +52,7 @@ jobs:
           path: briefing-health.json
           retention-days: 7
       - name: Fail visibly when the requested source was not refreshed
-        if: steps.collect.outcome == 'failure' || (inputs.card == 'supplydemand' && steps.supply.outcome == 'failure')
+        if: steps.supply.outcome == 'failure'
         run: |
           echo 'Requested source was not refreshed. Prior dated snapshot was preserved, not reported as new data.'
           exit 1
-      - name: Save source and deployment diagnostics
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: data-card-deployment-audit
-          path: tmp/data-card-deployment-audit.json
-          retention-days: 7

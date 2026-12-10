@@ -13,14 +13,19 @@ from gen_briefing import LIVE_KEYS
 BASE = 'https://busanfransisco-source.github.io/naver-realestate-bot/'
 
 
-def assess(cache, page, public_cache, now):
+def assess(cache, page, public_cache, now, *, active_keys=None):
     soup = BeautifulSoup(page, 'html.parser')
     cards = cache.get('cards', {})
-    expected = load_contents(CACHE, now=now)
+    selected = [key for key in KEYS if key in LIVE_KEYS] if active_keys is None else list(active_keys)
+    expected = load_contents(CACHE, now=now) if selected else {}
     result = {'checkedAtKst': now.isoformat(), 'expectedGeneratedAtKst': cache.get('generatedAtKst'),
               'publicGeneratedAtKst': public_cache.get('generatedAtKst'), 'cards': {}}
-    matched = len(soup.select('section.card')) == len(LIVE_KEYS) and cache == public_cache
-    for key in KEYS:
+    matched = len(soup.select('section.card')) == len(LIVE_KEYS)
+    if active_keys is None:
+        matched = matched and not any(soup.select_one('#ta-'+key) for key in KEYS if key not in LIVE_KEYS)
+    if selected:
+        matched = matched and cache == public_cache
+    for key in selected:
         entry = cards.get(key, {})
         area = soup.select_one('#ta-' + key)
         body_matches = bool(area and area.get_text() == expected[key])
@@ -47,17 +52,21 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--attempts', type=int, default=12)
     args = parser.parse_args()
-    local = json.loads(CACHE.read_text(encoding='utf-8'))
+    active = any(key in LIVE_KEYS for key in KEYS)
+    local = json.loads(CACHE.read_text(encoding='utf-8')) if active else {}
     result = {}
     for attempt in range(args.attempts):
         now = datetime.now(KST)
         try:
-            query = {'verify': local['generatedAtKst'], 'attempt': attempt}
+            query = {'verify': local.get('generatedAtKst',now.isoformat()), 'attempt': attempt}
             page = requests.get(BASE + 'briefing.html', params=query, timeout=15)
             page.raise_for_status()
-            remote = requests.get(BASE + 'data-cards.json', params=query, timeout=15)
-            remote.raise_for_status()
-            result = assess(local, page.text, remote.json(), now)
+            remote_cache = {}
+            if active:
+                remote = requests.get(BASE + 'data-cards.json', params=query, timeout=15)
+                remote.raise_for_status()
+                remote_cache = remote.json()
+            result = assess(local, page.text, remote_cache, now)
         except (requests.RequestException, ValueError):
             result = {'checkedAtKst': now.isoformat(), 'deploymentMatched': False,
                       'failureReason': '공개 배포 조회 또는 형식 검증 실패'}

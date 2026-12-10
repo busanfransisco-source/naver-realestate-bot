@@ -165,7 +165,7 @@ class WeatherRecoveryTests(unittest.TestCase):
         soup = BeautifulSoup(page, 'html.parser')
         body = soup.select_one('#ta-weather').get_text().strip()
         self.assertEqual(body, weather.load_report(NOW))
-        self.assertEqual(len(soup.select('section.card')), 30)
+        self.assertEqual(len(soup.select('section.card')), 27)
         self.assertNotIn(weather.DELAY_NOTICE, body)
         row = next(r for r in briefing_health.inspect(page, NOW) if r['key'] == 'weather')
         self.assertEqual(row['status'], 'ok')

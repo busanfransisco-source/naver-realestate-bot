@@ -62,10 +62,10 @@ class NeonetTrendTests(unittest.TestCase):
             try:
                 session = Mock()
                 session.get.return_value.text = fixture()
-                first = trend.collect(now=datetime(2026,10,5,9,tzinfo=trend.KST), session=session)
+                first = trend.collect(now=datetime(2026,10,5,9,tzinfo=trend.KST), session=session, include_kb=False)
                 original = Path(trend.CACHE).read_bytes()
                 session.get.side_effect = requests.ConnectTimeout()
-                second = trend.collect(now=datetime(2026,10,6,9,tzinfo=trend.KST), session=session)
+                second = trend.collect(now=datetime(2026,10,6,9,tzinfo=trend.KST), session=session, include_kb=False)
                 self.assertEqual(first, second)
                 self.assertEqual(original, Path(trend.CACHE).read_bytes())
                 self.assertNotIn('조회:', second)

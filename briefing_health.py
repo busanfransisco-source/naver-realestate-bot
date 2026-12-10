@@ -25,7 +25,6 @@ REPAIR = {
     'realestate': 'naver_realestate_fetch.py', 'world': 'world_news_fetch.py',
     'finance': 'finance_news_fetch.py', 'ai': 'ai_news_fetch.py',
     'transactions': 'ensure_transactions_daily.py',
-    'wikiinterest': 'ensure_wiki_daily.py',
     'supplydemand': 'supply_demand.py',
 }
 

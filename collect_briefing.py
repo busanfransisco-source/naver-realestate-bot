@@ -19,7 +19,6 @@ GROUPS = (
     ("market", ("market_fetch.py",)),
     ("subscriptions", ("aptinfo_fetch.py",)),
     ("supplydemand", ("supply_demand.py",)),
-    ("data_cards", ("ensure_wiki_daily.py", "ensure_seoul_daily.py")),
 )
 SCRIPTS = frozenset(script for _, scripts in GROUPS for script in scripts)
 SECRET_OWNERS = {"RONE_KEY": "aptinfo_fetch.py", "SEOUL_OPEN_DATA_KEY": "ensure_seoul_daily.py"}

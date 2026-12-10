@@ -178,16 +178,20 @@ NEW_DATA_SECTIONS = [
     ("wikiinterest", "📖 경제 주제 읽기 관심도"),
 ]
 
+# Retired by the user on 2026-12-10. Keep their reserved slots for sender identity.
+RETIRED_DATA_KEYS = frozenset(key for key, _ in NEW_DATA_SECTIONS)
+
 # One stable-ID order for the renderer and health/deployment checks.
-LIVE_KEYS = ([key for key, _, _ in SECTIONS if not key.startswith('analysis') and key != 'supplydemand']
+_STABLE_KEYS = ([key for key, _, _ in SECTIONS if not key.startswith('analysis') and key != 'supplydemand']
              + [f'daily{n}' for n in range(19, 25)] + ['transactions']
              + [key for key, _ in NEW_DATA_SECTIONS]
              + [key for key, _, _ in SECTIONS if key.startswith('analysis')] + ['analysis7', 'supplydemand'])
+LIVE_KEYS = [key for key in _STABLE_KEYS if key not in RETIRED_DATA_KEYS]
 
 # The deployed sender verifies each old heading number against its stable ID.
 # Keep all 1..29 identities intact; new 30 follows 29 at the bottom.
 SLOT_BY_KEY = {key: number for number, key in enumerate(
-    [key for key in LIVE_KEYS if key != 'supplydemand'], 1)}
+    [key for key in _STABLE_KEYS if key != 'supplydemand'], 1)}
 SLOT_BY_KEY['supplydemand'] = 30
 
 
@@ -314,7 +318,7 @@ GATE_SCRIPT_TEMPLATE = """<script src="https://www.gstatic.com/firebasejs/10.7.1
 
 
 def build_html(*, new_data_contents=None):
-    """Render the core cards or the complete 30-card production layout."""
+    """Render 27 active cards. Legacy data-card inputs cannot restore retired cards."""
     if new_data_contents is not None:
         required = {key for key, _ in NEW_DATA_SECTIONS}
         if set(new_data_contents) != required or any(
@@ -344,7 +348,8 @@ def build_html(*, new_data_contents=None):
     ordered.extend(build_rotating_sections(now.date()))
     ordered.append(("transactions", "🏢 전국 신규 등록 실거래가", read_transactions_text(now.date())))
     if new_data_contents is not None:
-        ordered.extend((key, label, new_data_contents[key]) for key, label in NEW_DATA_SECTIONS)
+        ordered.extend((key, label, new_data_contents[key]) for key, label in NEW_DATA_SECTIONS
+                       if key not in RETIRED_DATA_KEYS)
     ordered.extend(section for section in core_sections if section[0].startswith('analysis'))
     ordered.append(("analysis7", "📰 부동산 불장의 진실 정책분석", read_policy_text("analysis7", now)))
     ordered.sort(key=lambda section: SLOT_BY_KEY[section[0]])
@@ -589,8 +594,7 @@ setInterval(refreshDataCardExpiry, 15000);
 
 
 def main():
-    from production_data_cards import load_contents
-    html_content = build_html(new_data_contents=load_contents())
+    html_content = build_html()
     with open("briefing.html", "w", encoding="utf-8") as f:
         f.write(html_content)
     print("briefing.html 생성 완료")

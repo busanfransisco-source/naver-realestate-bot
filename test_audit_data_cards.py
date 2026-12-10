@@ -19,8 +19,8 @@ class AuditTests(unittest.TestCase):
         page = ''.join(sections) + '<script>refreshDataCardExpiry()</script>'
         expected = {key: pending_body(key) for key in KEYS}
         with patch.object(audit, 'load_contents', return_value=expected):
-            self.assertTrue(audit.assess(cache, page, cache, now)['deploymentMatched'])
-            self.assertFalse(audit.assess(cache, page.replace('refreshDataCardExpiry', 'missing'), cache, now)['deploymentMatched'])
+            self.assertTrue(audit.assess(cache, page, cache, now,active_keys=KEYS)['deploymentMatched'])
+            self.assertFalse(audit.assess(cache, page.replace('refreshDataCardExpiry', 'missing'), cache, now,active_keys=KEYS)['deploymentMatched'])
 
     def test_source_cache_difference_is_not_deployment_success(self):
         now = datetime.now(KST)

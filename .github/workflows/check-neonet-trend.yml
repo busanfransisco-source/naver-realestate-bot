@@ -1,4 +1,4 @@
-name: Verify Neonet weekly source
+name: Verify KB and Neonet weekly sources
 on:
   workflow_dispatch:
 permissions:
@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - name: Test parser and live repeatability
+      - name: Test regional selection and verify both live sources without writing data
         run: |
-          python -m unittest test_neonet_trend -v
-          python neonet_trend.py --check
+          python -m unittest test_regional_weekly test_neonet_trend -v
+          python regional_weekly.py --check
