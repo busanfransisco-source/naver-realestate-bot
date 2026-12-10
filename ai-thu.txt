@@ -3,6 +3,9 @@
 암호학자들, 클로드 암호 해독 제한에 반발…“정당한 연구도 차단”
 https://www.aitimes.com/news/articleView.html?idxno=218316
 
+코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야
+https://www.aitimes.com/news/articleView.html?idxno=218314
+
 오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진
 https://www.aitimes.com/news/articleView.html?idxno=218313
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218304
 
 오픈AI, '챗GPT' 폭력 위험 감지 시 대화 종료·계정 정지
 https://www.aitimes.com/news/articleView.html?idxno=218303
-
-오픈AI "챗GPT 일반 질문에 TV 15초 분량 전력...평균은 2분"
-https://www.aitimes.com/news/articleView.html?idxno=218302
