@@ -114,7 +114,7 @@ class DailyRotationTests(unittest.TestCase):
     def test_empty_old_sections_do_not_shift_slots(self):
         with patch.object(gen_briefing, 'read_section_text', return_value=''):
             page = gen_briefing.build_html()
-        self.assertEqual(page.count('<section class="card"'), 27)
+        self.assertEqual(page.count('<section class="card"'), 28)
         for number in range(13, 19):
             self.assertIn(f'data-slot="{number}"', page)
             self.assertIn(f'id="ta-daily{number + 6}"', page)

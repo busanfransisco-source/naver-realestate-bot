@@ -12,9 +12,9 @@ class HealthTests(unittest.TestCase):
         return ''.join(f'<section class="card" data-slot="{SLOT_BY_KEY[k]}"><textarea id="ta-{k}">2026-10-06\n' +
                        '자료 설명입니다. ' * 40 + '</textarea></section>' for k in KEYS)
 
-    def test_all_27_active_cards_checked_and_partial_gold_rejected(self):
+    def test_all_28_active_cards_checked_and_partial_gold_rejected(self):
         rows = inspect(self.page(), datetime(2026, 10, 6, 15, tzinfo=KST))
-        self.assertEqual(len(rows), 27)
+        self.assertEqual(len(rows), 28)
         self.assertFalse({'seoulcommerce','cryptofear','wikiinterest'} & {row['key'] for row in rows})
         row = next(r for r in rows if r['key'] == 'metalcoin')
         self.assertEqual(row['status'], 'failed')

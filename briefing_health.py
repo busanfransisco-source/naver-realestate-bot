@@ -69,6 +69,8 @@ def inspect(page, now=None):
             due = 8
         elif key == 'transactions':
             due = 7
+        elif key == 'civicbite':
+            due = 6
         elif key == 'seoulcommerce':
             due = 8
         elif key == 'cryptofear':
@@ -93,6 +95,13 @@ def inspect(page, now=None):
                     issues.append('source date outside allowed window')
             except (TypeError, ValueError):
                 issues.append('missing source clock')
+        elif key == 'civicbite':
+            from civic_bite import read_item, render
+            try:
+                if text != render(read_item(now)):
+                    issues.append('civic bite body differs from validated daily editorial')
+            except (OSError, ValueError, KeyError, TypeError):
+                issues.append('civic bite daily editorial missing or invalid')
         elif key == 'supplydemand':
             from supply_demand import read_snapshot, freshness_issues, load_digest
             snapshot = read_snapshot()

@@ -11,12 +11,12 @@ import market_fetch
 
 
 class BriefingResilienceTests(unittest.TestCase):
-    def test_27_card_preview_excludes_retired_cards_and_keeps_policy_slots(self):
+    def test_28_card_preview_excludes_retired_cards_and_keeps_policy_slots(self):
         preview = gen_briefing.build_html(new_data_contents={
             key: f"{label}\n원자료 기준일: 2026-10-01"
             for key, label in gen_briefing.NEW_DATA_SECTIONS
         })
-        self.assertEqual(preview.count('<section class="card"'), 27)
+        self.assertEqual(preview.count('<section class="card"'), 28)
         self.assertNotIn('id="ta-kpxpower"', preview)
         for number, (key, label) in enumerate(gen_briefing.NEW_DATA_SECTIONS, start=20):
             self.assertNotIn(f'<h2>{number}. {label}</h2>', preview)

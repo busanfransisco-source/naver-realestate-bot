@@ -193,6 +193,9 @@ LIVE_KEYS = [key for key in _STABLE_KEYS if key not in RETIRED_DATA_KEYS]
 SLOT_BY_KEY = {key: number for number, key in enumerate(
     [key for key in _STABLE_KEYS if key != 'supplydemand'], 1)}
 SLOT_BY_KEY['supplydemand'] = 30
+# Reuse only the retired position, never its source identity or sender schedule.
+SLOT_BY_KEY['civicbite'] = 20
+LIVE_KEYS.insert(LIVE_KEYS.index('analysis3'), 'civicbite')
 
 
 FIREBASE_CONFIG = {
@@ -318,7 +321,7 @@ GATE_SCRIPT_TEMPLATE = """<script src="https://www.gstatic.com/firebasejs/10.7.1
 
 
 def build_html(*, new_data_contents=None):
-    """Render 27 active cards. Legacy data-card inputs cannot restore retired cards."""
+    """Render 28 active cards. Legacy sources cannot restore retired cards."""
     if new_data_contents is not None:
         required = {key for key, _ in NEW_DATA_SECTIONS}
         if set(new_data_contents) != required or any(
@@ -347,6 +350,8 @@ def build_html(*, new_data_contents=None):
     ordered = [section for section in core_sections if not section[0].startswith('analysis')]
     ordered.extend(build_rotating_sections(now.date()))
     ordered.append(("transactions", "🏢 전국 신규 등록 실거래가", read_transactions_text(now.date())))
+    from civic_bite import TITLE as civic_title, load_report as load_civic_bite
+    ordered.append(('civicbite', civic_title, load_civic_bite(now)))
     if new_data_contents is not None:
         ordered.extend((key, label, new_data_contents[key]) for key, label in NEW_DATA_SECTIONS
                        if key not in RETIRED_DATA_KEYS)
