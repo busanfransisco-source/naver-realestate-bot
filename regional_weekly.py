@@ -179,33 +179,16 @@ def format_digest(snapshot,now=None):
             or snapshot.get('data')!=canonical['data']
             or snapshot.get('checkedAtKst')!=canonical['checkedAtKst']):
         raise ValueError('selected weekly data differs from provider evidence')
-    providers={p['id']:p for p in snapshot['providers']}
-    names={'kb':'KB','neonet':'뱅크'}
-    def tagged(row,key):
-        choice=row[key+'Selection']
-        tag='/'.join(names[p] for p in choice['providers'])
-        if choice['comparison']=='single_source':
-            tag+='·단독'
-        return display(choice['value'])+(f' [{tag}]' if tag else '')
-    lines=['📈 부동산 주간 시세동향','지역별 매매·전세 각각 KB·부동산뱅크 중 높은 값 선택',
-        '각 기관 최신 조회값 비교 · 동일 기준주차 비교가 아닙니다.']
-    for ident in ('kb','neonet'):
-        p=providers.get(ident)
-        if p:
-            checked=datetime.fromisoformat(p['checkedAtKst']).strftime('%m/%d %H:%M')
-            basis=p['sourceDate'] if ident=='kb' else '기준일 미공개'
-            lines.append(f"{names[ident]}: {basis} · 조회 {checked} KST")
-        else:
-            lines.append(f'{names[ident]}: 자료 미확보 · 비교 제외')
-    if snapshot.get('failedProviders'):
-        lines.append('갱신 실패: '+', '.join(names[p] for p in snapshot['failedProviders'])+' · 유효한 최근 자료만 사용')
-    lines+=['단독: 한 기관에서만 확인된 값 · 미확인 값을 0으로 계산하지 않습니다.',
-        '', '🏠 전국 변동률 (전국 값끼리 별도 비교)', '',
-        '매매가 '+tagged(snapshot['data']['national'],'sale'),
-        '전세가 '+tagged(snapshot['data']['national'],'jeonse')]
+    # Provider evidence and failure details stay in the validated snapshot.
+    # The web preview and clipboard share this concise user-approved body.
+    def selected_value(row,key):
+        return display(row[key+'Selection']['value'])
+    lines=['📈 부동산 주간 시세동향', '', '🏠 전국 변동률', '',
+        '매매가 '+selected_value(snapshot['data']['national'],'sale'),
+        '전세가 '+selected_value(snapshot['data']['national'],'jeonse')]
     nation=snapshot['data']['national']
     if 'salePrice' in nation:
-        lines+=['','전국 3.3㎡당 시세 [뱅크 단독 참고]',
+        lines+=['','전국 3.3㎡당 시세',
             f"매매 {nation['salePrice']:,}만원 · 전세 {nation['jeonsePrice']:,}만원"]
     lines+=['',f'📌 선택값 기준 지역별 흐름 ({len(REGIONS)}개 구분)','']
     for key,label in (('sale','매매'),('jeonse','전세')):
@@ -214,7 +197,7 @@ def format_digest(snapshot,now=None):
     for key,title in (('sale','🏘️ 지역별 매매가 변동률'),('jeonse','🔑 지역별 전세가 변동률')):
         lines+=['',title,''];pair=[]
         for row in snapshot['data']['regions']:
-            label=LABELS[row['region']];entry=label+'  '+tagged(row,key)
+            label=LABELS[row['region']];entry=label+'  '+selected_value(row,key)
             if len(label)>6:
                 if pair:lines.append('   '.join(pair));pair=[]
                 lines.append(entry)
@@ -222,8 +205,6 @@ def format_digest(snapshot,now=None):
                 pair.append(entry)
                 if len(pair)==2:lines.append('   '.join(pair));pair=[]
         if pair:lines.append('   '.join(pair))
-    lines+=['','KB는 주간 아파트 가격지수 변동률, 뱅크는 주간 아파트 시세 변동률입니다.',
-        '한 기관의 통계나 전국 단일 지수로 해석하지 마세요. 신도시는 뱅크 단독 구분입니다.']
     return '\n'.join(lines)
 
 

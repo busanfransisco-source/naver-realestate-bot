@@ -89,12 +89,18 @@ class WeeklyTests(unittest.TestCase):
             p=payload();edit(p)
             with self.assertRaises(ValueError):weekly.parse_kb(p)
 
-    def test_output_discloses_mixed_periods_provenance_and_single_source(self):
+    def test_concise_output_preserves_values_and_internal_source_evidence(self):
         kb,neo=providers();snapshot=weekly.compose([kb,neo],NOW)
+        evidence=copy.deepcopy(snapshot)
         body=weekly.format_digest(snapshot,NOW)
-        for expected in ('동일 기준주차 비교가 아닙니다','KB: 2026-11-30','뱅크: 기준일 미공개',
-                         '[뱅크·단독]','선택값 기준','3.3㎡당 시세 [뱅크 단독 참고]'):
+        for expected in ('📈 부동산 주간 시세동향\n\n🏠 전국 변동률\n',
+                         '선택값 기준','전국 3.3㎡당 시세\n'):
             self.assertIn(expected,body)
+        for removed in ('[',']','KB','뱅크','기준일','조회','단독','동일 기준주차','해석하지'):
+            self.assertNotIn(removed,body)
+        self.assertTrue(body.splitlines()[-1].startswith('강원  '))
+        self.assertIn('제주  ',body.splitlines()[-1])
+        self.assertEqual(snapshot,evidence)
         for key in ('sale','jeonse'):
             for row in snapshot['data']['regions']:
                 self.assertIn(row[key+'Selection']['comparison'],('compared','single_source','unavailable'))
@@ -111,7 +117,7 @@ class WeeklyTests(unittest.TestCase):
                 saved=json.loads(path.read_text())
                 self.assertEqual(saved['providers'][0]['checkedAtKst'],NOW.isoformat())
                 self.assertEqual(saved['failedProviders'],['kb'])
-                self.assertIn('갱신 실패: KB',body)
+                self.assertNotIn('갱신 실패:',body)
                 with patch.object(weekly,'fetch_kb',side_effect=requests.ConnectTimeout()),patch.object(bank,'fetch_snapshot',side_effect=requests.ConnectTimeout()):
                     bank.collect(now=later+timedelta(hours=1),path=path)
                 retained=json.loads(path.read_text())
@@ -123,7 +129,8 @@ class WeeklyTests(unittest.TestCase):
         _,neo=providers()
         result=weekly.compose([neo],NOW,failed=['kb'])
         body=weekly.format_digest(result,NOW)
-        self.assertIn('KB: 자료 미확보',body)
+        self.assertNotIn('KB:',body)
+        self.assertEqual(result['failedProviders'],['kb'])
         self.assertTrue(all(r['saleSelection']['comparison']=='single_source' for r in result['data']['regions']))
 
 
