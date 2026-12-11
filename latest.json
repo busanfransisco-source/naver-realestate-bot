@@ -1,8 +1,12 @@
 {
-  "updated_at_kst": "2026-12-11 18:29:14",
+  "updated_at_kst": "2026-12-11 18:47:11",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 11일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "244억 주고 샀는데 반년 넘게 '텅텅'…손예진 빌딩의 반전",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424196"
+    },
     {
       "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
       "url": "https://n.news.naver.com/mnews/article/016/0002735985"
@@ -38,10 +42,6 @@
     {
       "title": "AI 데이터센터도 조립식으로…대우건설, 모듈러 사업 본격화",
       "url": "https://n.news.naver.com/mnews/article/031/0001083387"
-    },
-    {
-      "title": "\"주차장 근무·반성문 강요\"…DL이앤씨 노조, 갑질 제보 공개",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083386"
     }
   ]
 }
