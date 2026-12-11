@@ -31,11 +31,18 @@ HEADERS = {
 }
 
 BASE = "https://askjiyun.com/"
+PRIMARY_TIMEOUT = (5, 8)
+DIAGNOSTIC_PREFIX = "fortune-source: "
+SOURCE_FAILURES = frozenset(("timeout", "connection", "http", "request", "missing", "invalid"))
 ANIMAL_HEADING_RE = re.compile(r"^〈[^〉]+띠〉$")
 SCORE_LINE_RE = re.compile(r"^운세지수\s*\d+%")
 ANIMALS = ("쥐", "소", "범", "토끼", "용", "뱀", "말", "양", "원숭이", "닭", "개", "돼지")
 FALLBACK_BASE = "https://www.news2day.co.kr"
 UNAVAILABLE = "당일 운세 자료를 확보하지 못했습니다. 갱신을 기다리고 있습니다."
+
+
+class ForecastNotFound(ValueError):
+    """The fallback search returned no eligible same-day forecast."""
 
 
 def valid_report(report, day):
@@ -109,7 +116,7 @@ def format_animal_blocks(lines):
 def find_today_document_srl(month, day):
     keyword = f"{month}월 {day}일"
     url = BASE + "?mid=today&search_target=title&search_keyword=" + quote(keyword)
-    resp = requests.get(url, headers=HEADERS, timeout=20)
+    resp = requests.get(url, headers=HEADERS, timeout=PRIMARY_TIMEOUT)
     resp.raise_for_status()
     resp.encoding = "utf-8"
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -133,7 +140,7 @@ def find_today_document_srl(month, day):
 
 def fetch_document_text(srl, title_needle, now=None):
     url = f"{BASE}?mid=today&document_srl={srl}"
-    resp = requests.get(url, headers=HEADERS, timeout=20)
+    resp = requests.get(url, headers=HEADERS, timeout=PRIMARY_TIMEOUT)
     resp.raise_for_status()
     resp.encoding = "utf-8"
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -230,7 +237,7 @@ def fetch_syndicated_report(now):
         if released.tzinfo is not None and released <= now:
             candidates.append(row)
     if not candidates:
-        raise ValueError("예비 제공처의 당일 운세 없음")
+        raise ForecastNotFound("예비 제공처의 당일 운세 없음")
     # This is the article URL mapping used by the publisher's own search page.
     row = max(candidates, key=lambda entry: entry["releaseDate"])
     response = requests.get(FALLBACK_BASE + "/article/" + row["id"], headers=HEADERS, timeout=12)
@@ -255,6 +262,20 @@ def fetch_syndicated_report(now):
     return f"오늘의 운세, {now.month}월 {now.day}일\n{lunar}\n\n" + format_animal_blocks(lines)
 
 
+def _failure_code(exc):
+    if isinstance(exc, requests.Timeout):
+        return "timeout"
+    if isinstance(exc, requests.ConnectionError):
+        return "connection"
+    if isinstance(exc, requests.HTTPError):
+        return "http"
+    if isinstance(exc, requests.RequestException):
+        return "request"
+    if isinstance(exc, ForecastNotFound):
+        return "missing"
+    return "invalid"
+
+
 def build_report(now=None):
     now = now or datetime.now(KST)
     header = f"오늘의 운세, {now.month}월 {now.day}일"
@@ -265,11 +286,19 @@ def build_report(now=None):
             report = header + ("\n" + lunar if lunar else "") + "\n\n" + body
             if valid_report(report, now.date()):
                 return report
-    except (requests.RequestException, ValueError, TypeError, KeyError):
-        pass
-    report = fetch_syndicated_report(now)
-    if not valid_report(report, now.date()):
-        raise ValueError("당일 12개 띠 운세 검증 실패")
+        primary_reason = "invalid" if srl else "missing"
+    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+        primary_reason = _failure_code(exc)
+    print(f"{DIAGNOSTIC_PREFIX}primary={primary_reason}", file=sys.stderr, flush=True)
+
+    try:
+        report = fetch_syndicated_report(now)
+        if not valid_report(report, now.date()):
+            raise ValueError("당일 12개 띠 운세 검증 실패")
+    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+        print(f"{DIAGNOSTIC_PREFIX}fallback={_failure_code(exc)}", file=sys.stderr, flush=True)
+        raise
+    print(f"{DIAGNOSTIC_PREFIX}fallback=ok", file=sys.stderr, flush=True)
     return report
 
 

@@ -1,7 +1,10 @@
+import io
 import json
 import os
+from contextlib import redirect_stderr
 from datetime import datetime, timedelta
 from pathlib import Path
+import subprocess
 import tempfile
 import time
 import unittest
@@ -58,12 +61,31 @@ class FortuneRecoveryTests(unittest.TestCase):
         self.directory.cleanup()
 
     def test_primary_timeout_uses_independent_publisher_and_preserves_fixed_format(self):
-        with patch.object(fortune, "find_today_document_srl", side_effect=requests.Timeout()), \
-             patch.object(fortune.requests, "get", side_effect=fallback_responses()) as get:
+        stderr = io.StringIO()
+        with redirect_stderr(stderr), patch.object(
+                fortune.requests, "get",
+                side_effect=(requests.Timeout("private request URL"), *fallback_responses())) as get:
             actual = fortune.build_report(NOW)
         self.assertEqual(actual, report())
-        self.assertEqual(get.call_args_list[0].args[0], fortune.FALLBACK_BASE + "/rest/search")
-        self.assertEqual(get.call_args_list[1].args[0], fortune.FALLBACK_BASE + "/article/20261123500259")
+        self.assertEqual(stderr.getvalue().splitlines(), [
+            "fortune-source: primary=timeout", "fortune-source: fallback=ok",
+        ])
+        self.assertEqual(get.call_args_list[0].kwargs["timeout"], (5, 8))
+        self.assertEqual(get.call_args_list[1].args[0], fortune.FALLBACK_BASE + "/rest/search")
+        self.assertEqual(get.call_args_list[2].args[0], fortune.FALLBACK_BASE + "/article/20261123500259")
+
+    def test_cloud_diagnostics_keep_only_fixed_source_codes(self):
+        def runner(command, **options):
+            Path("fortune.txt").write_text(report(), encoding="utf8")
+            return subprocess.CompletedProcess(command, 0, b"",
+                b"fortune-source: primary=https://private.example/\n"
+                b"fortune-source: primary=connection\n"
+                b"fortune-source: fallback=ok\n")
+
+        state = _run_group(Path("."), ("fortune", "fortune_fetch.py", ("fortune",)),
+                           NOW, time.monotonic()+60, runner, fixed_clock=True)
+        self.assertEqual(state["status"], "ok")
+        self.assertEqual(state["fortuneSources"], {"primary": "connection", "fallback": "ok"})
 
     def test_missing_or_partial_primary_also_uses_fallback(self):
         for srl, body in ((None, ""), (1, "〈쥐띠〉\n일부 본문")):

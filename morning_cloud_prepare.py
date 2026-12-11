@@ -174,11 +174,12 @@ def _run_group(root, group, now, absolute_deadline, runner, fixed_clock=False):
                 for key in keys}
     before = {key: _mtime(path) for key, path in expected.items()}
     reason = None
-    issue_count = 0
+    fortune_sources = {}
     boxes = []
     try:
         from weather_fetch import retry_deferred, saved_report
         from fortune_fetch import saved_report as saved_fortune
+        from fortune_fetch import DIAGNOSTIC_PREFIX, SOURCE_FAILURES
         retained_weather = name == "weather" and bool(saved_report(now if fixed_clock else datetime.now(KST), root))
         retained_fortune = name == "fortune" and bool(saved_fortune(now if fixed_clock else datetime.now(KST), root))
         remaining = absolute_deadline - time.monotonic()
@@ -192,6 +193,14 @@ def _run_group(root, group, now, absolute_deadline, runner, fixed_clock=False):
         else:
             result = runner([sys.executable, '-X', 'utf8', script], cwd=str(root),
                             capture_output=True, timeout=min(180, remaining), check=False)
+            stderr = getattr(result, 'stderr', None)
+            if name == 'fortune' and isinstance(stderr, bytes):
+                for line in stderr.decode('ascii', errors='replace').splitlines():
+                    if line.startswith(DIAGNOSTIC_PREFIX):
+                        source, _, status = line[len(DIAGNOSTIC_PREFIX):].partition('=')
+                        if ((source in ('primary', 'fallback') and status in SOURCE_FAILURES)
+                                or (source == 'fallback' and status == 'ok')):
+                            fortune_sources[source] = status
             if result.returncode:
                 reason = 'collector_exit_nonzero'
     except subprocess.TimeoutExpired:
@@ -258,7 +267,8 @@ def _run_group(root, group, now, absolute_deadline, runner, fixed_clock=False):
         reason = process_reason or 'collector_did_not_refresh_required_source'
     return dict(group=name, status=('retained' if retained_news and not failed else
                                   ('partial' if successful else 'failed')) if reason else 'ok',
-                reason=reason, processReason=process_reason, issueCount=issue_count, boxes=boxes)
+                reason=reason, processReason=process_reason, issueCount=issue_count, boxes=boxes,
+                **({'fortuneSources': fortune_sources} if fortune_sources else {}))
 
 
 def _retry_group(root, previous, group, now, deadline, runner, fixed_clock):
@@ -280,7 +290,8 @@ def _retry_group(root, previous, group, now, deadline, runner, fixed_clock):
                                    'retained' if retained_news else 'ok'),
                 reason=failed[0]['reason'] if failed else retried.get('reason') if retained_news else None,
                 processReason=retried.get('processReason'),
-                issueCount=sum(box['issueCount'] for box in failed), boxes=boxes)
+                issueCount=sum(box['issueCount'] for box in failed), boxes=boxes,
+                **({'fortuneSources': retried['fortuneSources']} if 'fortuneSources' in retried else {}))
 
 
 def collection_allowed():
@@ -366,6 +377,7 @@ def prepare(root, output, report, *, collect=False, now=None, runner=None,
         evidence.pop('booksPeriodEnd', None)
     diagnostics['omittedKeys'] = omitted
     diagnostics['hadErrors'] = any(attempt.get('reason') or attempt.get('processReason')
+                                   or attempt.get('fortuneSources', {}).get('primary')
                                   for group in groups for attempt in group.get('attemptHistory', [group]))
     diagnostics['sourceHealth'] = 'degraded' if omitted or retained else 'recovered' if diagnostics['hadErrors'] else 'ok'
     try:
