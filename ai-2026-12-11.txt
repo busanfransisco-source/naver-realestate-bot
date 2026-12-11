@@ -1,5 +1,11 @@
 🤖 26년 12월 11일 금요일 AI 뉴스
 
+앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경
+https://www.aitimes.com/news/articleView.html?idxno=218361
+
+메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보
+https://www.aitimes.com/news/articleView.html?idxno=218360
+
 메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진
 https://www.aitimes.com/news/articleView.html?idxno=218359
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218352
 
 인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원
 https://www.aitimes.com/news/articleView.html?idxno=218351
-
-엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연
-https://www.aitimes.com/news/articleView.html?idxno=218350
-
-딥시크, IPO 목표 기업가치 330조원...내년 2월 초 상장 신청 전망
-https://www.aitimes.com/news/articleView.html?idxno=218349
