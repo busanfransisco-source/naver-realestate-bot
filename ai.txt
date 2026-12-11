@@ -1,7 +1,22 @@
 🤖 26년 12월 11일 금요일 AI 뉴스
 
+메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진
+https://www.aitimes.com/news/articleView.html?idxno=218359
+
+대우건설, 모듈러 데이터센터 사업으로 보폭 확장
+https://www.aitimes.com/news/articleView.html?idxno=218357
+
+구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임..."무모한 경쟁"
+https://www.aitimes.com/news/articleView.html?idxno=218356
+
 오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착
 https://www.aitimes.com/news/articleView.html?idxno=218355
+
+앤트로픽 "개별 AI가 합리적이어도 집단은 실패"...협업 관리 체계 필요
+https://www.aitimes.com/news/articleView.html?idxno=218354
+
+[게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신
+https://www.aitimes.com/news/articleView.html?idxno=218353
 
 클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손
 https://www.aitimes.com/news/articleView.html?idxno=218352
@@ -9,23 +24,8 @@ https://www.aitimes.com/news/articleView.html?idxno=218352
 인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원
 https://www.aitimes.com/news/articleView.html?idxno=218351
 
-구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입
-https://www.aitimes.com/news/articleView.html?idxno=218346
+엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연
+https://www.aitimes.com/news/articleView.html?idxno=218350
 
-앤트로픽, 업무용 에이전트 '클로드 듀엣' 정식 출시...한국 포함 153개국
-https://www.aitimes.com/news/articleView.html?idxno=218345
-
-구글, 93개 언어 지원 음성 인식 AI '제미나이 트랜스크라이브 1' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218344
-
-메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개
-https://www.aitimes.com/news/articleView.html?idxno=218341
-
-구글 딥마인드, 세포 신호 전달 예측하는 '알파폴드 키놈' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218337
-
-가트너 "2027년 스마트 로봇 매출 71조...다기능 로봇이 주도"
-https://www.aitimes.com/news/articleView.html?idxno=218336
-
-아마존, 내년부터 '알렉사' 탑재 모바일 기기 잇달아 출시
-https://www.aitimes.com/news/articleView.html?idxno=218335
+딥시크, IPO 목표 기업가치 330조원...내년 2월 초 상장 신청 전망
+https://www.aitimes.com/news/articleView.html?idxno=218349
