@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-11 19:24:32",
+  "updated_at_kst": "2026-12-11 19:40:33",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 11일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "[인사]국토교통부",
+      "url": "https://n.news.naver.com/mnews/article/003/0014379085"
+    },
+    {
+      "title": "신생아 특공 당첨돼도 자녀 또 낳으면 기회 한번 더 준다",
+      "url": "https://n.news.naver.com/mnews/article/020/0003769198"
+    },
     {
       "title": "평균 자산 9억이라는데 “서울 산다고 다 부자 아니네”…속사정 봤더니",
       "url": "https://n.news.naver.com/mnews/article/011/0004692039"
@@ -34,14 +42,6 @@
     {
       "title": "[단독] 압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
       "url": "https://n.news.naver.com/mnews/article/366/0001211142"
-    },
-    {
-      "title": "부산 강서구 교통망 확충 재개…‘부경경마공원역 디에트르 더 리버’ 공급",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107077"
-    },
-    {
-      "title": "‘신생아 특공’ 당첨돼도 한번 더 기회",
-      "url": "https://n.news.naver.com/mnews/article/011/0004691971"
     }
   ]
 }
