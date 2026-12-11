@@ -69,6 +69,13 @@ class HealthTests(unittest.TestCase):
         fortune = Path('.github/workflows/fortune.yml').read_text(encoding='utf-8')
         self.assertGreater(fortune.index('python verify_fortune_publication.py'), fortune.index('git push'))
         self.assertNotIn('briefing_health.py --url', fortune)
+        before_jobs, jobs = fortune.split('\njobs:\n', 1)
+        publish, verify = jobs.split('\n  verify:\n', 1)
+        self.assertNotIn('concurrency:', before_jobs)
+        self.assertIn('group: manual-briefing', publish)
+        self.assertIn('needs: fetch', verify)
+        self.assertIn('ref: ${{ needs.fetch.outputs.published_sha }}', verify)
+        self.assertNotIn('concurrency:', verify)
 
     def test_retired_cards_are_not_health_or_recovery_targets(self):
         from briefing_health import REPAIR

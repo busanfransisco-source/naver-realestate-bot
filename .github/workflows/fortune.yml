@@ -2,21 +2,23 @@ name: Fortune Fetch
 
 on:
   schedule:
-    # 매일 20:30 UTC = 05:30 KST (다음날) - 7시 전달까지 90분 여유를 둬서
-    # GitHub Pages/CDN 캐시가 확실히 갱신될 시간을 확보한다.
+    # 매일 20:30 UTC = 다음 날 05:30 KST. 06:20 준비본에는 별도 아침 워크플로가 운세를 수집한다.
     - cron: "30 20 * * *"
   workflow_dispatch: {}   # Actions 탭에서 수동 실행 테스트용
 
 permissions:
-  contents: write
-
-concurrency:
-  group: manual-briefing
-  cancel-in-progress: false
+  contents: read
 
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: manual-briefing
+      cancel-in-progress: false
+    outputs:
+      published_sha: ${{ steps.publish.outputs.sha }}
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -33,6 +35,7 @@ jobs:
         run: python fortune_fetch.py
 
       - name: Commit and push fortune.txt
+        id: publish
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -44,6 +47,25 @@ jobs:
           git add index.html hub.html briefing.html
           git diff --cached --quiet && echo "No index changes" || git commit -m "Update index.html/hub.html"
           git push
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  verify:
+    needs: fetch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout published source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.fetch.outputs.published_sha }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install verification dependencies
+        run: pip install requests beautifulsoup4
 
       - name: Verify published fortune body and copy target
         run: python verify_fortune_publication.py
