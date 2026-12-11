@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-11 20:53:29",
+  "updated_at_kst": "2026-12-11 23:53:23",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 11일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "\"회장 노여움 사자 지하주차장서 근무\"…DL그룹 갑질 피해 제보 46건 공개",
+      "url": "https://n.news.naver.com/mnews/article/469/0000970955"
+    },
+    {
+      "title": "“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은",
+      "url": "https://n.news.naver.com/mnews/article/009/0005776851"
+    },
     {
       "title": "코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의",
       "url": "https://n.news.naver.com/mnews/article/001/0016494936"
@@ -34,14 +42,6 @@
     {
       "title": "고가 아파트 60~70%대 낙찰…“대출한도·전입 의무 따져 접근을” [S머니+]",
       "url": "https://n.news.naver.com/mnews/article/011/0004692003"
-    },
-    {
-      "title": "법무법인 가온, ‘법무법인(유한) 가온’으로 새 출발…새 CI 공개",
-      "url": "https://n.news.naver.com/mnews/article/016/0002735981"
-    },
-    {
-      "title": "우오현 SM그룹 회장…여주대 신입생 전원 장학금",
-      "url": "https://n.news.naver.com/mnews/article/009/0005776820"
     }
   ]
 }
