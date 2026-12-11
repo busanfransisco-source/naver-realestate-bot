@@ -1,5 +1,26 @@
 🤖 26년 12월 11일 금요일 AI 뉴스
 
+오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착
+https://www.aitimes.com/news/articleView.html?idxno=218355
+
+클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손
+https://www.aitimes.com/news/articleView.html?idxno=218352
+
+인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원
+https://www.aitimes.com/news/articleView.html?idxno=218351
+
+구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입
+https://www.aitimes.com/news/articleView.html?idxno=218346
+
+앤트로픽, 업무용 에이전트 '클로드 듀엣' 정식 출시...한국 포함 153개국
+https://www.aitimes.com/news/articleView.html?idxno=218345
+
+구글, 93개 언어 지원 음성 인식 AI '제미나이 트랜스크라이브 1' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218344
+
+메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개
+https://www.aitimes.com/news/articleView.html?idxno=218341
+
 구글 딥마인드, 세포 신호 전달 예측하는 '알파폴드 키놈' 공개
 https://www.aitimes.com/news/articleView.html?idxno=218337
 
@@ -8,24 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218336
 
 아마존, 내년부터 '알렉사' 탑재 모바일 기기 잇달아 출시
 https://www.aitimes.com/news/articleView.html?idxno=218335
-
-엔비디아, 해외 사업 전면 개편 추진..."AI 칩 판매 대신 임대"
-https://www.aitimes.com/news/articleView.html?idxno=218333
-
-"다음 정차역은 '홍대입구(라이너 AI)역'"...AI 기업 첫 지하철 역명 등장
-https://www.aitimes.com/news/articleView.html?idxno=218331
-
-정부, LG 계열사 사이버 침해사고 민관합동조사단 구성
-https://www.aitimes.com/news/articleView.html?idxno=218330
-
-"텍스트·이미지·음성 하나로"...카카오, 1.3B 초경량 옴니모달 모델 공개
-https://www.aitimes.com/news/articleView.html?idxno=218324
-
-아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정
-https://www.aitimes.com/news/articleView.html?idxno=218318
-
-엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감
-https://www.aitimes.com/news/articleView.html?idxno=218317
-
-암호학자들, 클로드 암호 해독 제한에 반발…“정당한 연구도 차단”
-https://www.aitimes.com/news/articleView.html?idxno=218316
