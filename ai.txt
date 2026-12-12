@@ -1,5 +1,11 @@
 🤖 26년 12월 12일 토요일 AI 뉴스
 
+오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 "우리가 돌아왔다"
+https://www.aitimes.com/news/articleView.html?idxno=218363
+
+알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함
+https://www.aitimes.com/news/articleView.html?idxno=218362
+
 앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경
 https://www.aitimes.com/news/articleView.html?idxno=218361
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218354
 
 [게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신
 https://www.aitimes.com/news/articleView.html?idxno=218353
-
-클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손
-https://www.aitimes.com/news/articleView.html?idxno=218352
-
-인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원
-https://www.aitimes.com/news/articleView.html?idxno=218351
