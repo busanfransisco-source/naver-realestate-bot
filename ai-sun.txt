@@ -1,31 +1,31 @@
-🤖 26년 12월 6일 일요일 AI 뉴스
+🤖 26년 12월 13일 일요일 AI 뉴스
 
-[AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건
-https://www.aitimes.com/news/articleView.html?idxno=218162
+영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”
+https://www.aitimes.com/news/articleView.html?idxno=218379
 
-유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용
-https://www.aitimes.com/news/articleView.html?idxno=218161
+텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어
+https://www.aitimes.com/news/articleView.html?idxno=218378
 
-오픈AI "최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔"
-https://www.aitimes.com/news/articleView.html?idxno=218157
+미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유
+https://www.aitimes.com/news/articleView.html?idxno=218377
 
-아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건
-https://www.aitimes.com/news/articleView.html?idxno=218155
+무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용
+https://www.aitimes.com/news/articleView.html?idxno=218376
 
-중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매
-https://www.aitimes.com/news/articleView.html?idxno=218154
+영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서
+https://www.aitimes.com/news/articleView.html?idxno=218375
 
-퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해
-https://www.aitimes.com/news/articleView.html?idxno=218153
+MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차
+https://www.aitimes.com/news/articleView.html?idxno=218374
 
-앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인
-https://www.aitimes.com/news/articleView.html?idxno=218152
+머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설
+https://www.aitimes.com/news/articleView.html?idxno=218373
 
-KT, 임원 25% 줄이고 AX 조직 재편…"젊은 리더·실행 중심 확실 성장"
-https://www.aitimes.com/news/articleView.html?idxno=218151
+구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄
+https://www.aitimes.com/news/articleView.html?idxno=218371
 
-알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열
-https://www.aitimes.com/news/articleView.html?idxno=218150
+미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포
+https://www.aitimes.com/news/articleView.html?idxno=218370
 
-중국 스텝펀 등 AI 기업 2곳, 상하이 당서기 실각으로 IPO 중단
-https://www.aitimes.com/news/articleView.html?idxno=218149
+미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론
+https://www.aitimes.com/news/articleView.html?idxno=218368
