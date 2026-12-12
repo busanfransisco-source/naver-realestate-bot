@@ -1,5 +1,11 @@
 🤖 26년 12월 12일 토요일 AI 뉴스
 
+무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용
+https://www.aitimes.com/news/articleView.html?idxno=218376
+
+영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서
+https://www.aitimes.com/news/articleView.html?idxno=218375
+
 MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차
 https://www.aitimes.com/news/articleView.html?idxno=218374
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218366
 
 미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절
 https://www.aitimes.com/news/articleView.html?idxno=218365
-
-오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원
-https://www.aitimes.com/news/articleView.html?idxno=218364
-
-오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 "우리가 돌아왔다"
-https://www.aitimes.com/news/articleView.html?idxno=218363
