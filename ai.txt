@@ -1,13 +1,22 @@
 🤖 26년 12월 12일 토요일 AI 뉴스
 
+MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차
+https://www.aitimes.com/news/articleView.html?idxno=218374
+
 머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설
 https://www.aitimes.com/news/articleView.html?idxno=218373
+
+구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄
+https://www.aitimes.com/news/articleView.html?idxno=218371
 
 미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포
 https://www.aitimes.com/news/articleView.html?idxno=218370
 
 미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론
 https://www.aitimes.com/news/articleView.html?idxno=218368
+
+GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발
+https://www.aitimes.com/news/articleView.html?idxno=218367
 
 챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착…응급실 권고
 https://www.aitimes.com/news/articleView.html?idxno=218366
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218364
 
 오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 "우리가 돌아왔다"
 https://www.aitimes.com/news/articleView.html?idxno=218363
-
-알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함
-https://www.aitimes.com/news/articleView.html?idxno=218362
-
-앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경
-https://www.aitimes.com/news/articleView.html?idxno=218361
-
-메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보
-https://www.aitimes.com/news/articleView.html?idxno=218360
