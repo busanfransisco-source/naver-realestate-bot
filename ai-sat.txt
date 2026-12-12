@@ -1,7 +1,19 @@
 🤖 26년 12월 12일 토요일 AI 뉴스
 
+머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설
+https://www.aitimes.com/news/articleView.html?idxno=218373
+
+미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포
+https://www.aitimes.com/news/articleView.html?idxno=218370
+
 미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론
 https://www.aitimes.com/news/articleView.html?idxno=218368
+
+챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착…응급실 권고
+https://www.aitimes.com/news/articleView.html?idxno=218366
+
+미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절
+https://www.aitimes.com/news/articleView.html?idxno=218365
 
 오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원
 https://www.aitimes.com/news/articleView.html?idxno=218364
@@ -17,15 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218361
 
 메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보
 https://www.aitimes.com/news/articleView.html?idxno=218360
-
-메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진
-https://www.aitimes.com/news/articleView.html?idxno=218359
-
-대우건설, 모듈러 데이터센터 사업으로 보폭 확장
-https://www.aitimes.com/news/articleView.html?idxno=218357
-
-구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임..."무모한 경쟁"
-https://www.aitimes.com/news/articleView.html?idxno=218356
-
-오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착
-https://www.aitimes.com/news/articleView.html?idxno=218355

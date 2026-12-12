@@ -1,8 +1,20 @@
 {
-  "updated_at_kst": "2026-12-12 14:53:22",
+  "updated_at_kst": "2026-12-12 16:16:20",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 12일 토요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "남해고속도로 부산 방향 함안2터널 인근서 3중 추돌…5㎞ 정체",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855493"
+    },
+    {
+      "title": "내주 '서초 롯데캐슬 아트팰리스' 등 전국 8개단지 1821가구 청약",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855492"
+    },
+    {
+      "title": "[인사]국토교통부",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855491"
+    },
     {
       "title": "\"강남불패도 흔들린다\"…전문가가 내다본 내년 부동산 위험 지역은?",
       "url": "https://n.news.naver.com/mnews/article/008/0005454412"
@@ -12,7 +24,7 @@
       "url": "https://n.news.naver.com/mnews/article/003/0014379494"
     },
     {
-      "title": "'60억 찍었던 아파트 38억'...역대급 엑시트, 사상 첫 40% 넘었다 [부동산 아토즈]",
+      "title": "'60억 하던 압구정 38억으로 뚝' 집주인 속앓이...엑시트 쇼크?, 사상 첫 40% 넘었다 [부동산 아토즈]",
       "url": "https://n.news.naver.com/mnews/article/014/0005618123"
     },
     {
@@ -30,18 +42,6 @@
     {
       "title": "“잔금 12월 31일이냐, 1월이냐”…같은 해 매각 피하면 양도세 2000만원 절약 [DD집톡]",
       "url": "https://n.news.naver.com/mnews/article/138/0002251887"
-    },
-    {
-      "title": "“6억 낮춰도 안 팔려” 서울 집값 주춤하자 보류지도 ‘찬바람’ [부동산360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002736113"
-    },
-    {
-      "title": "95주 만에 꺾인 서울 집값…전문가 \"내년 말까지 강남 불패 없다\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014379424"
-    },
-    {
-      "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-      "url": "https://n.news.naver.com/mnews/article/009/0005776910"
     }
   ]
 }
