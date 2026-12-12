@@ -1,5 +1,11 @@
 🤖 26년 12월 12일 토요일 AI 뉴스
 
+미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론
+https://www.aitimes.com/news/articleView.html?idxno=218368
+
+오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원
+https://www.aitimes.com/news/articleView.html?idxno=218364
+
 오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 "우리가 돌아왔다"
 https://www.aitimes.com/news/articleView.html?idxno=218363
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218356
 
 오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착
 https://www.aitimes.com/news/articleView.html?idxno=218355
-
-앤트로픽 "개별 AI가 합리적이어도 집단은 실패"...협업 관리 체계 필요
-https://www.aitimes.com/news/articleView.html?idxno=218354
-
-[게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=218353
