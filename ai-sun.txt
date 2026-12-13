@@ -1,7 +1,16 @@
 🤖 26년 12월 13일 일요일 AI 뉴스
 
+뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화
+https://www.aitimes.com/news/articleView.html?idxno=218395
+
 소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다
 https://www.aitimes.com/news/articleView.html?idxno=218394
+
+SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택
+https://www.aitimes.com/news/articleView.html?idxno=218393
+
+"12시간 만에 3D 게임 제작"...GPT-6.3 아스트라에 쏟아지는 호평
+https://www.aitimes.com/news/articleView.html?idxno=218392
 
 [AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종
 https://www.aitimes.com/news/articleView.html?idxno=218391
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218387
 
 메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원
 https://www.aitimes.com/news/articleView.html?idxno=218386
-
-구글, '제미나이 4' 캐시 저장에 25% 추가 요금...내년 1월 시행
-https://www.aitimes.com/news/articleView.html?idxno=218385
-
-화웨이, AI 칩 출하량 100만개 돌파...공급 부족에도 5년 내 10배 전망
-https://www.aitimes.com/news/articleView.html?idxno=218384
-
-오픈AI, 첫 AI 기기 공개 내년으로 연기..."디자인은 이미 확정"
-https://www.aitimes.com/news/articleView.html?idxno=218383
