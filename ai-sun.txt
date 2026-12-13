@@ -1,5 +1,8 @@
 🤖 26년 12월 13일 일요일 AI 뉴스
 
+소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다
+https://www.aitimes.com/news/articleView.html?idxno=218394
+
 [AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종
 https://www.aitimes.com/news/articleView.html?idxno=218391
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218384
 
 오픈AI, 첫 AI 기기 공개 내년으로 연기..."디자인은 이미 확정"
 https://www.aitimes.com/news/articleView.html?idxno=218383
-
-앤트로픽 "생물학 연구가 최우선"…관련 채용 공고 6배 증가
-https://www.aitimes.com/news/articleView.html?idxno=218382
