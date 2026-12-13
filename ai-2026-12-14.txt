@@ -1,0 +1,31 @@
+🤖 26년 12월 14일 월요일 AI 뉴스
+
+뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화
+https://www.aitimes.com/news/articleView.html?idxno=218395
+
+소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다
+https://www.aitimes.com/news/articleView.html?idxno=218394
+
+SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택
+https://www.aitimes.com/news/articleView.html?idxno=218393
+
+"12시간 만에 3D 게임 제작"...GPT-6.3 아스트라에 쏟아지는 호평
+https://www.aitimes.com/news/articleView.html?idxno=218392
+
+[AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종
+https://www.aitimes.com/news/articleView.html?idxno=218391
+
+사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개
+https://www.aitimes.com/news/articleView.html?idxno=218390
+
+미드저니, 'V9' 출시...이미지 생성에 '추론 모드' 본격 도입
+https://www.aitimes.com/news/articleView.html?idxno=218389
+
+구글 "최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소"
+https://www.aitimes.com/news/articleView.html?idxno=218388
+
+앤트로픽 모델 "내 추론을 봐서는 안 돼"…자체 언어 '가베릴' 생성
+https://www.aitimes.com/news/articleView.html?idxno=218387
+
+메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원
+https://www.aitimes.com/news/articleView.html?idxno=218386

@@ -1,31 +1,31 @@
-🤖 26년 12월 7일 월요일 AI 뉴스
+🤖 26년 12월 14일 월요일 AI 뉴스
 
-클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”
-https://www.aitimes.com/news/articleView.html?idxno=218195
+뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화
+https://www.aitimes.com/news/articleView.html?idxno=218395
 
-아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영
-https://www.aitimes.com/news/articleView.html?idxno=218194
+소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다
+https://www.aitimes.com/news/articleView.html?idxno=218394
 
-무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모
-https://www.aitimes.com/news/articleView.html?idxno=218193
+SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택
+https://www.aitimes.com/news/articleView.html?idxno=218393
 
-KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다
-https://www.aitimes.com/news/articleView.html?idxno=218192
+"12시간 만에 3D 게임 제작"...GPT-6.3 아스트라에 쏟아지는 호평
+https://www.aitimes.com/news/articleView.html?idxno=218392
 
-월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원
-https://www.aitimes.com/news/articleView.html?idxno=218191
+[AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종
+https://www.aitimes.com/news/articleView.html?idxno=218391
 
-깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러
-https://www.aitimes.com/news/articleView.html?idxno=218190
+사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개
+https://www.aitimes.com/news/articleView.html?idxno=218390
 
-구글 "AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도"
-https://www.aitimes.com/news/articleView.html?idxno=218188
+미드저니, 'V9' 출시...이미지 생성에 '추론 모드' 본격 도입
+https://www.aitimes.com/news/articleView.html?idxno=218389
 
-구글 딥마인드, 논문 수만 편 ‘린’으로 변환…수학 증명 라이브러리 공개
-https://www.aitimes.com/news/articleView.html?idxno=218187
+구글 "최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소"
+https://www.aitimes.com/news/articleView.html?idxno=218388
 
-LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축
-https://www.aitimes.com/news/articleView.html?idxno=218186
+앤트로픽 모델 "내 추론을 봐서는 안 돼"…자체 언어 '가베릴' 생성
+https://www.aitimes.com/news/articleView.html?idxno=218387
 
-AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식
-https://www.aitimes.com/news/articleView.html?idxno=218185
+메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원
+https://www.aitimes.com/news/articleView.html?idxno=218386
