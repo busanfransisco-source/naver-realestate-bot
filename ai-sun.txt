@@ -1,5 +1,17 @@
 🤖 26년 12월 13일 일요일 AI 뉴스
 
+[AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종
+https://www.aitimes.com/news/articleView.html?idxno=218391
+
+사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개
+https://www.aitimes.com/news/articleView.html?idxno=218390
+
+미드저니, 'V9' 출시...이미지 생성에 '추론 모드' 본격 도입
+https://www.aitimes.com/news/articleView.html?idxno=218389
+
+구글 "최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소"
+https://www.aitimes.com/news/articleView.html?idxno=218388
+
 앤트로픽 모델 "내 추론을 봐서는 안 돼"…자체 언어 '가베릴' 생성
 https://www.aitimes.com/news/articleView.html?idxno=218387
 
@@ -17,15 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218383
 
 앤트로픽 "생물학 연구가 최우선"…관련 채용 공고 6배 증가
 https://www.aitimes.com/news/articleView.html?idxno=218382
-
-오픈AI, 기업용 제품 매출 목표 42% 미달…내년 상반기 IPO 추진
-https://www.aitimes.com/news/articleView.html?idxno=218381
-
-오픈AI, 수학 난제 증명 논문 12편 공개…앤트로픽과 다른 해법 제시
-https://www.aitimes.com/news/articleView.html?idxno=218380
-
-영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”
-https://www.aitimes.com/news/articleView.html?idxno=218379
-
-텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어
-https://www.aitimes.com/news/articleView.html?idxno=218378
