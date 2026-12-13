@@ -6,7 +6,7 @@ class TransactionScheduleTests(unittest.TestCase):
     def test_transactions_retry_in_an_independent_workflow(self):
         workflow = Path(".github/workflows/transactions.yml").read_text(encoding="utf-8")
         for hour in range(20, 24):
-            self.assertIn(f'- cron: "10 {hour} * * *"', workflow)
+            self.assertIn(f'- cron: "10 {hour} * * 1-5"', workflow)
         self.assertIn("timeout-minutes: 28", workflow)
         self.assertIn("group: nationwide-transactions", workflow)
         self.assertNotIn("--skip-if-collected-today", workflow)
@@ -32,7 +32,7 @@ class TransactionScheduleTests(unittest.TestCase):
 
     def test_dedicated_daytime_retry_and_health_repair_are_present(self):
         workflow = Path('.github/workflows/transactions.yml').read_text(encoding='utf-8')
-        self.assertIn('cron: "35 0-8 * * *"', workflow)
+        self.assertIn('cron: "35 0-8 * * 2-6"', workflow)
         self.assertLess(workflow.index('python ensure_transactions_daily.py'), workflow.index('if python realestate_transactions_fetch.py'))
         health = Path('briefing_health.py').read_text(encoding='utf-8')
         self.assertIn("'transactions': 'ensure_transactions_daily.py'", health)

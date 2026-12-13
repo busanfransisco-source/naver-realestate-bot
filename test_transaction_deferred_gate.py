@@ -25,6 +25,18 @@ class DeferredGate(unittest.TestCase):
   for step in self.collect['steps'][1:]:self.assertIn("steps.window.outputs.eligible == 'true'",step['if'])
   self.assertEqual(self.w['jobs']['publish']['if'],"needs.collect.outputs.eligible == 'true'")
   self.assertEqual(self.w['jobs']['publish']['needs'],'collect')
+ def test_actual_kst_sunday_and_monday_never_collect_even_if_delayed_or_manually_called(self):
+  script=self.gate['run'].split("python - <<'PYCODE'\n")[1].rsplit('\nPYCODE',1)[0]
+  for day,expected in [(12,True),(13,False),(14,False),(15,True)]:
+   clock=datetime(2026,12,day,17,35,tzinfo=timezone(timedelta(hours=9)))
+   class Clock(datetime):
+    @classmethod
+    def now(cls,tz=None):return clock.astimezone(tz)
+   with self.subTest(day=day),tempfile.TemporaryDirectory() as d:
+    out=Path(d)/'output'
+    with patch('datetime.datetime',Clock),patch.dict(os.environ,{'GITHUB_OUTPUT':str(out)}),contextlib.redirect_stdout(io.StringIO()):
+     exec(compile(script,'workflow-window','exec'),{})
+    self.assertEqual(out.read_text(),'eligible='+str(expected).lower()+'\n')
  def test_no_manual_or_message_side_effects_in_gate(self):
   self.assertNotIn('workflow_dispatch',self.gate['run']);self.assertNotIn('requests',self.gate['run'])
   self.assertNotIn('subprocess',self.gate['run'])

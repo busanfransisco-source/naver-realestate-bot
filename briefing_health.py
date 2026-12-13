@@ -61,6 +61,15 @@ def inspect(page, now=None):
         card = nodes[0].find_parent('section') if nodes else None
         if not card or str(card.get('data-slot')) != str(slot):
             issues.append('missing/duplicate/wrong slot')
+        if key == 'transactions':
+            from transaction_schedule import production_day, off_day_notice
+            if not production_day(today):
+                if text != off_day_notice(today):
+                    issues.append('transaction non-production day must not publish counts or stale material')
+                results.append(dict(slot=slot, key=key, status='failed' if issues else 'skipped',
+                                    sourceDelayed=False, issues=issues,
+                                    sha256=hashlib.sha256(text.encode()).hexdigest()))
+                continue
         if len(text) < 80 or has_fetch_failure(text) or any(x in text for x in ('집계 대기', '수집 중입니다', '준비되지 않았습니다')):
             issues.append('missing or incomplete body')
         # Morning collection is allowed to be pending until its intended deadline.

@@ -3,13 +3,13 @@ on:
   workflow_dispatch: {}
   workflow_call: {}
   schedule:
-    # 05:10~08:10 KST; GitHub scheduling can be delayed.
-    - cron: "10 20 * * *"
-    - cron: "10 21 * * *"
-    - cron: "10 22 * * *"
-    - cron: "10 23 * * *"
+    # Tuesday~Saturday 05:10~08:10 KST (Monday~Friday UTC).
+    - cron: "10 20 * * 1-5"
+    - cron: "10 21 * * 1-5"
+    - cron: "10 22 * * 1-5"
+    - cron: "10 23 * * 1-5"
     # 09:35~17:35 KST: retry missing dawn data even when other briefings are delayed.
-    - cron: "35 0-8 * * *"
+    - cron: "35 0-8 * * 2-6"
 permissions:
   contents: write
 concurrency:
@@ -29,12 +29,12 @@ jobs:
           import os
           from datetime import datetime, timedelta, timezone
           now = datetime.now(timezone(timedelta(hours=9)))
-          eligible = now.hour >= 5
+          eligible = now.hour >= 5 and now.weekday() not in (6, 0)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
               output.write('eligible='+str(eligible).lower()+'\n')
           print('Transaction collection eligible:', eligible, 'actual KST:', now.isoformat())
           if not eligible:
-              print('Deferred before 05:00 KST; no collection, source upload or publication.')
+              print('Sunday/Monday or before 05:00 KST; no collection, source upload or publication.')
           PYCODE
       - uses: actions/checkout@v4
         if: steps.window.outputs.eligible == 'true'

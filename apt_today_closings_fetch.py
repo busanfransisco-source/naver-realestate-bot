@@ -291,9 +291,13 @@ def write_outputs(target_date, content):
 
 
 def main():
+    from transaction_schedule import production_day
+    today = datetime.now(KST).date()
+    if not production_day(today):
+        print('Box 19 not produced on Sunday/Monday KST; no source request or output writes')
+        return
     summary = parse_today_summary(fetch_page_html())
     target_date, content = build_digest(summary)
-    today = datetime.now(KST).date()
     if target_date != today:
         raise RuntimeError(
             f"당일 05시 집계가 아직 갱신되지 않았습니다: 화면 {target_date}, 오늘 {today}"

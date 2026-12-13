@@ -4,6 +4,7 @@ import time
 import argparse
 from datetime import datetime
 from pathlib import Path
+from transaction_schedule import production_day
 
 from apt_today_closings_fetch import (
     KST, WEEKDAY_EN, WEEKDAY_KR_SHORT, SourceBlocked, build_digest, fetch_page_html,
@@ -49,6 +50,8 @@ def validate_summary(summary, today):
 
 def check_today(directory=Path('.'), today=None):
     today = today or datetime.now(KST).date()
+    if not production_day(today):
+        return True  # An intentional non-production day does not need a source file.
     try:
         text = (Path(directory)/f'transactions-{today.isoformat()}.txt').read_text(encoding='utf-8')
     except OSError:
@@ -57,6 +60,9 @@ def check_today(directory=Path('.'), today=None):
 
 
 def recover(today, directory=Path('.'), fetch=fetch_page_html, sleeper=time.sleep):
+    if not production_day(today):
+        print('Box 19 not produced on Sunday/Monday KST; no collection or output writes')
+        return True
     directory = Path(directory)
     from transaction_presale import repair_outputs
     repair_outputs(today, directory)
@@ -94,6 +100,9 @@ def recover(today, directory=Path('.'), fetch=fetch_page_html, sleeper=time.slee
 
 def main():
     now = datetime.now(KST)
+    if not production_day(now.date()):
+        print('Box 19 not produced on Sunday/Monday KST')
+        return True
     # apt.today's new daily batch becomes available at 05:00 KST.
     if now.hour < 5:
         print('Before 05:00 KST source publication; recovery deferred')

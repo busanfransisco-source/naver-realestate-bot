@@ -100,6 +100,9 @@ def read_section_text(prefix, weekday, now=None):
 
 def read_transactions_text(today):
     """실거래 박스에는 실제로 오늘 수집된 내용만 표시한다."""
+    from transaction_schedule import production_day, off_day_notice
+    if not production_day(today):
+        return off_day_notice(today)
     title = (
         f"{today.month}/{today.day}({WEEKDAY_KR_SHORT[today.weekday()]}) "
         "신규 등록 실거래가"

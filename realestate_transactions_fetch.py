@@ -608,12 +608,16 @@ def main(argv=None):
         help="오늘 정상 산출물이 있으면 API 호출 없이 종료합니다.",
     )
     args = parser.parse_args(argv)
+    from transaction_schedule import production_day
+    now = datetime.now(KST)
+    today = now.date()
+    if not production_day(today):
+        print('Box 19 not produced on Sunday/Monday KST; source and comparison state preserved')
+        return
     if args.presale_payload:
         from transaction_presale import fetch_payload
         sys.stdout.write(json.dumps(fetch_payload(args.presale_payload), ensure_ascii=False))
         return
-    now = datetime.now(KST)
-    today = now.date()
     if args.refresh_presale_only:
         from transaction_presale import refresh
         refresh(today)
