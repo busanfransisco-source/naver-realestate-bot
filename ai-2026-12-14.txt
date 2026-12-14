@@ -1,5 +1,8 @@
 🤖 26년 12월 14일 월요일 AI 뉴스
 
+[12월14일] "인간은 더 이상 지성의 중심이 아니다"...세계 최고 수학자의 지난 1년
+https://www.aitimes.com/news/articleView.html?idxno=218410
+
 뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화
 https://www.aitimes.com/news/articleView.html?idxno=218395
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218388
 
 앤트로픽 모델 "내 추론을 봐서는 안 돼"…자체 언어 '가베릴' 생성
 https://www.aitimes.com/news/articleView.html?idxno=218387
-
-메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원
-https://www.aitimes.com/news/articleView.html?idxno=218386
