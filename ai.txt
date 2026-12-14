@@ -3,6 +3,9 @@
 LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인
 https://www.aitimes.com/news/articleView.html?idxno=218443
 
+아모데이 "출시하기에 너무 위험한 AI 모델은 아직 없어"
+https://www.aitimes.com/news/articleView.html?idxno=218442
+
 알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개
 https://www.aitimes.com/news/articleView.html?idxno=218441
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218434
 
 솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류
 https://www.aitimes.com/news/articleView.html?idxno=218432
-
-인티큐브, 공식 IP 기반 AI 캐릭터 대화 서비스 '후츄' 출시
-https://www.aitimes.com/news/articleView.html?idxno=218429
