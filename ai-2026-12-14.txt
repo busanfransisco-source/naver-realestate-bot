@@ -1,10 +1,19 @@
 🤖 26년 12월 14일 월요일 AI 뉴스
 
+LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인
+https://www.aitimes.com/news/articleView.html?idxno=218443
+
+알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218441
+
 “모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”
 https://www.aitimes.com/news/articleView.html?idxno=218440
 
 [AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종
 https://www.aitimes.com/news/articleView.html?idxno=218439
+
+블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위
+https://www.aitimes.com/news/articleView.html?idxno=218438
 
 AI '제번스의 역설' 흔들리나...토큰 소비 89% 늘었지만 지출은 제자리
 https://www.aitimes.com/news/articleView.html?idxno=218435
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218429
 
 엑스넥시, 미국서 산업용 AI 에이전트 '셀럭스' 소개
 https://www.aitimes.com/news/articleView.html?idxno=218428
-
-앤트로픽, AI 에이전트 위험 행동 감시하는 AI 도입
-https://www.aitimes.com/news/articleView.html?idxno=218427
-
-메타·엔비디아, 베라 루빈으로 8160억 매개변수 모델 학습 효율 4배
-https://www.aitimes.com/news/articleView.html?idxno=218426
-
-코닥, AI 사이버 공격 대비해 100년 된 '마이크로필름' 부활
-https://www.aitimes.com/news/articleView.html?idxno=218425
