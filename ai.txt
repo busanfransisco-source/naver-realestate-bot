@@ -1,7 +1,13 @@
 🤖 26년 12월 14일 월요일 AI 뉴스
 
+MS, AI끼리 사용하는 '인간이 이해할 수 없는 언어' 경고
+https://www.aitimes.com/news/articleView.html?idxno=218417
+
 인트릭스, 메타 '뮤즈' 대응 AI 검색·에이전트 점검 서비스 확대
 https://www.aitimes.com/news/articleView.html?idxno=218415
+
+AI, 15일마다 전 세계 공개 웹에 맞먹는 분량의 글 생성
+https://www.aitimes.com/news/articleView.html?idxno=218414
 
 AI스페라, 16일 AI 에이전트 활용 보안 자동화 웨비나 개최
 https://www.aitimes.com/news/articleView.html?idxno=218413
@@ -9,23 +15,17 @@ https://www.aitimes.com/news/articleView.html?idxno=218413
 미소정보기술, 의사·환자간 대화로 의무기록 쓰는 '닥터M' 공개
 https://www.aitimes.com/news/articleView.html?idxno=218408
 
-뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화
-https://www.aitimes.com/news/articleView.html?idxno=218395
+구글, AI 데이터 기업 머코어와 협업 중단...중국 공급 논란
+https://www.aitimes.com/news/articleView.html?idxno=218405
 
-소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다
-https://www.aitimes.com/news/articleView.html?idxno=218394
+이스트소프트, '알비서' 베타 출시...AI 비서 경쟁 가세
+https://www.aitimes.com/news/articleView.html?idxno=218404
 
-SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택
-https://www.aitimes.com/news/articleView.html?idxno=218393
+바이두, 중국 수출 금지 엔비디아 B300 6144개 사용 의혹
+https://www.aitimes.com/news/articleView.html?idxno=218403
 
-"12시간 만에 3D 게임 제작"...GPT-6.3 아스트라에 쏟아지는 호평
-https://www.aitimes.com/news/articleView.html?idxno=218392
+화웨이 "중국 AI 모델, 내년 10조 매개변수 시대 진입"
+https://www.aitimes.com/news/articleView.html?idxno=218402
 
-[AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종
-https://www.aitimes.com/news/articleView.html?idxno=218391
-
-사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개
-https://www.aitimes.com/news/articleView.html?idxno=218390
-
-미드저니, 'V9' 출시...이미지 생성에 '추론 모드' 본격 도입
-https://www.aitimes.com/news/articleView.html?idxno=218389
+카카오, 구글 AI 안경서 카카오톡 쓴다...음성 답장·페이스톡 지원
+https://www.aitimes.com/news/articleView.html?idxno=218400
