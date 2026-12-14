@@ -18,6 +18,9 @@ https://www.aitimes.com/news/articleView.html?idxno=218439
 블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위
 https://www.aitimes.com/news/articleView.html?idxno=218438
 
+모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은
+https://www.aitimes.com/news/articleView.html?idxno=218437
+
 웨이모, 3억5500만km 주행 분석...인간보다 인적 피해 보험 청구 95% 적어
 https://www.aitimes.com/news/articleView.html?idxno=218436
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218435
 
 지식재산처, 소비자가 신청하는 AI 기반 ‘위조상품 확인 서비스’ 시범 운영
 https://www.aitimes.com/news/articleView.html?idxno=218434
-
-소리 내지 않고 전화 통화...AI로 입 움직임 해석하는 이어폰 '리버' 등장
-https://www.aitimes.com/news/articleView.html?idxno=218433
