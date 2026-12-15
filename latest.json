@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-15 20:44:01",
+  "updated_at_kst": "2026-12-15 20:53:21",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 15일 화요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "'분상제 적용' 서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
+      "url": "https://n.news.naver.com/mnews/article/018/0006425942"
+    },
+    {
+      "title": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
+      "url": "https://n.news.naver.com/mnews/article/001/0016501245"
+    },
     {
       "title": "박경혜 새집 상태에 '깜짝'…몰라서 내 돈 쓰는 세입자 수리비 [머니팁]",
       "url": "https://n.news.naver.com/mnews/article/015/0005366144"
@@ -12,7 +20,7 @@
       "url": "https://n.news.naver.com/mnews/article/468/0001287992"
     },
     {
-      "title": "HDC현대산업개발, 기업혁신대상 산업부 장관상 수상",
+      "title": "IPARK현대산업개발, 기업혁신대상 산업부 장관상 수상",
       "url": "https://n.news.naver.com/mnews/article/020/0003770027"
     },
     {
@@ -34,14 +42,6 @@
     {
       "title": "이명희 자택 최고가…서울 단독주택 공시가 5%↑",
       "url": "https://n.news.naver.com/mnews/article/422/0000936577"
-    },
-    {
-      "title": "현대건설, 디에이치 입주민에 자산관리 서비스",
-      "url": "https://n.news.naver.com/mnews/article/014/0005619735"
-    },
-    {
-      "title": "'무산 위기' 광주역세권2단계 공익감사 청구 추진",
-      "url": "https://n.news.naver.com/mnews/article/014/0005619734"
     }
   ]
 }
