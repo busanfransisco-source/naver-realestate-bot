@@ -1,31 +1,31 @@
-🤖 26년 12월 9일 수요일 AI 뉴스
+🤖 26년 12월 16일 수요일 AI 뉴스
 
-중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동
-https://www.aitimes.com/news/articleView.html?idxno=218272
+메리엄-웹스터, 올해의 단어는 '에이전시'..."AI 시대 인간의 주체성"
+https://www.aitimes.com/news/articleView.html?idxno=218491
 
-독일, 주택용 태양광 고정가격 매입 2030년까지 유지 추진…10일 법안 표결
-https://www.aitimes.com/news/articleView.html?idxno=218270
+오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연
+https://www.aitimes.com/news/articleView.html?idxno=218488
 
-앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장
-https://www.aitimes.com/news/articleView.html?idxno=218269
+메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹
+https://www.aitimes.com/news/articleView.html?idxno=218485
 
-셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218268
+퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여
+https://www.aitimes.com/news/articleView.html?idxno=218484
 
-파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시
-https://www.aitimes.com/news/articleView.html?idxno=218267
+정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입
+https://www.aitimes.com/news/articleView.html?idxno=218482
 
-EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정
-https://www.aitimes.com/news/articleView.html?idxno=218266
+AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투
+https://www.aitimes.com/news/articleView.html?idxno=218480
 
-오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원
-https://www.aitimes.com/news/articleView.html?idxno=218265
+직장인 AI 공부, "學에서 習으로"...휴넷, AI 학습 트렌드 보고서 발간
+https://www.aitimes.com/news/articleView.html?idxno=218479
 
-네이버클라우드 "군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야"
-https://www.aitimes.com/news/articleView.html?idxno=218263
+수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지
+https://www.aitimes.com/news/articleView.html?idxno=218478
 
-AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서
-https://www.aitimes.com/news/articleView.html?idxno=218262
+클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대
+https://www.aitimes.com/news/articleView.html?idxno=218477
 
-미 국가안보국 "외국 정보기관, 미국 주요 AI 기업 노려"
-https://www.aitimes.com/news/articleView.html?idxno=218261
+제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주
+https://www.aitimes.com/news/articleView.html?idxno=218476
