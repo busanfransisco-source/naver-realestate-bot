@@ -1,5 +1,8 @@
 🤖 26년 12월 15일 화요일 AI 뉴스
 
+티오리, 팀네이버와 정보보호 MOU…AI 모의해킹 '진트'로 협력 확대
+https://www.aitimes.com/news/articleView.html?idxno=218462
+
 이즈소프트, AR 웨이브가이드 양산 품질 검사 자동화 설비 내년 공개
 https://www.aitimes.com/news/articleView.html?idxno=218461
 
@@ -15,17 +18,14 @@ https://www.aitimes.com/news/articleView.html?idxno=218452
 인핸스, 대규모 FDE 경력직 채용...내년 초 50% 증원
 https://www.aitimes.com/news/articleView.html?idxno=218451
 
+메타·MS 잇단 서비스 장애...AI·기업 업무·항공 운항까지 차질
+https://www.aitimes.com/news/articleView.html?idxno=218450
+
+NASA·에너지부 등 미 정부기관 80여곳, 대규모 AI 해킹 공격에 노출
+https://www.aitimes.com/news/articleView.html?idxno=218449
+
 한국딥러닝, 문서 AI 에이전트 하반기 수주액 4.6배 증가
 https://www.aitimes.com/news/articleView.html?idxno=218447
 
 구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공
 https://www.aitimes.com/news/articleView.html?idxno=218445
-
-오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여
-https://www.aitimes.com/news/articleView.html?idxno=218444
-
-LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인
-https://www.aitimes.com/news/articleView.html?idxno=218443
-
-아모데이 "출시하기에 너무 위험한 AI 모델은 아직 없어"
-https://www.aitimes.com/news/articleView.html?idxno=218442
