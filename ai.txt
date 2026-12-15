@@ -1,5 +1,14 @@
 🤖 26년 12월 15일 화요일 AI 뉴스
 
+'모두의 AI' 첫날 접속 오류 딛고 정상화...사용자 의견은 엇갈려
+https://www.aitimes.com/news/articleView.html?idxno=218468
+
+애플, 주변 대화 듣는 애플워치 AI 기능 출시 연기...사생활 침해 논란
+https://www.aitimes.com/news/articleView.html?idxno=218467
+
+미 상원의원, 중국 AI 개발 지원 전면 금지 추진..."역대 최강 칩 금지법"
+https://www.aitimes.com/news/articleView.html?idxno=218466
+
 티오리, 팀네이버와 정보보호 MOU…AI 모의해킹 '진트'로 협력 확대
 https://www.aitimes.com/news/articleView.html?idxno=218462
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218451
 
 메타·MS 잇단 서비스 장애...AI·기업 업무·항공 운항까지 차질
 https://www.aitimes.com/news/articleView.html?idxno=218450
-
-NASA·에너지부 등 미 정부기관 80여곳, 대규모 AI 해킹 공격에 노출
-https://www.aitimes.com/news/articleView.html?idxno=218449
-
-한국딥러닝, 문서 AI 에이전트 하반기 수주액 4.6배 증가
-https://www.aitimes.com/news/articleView.html?idxno=218447
-
-구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공
-https://www.aitimes.com/news/articleView.html?idxno=218445
