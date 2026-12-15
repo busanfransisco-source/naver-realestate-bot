@@ -1,31 +1,31 @@
 🤖 26년 12월 15일 화요일 AI 뉴스
 
+오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연
+https://www.aitimes.com/news/articleView.html?idxno=218488
+
+메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹
+https://www.aitimes.com/news/articleView.html?idxno=218485
+
+퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여
+https://www.aitimes.com/news/articleView.html?idxno=218484
+
+직장인 AI 공부, "學에서 習으로"...휴넷, AI 학습 트렌드 보고서 발간
+https://www.aitimes.com/news/articleView.html?idxno=218479
+
+클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대
+https://www.aitimes.com/news/articleView.html?idxno=218477
+
+제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주
+https://www.aitimes.com/news/articleView.html?idxno=218476
+
+영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령
+https://www.aitimes.com/news/articleView.html?idxno=218474
+
+제네시스네스트, 기업 맞춤형 AI 지식 솔루션 '앤서픽' 출시
+https://www.aitimes.com/news/articleView.html?idxno=218472
+
+텐센트·알리바바서 '블랙웰' 사용 흔적...중국 AI 기업 6곳으로 늘어
+https://www.aitimes.com/news/articleView.html?idxno=218471
+
 '모두의 AI' 첫날 접속 오류 딛고 정상화...사용자 의견은 엇갈려
 https://www.aitimes.com/news/articleView.html?idxno=218468
-
-애플, 주변 대화 듣는 애플워치 AI 기능 출시 연기...사생활 침해 논란
-https://www.aitimes.com/news/articleView.html?idxno=218467
-
-미 상원의원, 중국 AI 개발 지원 전면 금지 추진..."역대 최강 칩 금지법"
-https://www.aitimes.com/news/articleView.html?idxno=218466
-
-티오리, 팀네이버와 정보보호 MOU…AI 모의해킹 '진트'로 협력 확대
-https://www.aitimes.com/news/articleView.html?idxno=218462
-
-이즈소프트, AR 웨이브가이드 양산 품질 검사 자동화 설비 내년 공개
-https://www.aitimes.com/news/articleView.html?idxno=218461
-
-앤트로픽, 한·일서 리셀러 첫 도입…IT서비스 3사·메가존 '클로드' 판매
-https://www.aitimes.com/news/articleView.html?idxno=218457
-
-퀀텀에이아이, 신한라이프 ‘AI 개발 에이전트’ 구축 시동
-https://www.aitimes.com/news/articleView.html?idxno=218454
-
-인텔리빅스, SK인천석유화학 공장서 AI 안전관제 실증
-https://www.aitimes.com/news/articleView.html?idxno=218452
-
-인핸스, 대규모 FDE 경력직 채용...내년 초 50% 증원
-https://www.aitimes.com/news/articleView.html?idxno=218451
-
-메타·MS 잇단 서비스 장애...AI·기업 업무·항공 운항까지 차질
-https://www.aitimes.com/news/articleView.html?idxno=218450
