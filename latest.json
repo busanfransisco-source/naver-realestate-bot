@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-16 00:32:52",
+  "updated_at_kst": "2026-12-16 00:48:00",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 16일 수요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "서울 아파트 거래 감소세라지만…강북 가격 상승은 계속",
+      "url": "https://n.news.naver.com/mnews/article/021/0002840302"
+    },
+    {
+      "title": "내년 서울 단독주택 공시가 5.45% 상승",
+      "url": "https://n.news.naver.com/mnews/article/023/0004015565"
+    },
     {
       "title": "서울 아파트 평균 월세 170만원 돌파",
       "url": "https://n.news.naver.com/mnews/article/023/0004015561"
@@ -34,14 +42,6 @@
     {
       "title": "송혜교 한남동 빌딩 5년 만에 71억원 뛰었다…시세 266억원 추산",
       "url": "https://n.news.naver.com/mnews/article/003/0014385593"
-    },
-    {
-      "title": "\"베이비붐 은퇴에 AI 충격까지…사두면 오르던 부동산 시대 끝났다\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014385592"
-    },
-    {
-      "title": "무주택자 '내 집 마련' 기회 온다?…전문가가 내년 상반기 매물 주목한 이유",
-      "url": "https://n.news.naver.com/mnews/article/003/0014385591"
     }
   ]
 }
