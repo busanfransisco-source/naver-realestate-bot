@@ -1,31 +1,31 @@
 🤖 26년 12월 15일 화요일 AI 뉴스
 
+이즈소프트, AR 웨이브가이드 양산 품질 검사 자동화 설비 내년 공개
+https://www.aitimes.com/news/articleView.html?idxno=218461
+
+앤트로픽, 한·일서 리셀러 첫 도입…IT서비스 3사·메가존 '클로드' 판매
+https://www.aitimes.com/news/articleView.html?idxno=218457
+
+퀀텀에이아이, 신한라이프 ‘AI 개발 에이전트’ 구축 시동
+https://www.aitimes.com/news/articleView.html?idxno=218454
+
+인텔리빅스, SK인천석유화학 공장서 AI 안전관제 실증
+https://www.aitimes.com/news/articleView.html?idxno=218452
+
+인핸스, 대규모 FDE 경력직 채용...내년 초 50% 증원
+https://www.aitimes.com/news/articleView.html?idxno=218451
+
+한국딥러닝, 문서 AI 에이전트 하반기 수주액 4.6배 증가
+https://www.aitimes.com/news/articleView.html?idxno=218447
+
+구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공
+https://www.aitimes.com/news/articleView.html?idxno=218445
+
+오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여
+https://www.aitimes.com/news/articleView.html?idxno=218444
+
 LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인
 https://www.aitimes.com/news/articleView.html?idxno=218443
 
 아모데이 "출시하기에 너무 위험한 AI 모델은 아직 없어"
 https://www.aitimes.com/news/articleView.html?idxno=218442
-
-알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218441
-
-“모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”
-https://www.aitimes.com/news/articleView.html?idxno=218440
-
-[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종
-https://www.aitimes.com/news/articleView.html?idxno=218439
-
-블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위
-https://www.aitimes.com/news/articleView.html?idxno=218438
-
-모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은
-https://www.aitimes.com/news/articleView.html?idxno=218437
-
-웨이모, 3억5500만km 주행 분석...인간보다 보험 청구 95% 적어
-https://www.aitimes.com/news/articleView.html?idxno=218436
-
-AI '제번스의 역설' 흔들리나...토큰 소비 89% 늘었지만 지출은 제자리
-https://www.aitimes.com/news/articleView.html?idxno=218435
-
-지식재산처, 소비자가 신청하는 AI 기반 ‘위조상품 확인 서비스’ 시범 운영
-https://www.aitimes.com/news/articleView.html?idxno=218434
