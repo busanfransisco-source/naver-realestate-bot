@@ -1,31 +1,31 @@
 🤖 26년 12월 16일 수요일 AI 뉴스
 
+배경훈 부총리 "모두의 AI, 피클과 연동 고민…미팅 요청 중"
+https://www.aitimes.com/news/articleView.html?idxno=218527
+
+구글 '플로우 에이전트', 60초 영상 기획부터 최종 편집까지 자동화
+https://www.aitimes.com/news/articleView.html?idxno=218526
+
+오픈AI, 미국·국제 AI 감독기구 신설 제안...정부 개입 요구 수위 높여
+https://www.aitimes.com/news/articleView.html?idxno=218525
+
+구글, AI 활용 실태 공개..."과학자 주 8시간 절약·대화 90%는 업무와 무관"
+https://www.aitimes.com/news/articleView.html?idxno=218524
+
+오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경
+https://www.aitimes.com/news/articleView.html?idxno=218523
+
+플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여
+https://www.aitimes.com/news/articleView.html?idxno=218522
+
+딥시크도 'RSI' 개발 선언...중국 AI 자기개선 경쟁 본격화
+https://www.aitimes.com/news/articleView.html?idxno=218521
+
+엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개
+https://www.aitimes.com/news/articleView.html?idxno=218520
+
+구글 '안티그래비티', SSD 수명 단축 오류 수정...3시간 반 동안 287GB 기록
+https://www.aitimes.com/news/articleView.html?idxno=218519
+
 옴디아 "D램 가격 2028년부터 하락...공급이 수요 추월"
 https://www.aitimes.com/news/articleView.html?idxno=218518
-
-구글, 음악 AI '리리아 4' 공개...곡 전체 먼저 설계하고 부분 수정
-https://www.aitimes.com/news/articleView.html?idxno=218517
-
-"곰플레이어가 AI를 입었다."...AI 자동 더빙, 영상 업스케일링 탑재
-https://www.aitimes.com/news/articleView.html?idxno=218515
-
-테슬라 'FSD', EU 27개국 출시 길 열려...내년 1월 최종 승인
-https://www.aitimes.com/news/articleView.html?idxno=218514
-
-투모로 로보틱스, 피지컬 AI 통합 플랫폼 '하빌리스 콘솔' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218513
-
-오픈AI '스타게이트' 1호 데이터센터 조기 완공...GPU 45만개 규모
-https://www.aitimes.com/news/articleView.html?idxno=218512
-
-MS '코파일럿', 주간 사용자 8000만명 돌파...1년 만에 두 배
-https://www.aitimes.com/news/articleView.html?idxno=218511
-
-마키나락스, LIG시스템과 국방·제조 분야 AI 사업 맞손
-https://www.aitimes.com/news/articleView.html?idxno=218509
-
-카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시
-https://www.aitimes.com/news/articleView.html?idxno=218508
-
-정부, AI 용어 우리말로...'하이퍼스케일러'는 '대규모 데이터센터 기업'
-https://www.aitimes.com/news/articleView.html?idxno=218507
