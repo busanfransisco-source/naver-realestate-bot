@@ -1,31 +1,31 @@
 🤖 26년 12월 16일 수요일 AI 뉴스
 
+옴디아 "D램 가격 2028년부터 하락...공급이 수요 추월"
+https://www.aitimes.com/news/articleView.html?idxno=218518
+
+구글, 음악 AI '리리아 4' 공개...곡 전체 먼저 설계하고 부분 수정
+https://www.aitimes.com/news/articleView.html?idxno=218517
+
+"곰플레이어가 AI를 입었다."...AI 자동 더빙, 영상 업스케일링 탑재
+https://www.aitimes.com/news/articleView.html?idxno=218515
+
+테슬라 'FSD', EU 27개국 출시 길 열려...내년 1월 최종 승인
+https://www.aitimes.com/news/articleView.html?idxno=218514
+
+투모로 로보틱스, 피지컬 AI 통합 플랫폼 '하빌리스 콘솔' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218513
+
+오픈AI '스타게이트' 1호 데이터센터 조기 완공...GPU 45만개 규모
+https://www.aitimes.com/news/articleView.html?idxno=218512
+
 MS '코파일럿', 주간 사용자 8000만명 돌파...1년 만에 두 배
 https://www.aitimes.com/news/articleView.html?idxno=218511
+
+마키나락스, LIG시스템과 국방·제조 분야 AI 사업 맞손
+https://www.aitimes.com/news/articleView.html?idxno=218509
 
 카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시
 https://www.aitimes.com/news/articleView.html?idxno=218508
 
 정부, AI 용어 우리말로...'하이퍼스케일러'는 '대규모 데이터센터 기업'
 https://www.aitimes.com/news/articleView.html?idxno=218507
-
-서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감
-https://www.aitimes.com/news/articleView.html?idxno=218504
-
-뉴욕타임스, 구글과 AI 콘텐츠 라이선스 계약 체결
-https://www.aitimes.com/news/articleView.html?idxno=218502
-
-네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전
-https://www.aitimes.com/news/articleView.html?idxno=218501
-
-오픈AI, 100만달러 수학 난제 증명 주장...외부 형식 검증도 통과
-https://www.aitimes.com/news/articleView.html?idxno=218499
-
-엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단
-https://www.aitimes.com/news/articleView.html?idxno=218498
-
-크릿벤처스, AI 수학교육 ‘올마이티캠퍼스’에 시리즈A 투자
-https://www.aitimes.com/news/articleView.html?idxno=218497
-
-메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다
-https://www.aitimes.com/news/articleView.html?idxno=218496
