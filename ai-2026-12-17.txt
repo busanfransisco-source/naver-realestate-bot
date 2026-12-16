@@ -1,5 +1,8 @@
 🤖 26년 12월 17일 목요일 AI 뉴스
 
+구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서
+https://www.aitimes.com/news/articleView.html?idxno=218530
+
 배경훈 부총리 "모두의 AI, 피클과 연동 고민…미팅 요청 중"
 https://www.aitimes.com/news/articleView.html?idxno=218527
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218520
 
 구글 '안티그래비티', SSD 수명 단축 오류 수정...3시간 반 동안 287GB 기록
 https://www.aitimes.com/news/articleView.html?idxno=218519
-
-옴디아 "D램 가격 2028년부터 하락...공급이 수요 추월"
-https://www.aitimes.com/news/articleView.html?idxno=218518
