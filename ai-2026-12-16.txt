@@ -1,5 +1,14 @@
 🤖 26년 12월 16일 수요일 AI 뉴스
 
+오픈AI, 100만달러 수학 난제 증명 주장...외부 형식 검증도 통과
+https://www.aitimes.com/news/articleView.html?idxno=218499
+
+엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단
+https://www.aitimes.com/news/articleView.html?idxno=218498
+
+오픈AI, 완전한 RSI 추진 않기로..."인간 이해 못 따라가면 중단"
+https://www.aitimes.com/news/articleView.html?idxno=218495
+
 메리엄-웹스터, 올해의 단어는 '에이전시'..."AI 시대 인간의 주체성"
 https://www.aitimes.com/news/articleView.html?idxno=218491
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218480
 
 직장인 AI 공부, "學에서 習으로"...휴넷, AI 학습 트렌드 보고서 발간
 https://www.aitimes.com/news/articleView.html?idxno=218479
-
-수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지
-https://www.aitimes.com/news/articleView.html?idxno=218478
-
-클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대
-https://www.aitimes.com/news/articleView.html?idxno=218477
-
-제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주
-https://www.aitimes.com/news/articleView.html?idxno=218476
