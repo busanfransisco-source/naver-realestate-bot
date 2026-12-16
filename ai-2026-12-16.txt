@@ -1,5 +1,14 @@
 🤖 26년 12월 16일 수요일 AI 뉴스
 
+MS '코파일럿', 주간 사용자 8000만명 돌파...1년 만에 두 배
+https://www.aitimes.com/news/articleView.html?idxno=218511
+
+카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시
+https://www.aitimes.com/news/articleView.html?idxno=218508
+
+정부, AI 용어 우리말로...'하이퍼스케일러'는 '대규모 데이터센터 기업'
+https://www.aitimes.com/news/articleView.html?idxno=218507
+
 서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감
 https://www.aitimes.com/news/articleView.html?idxno=218504
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218497
 
 메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다
 https://www.aitimes.com/news/articleView.html?idxno=218496
-
-오픈AI, 완전한 RSI 추진 않기로..."인간 이해 못 따라가면 중단"
-https://www.aitimes.com/news/articleView.html?idxno=218495
-
-메리엄-웹스터, 올해의 단어는 '에이전시'..."AI 시대 인간의 주체성"
-https://www.aitimes.com/news/articleView.html?idxno=218491
-
-오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연
-https://www.aitimes.com/news/articleView.html?idxno=218488
