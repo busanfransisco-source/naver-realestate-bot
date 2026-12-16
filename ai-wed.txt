@@ -1,10 +1,25 @@
 🤖 26년 12월 16일 수요일 AI 뉴스
 
+서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감
+https://www.aitimes.com/news/articleView.html?idxno=218504
+
+뉴욕타임스, 구글과 AI 콘텐츠 라이선스 계약 체결
+https://www.aitimes.com/news/articleView.html?idxno=218502
+
+네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전
+https://www.aitimes.com/news/articleView.html?idxno=218501
+
 오픈AI, 100만달러 수학 난제 증명 주장...외부 형식 검증도 통과
 https://www.aitimes.com/news/articleView.html?idxno=218499
 
 엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단
 https://www.aitimes.com/news/articleView.html?idxno=218498
+
+크릿벤처스, AI 수학교육 ‘올마이티캠퍼스’에 시리즈A 투자
+https://www.aitimes.com/news/articleView.html?idxno=218497
+
+메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다
+https://www.aitimes.com/news/articleView.html?idxno=218496
 
 오픈AI, 완전한 RSI 추진 않기로..."인간 이해 못 따라가면 중단"
 https://www.aitimes.com/news/articleView.html?idxno=218495
@@ -14,18 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218491
 
 오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연
 https://www.aitimes.com/news/articleView.html?idxno=218488
-
-메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹
-https://www.aitimes.com/news/articleView.html?idxno=218485
-
-퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여
-https://www.aitimes.com/news/articleView.html?idxno=218484
-
-정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입
-https://www.aitimes.com/news/articleView.html?idxno=218482
-
-AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투
-https://www.aitimes.com/news/articleView.html?idxno=218480
-
-직장인 AI 공부, "學에서 習으로"...휴넷, AI 학습 트렌드 보고서 발간
-https://www.aitimes.com/news/articleView.html?idxno=218479
