@@ -1,31 +1,31 @@
 🤖 26년 12월 17일 목요일 AI 뉴스
 
-"군은 통제·민간은 운영”…네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개
-https://www.aitimes.com/news/articleView.html?idxno=218556
+미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수
+https://www.aitimes.com/news/articleView.html?idxno=218581
 
-대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류
-https://www.aitimes.com/news/articleView.html?idxno=218554
+미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과
+https://www.aitimes.com/news/articleView.html?idxno=218580
 
-메타, AI 안경에 에이전트 '뮤즈' 탑재...음성으로 작업까지 수행
-https://www.aitimes.com/news/articleView.html?idxno=218553
+바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시
+https://www.aitimes.com/news/articleView.html?idxno=218579
 
-"AI는 싸졌는데 기업 비용은 왜 늘까"...노타, ‘2027 추론 경제 리포트’ 발간
-https://www.aitimes.com/news/articleView.html?idxno=218552
+알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경
+https://www.aitimes.com/news/articleView.html?idxno=218578
 
-브릴스, 카타르서 피지컬 AI 공급…에너지엑스와 AI 팩토리 협력
-https://www.aitimes.com/news/articleView.html?idxno=218550
+AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개
+https://www.aitimes.com/news/articleView.html?idxno=218577
 
-중국 연구원, 아스트라로 타원곡선 암호 공격법 발견..."암호 전환 서둘러야"
-https://www.aitimes.com/news/articleView.html?idxno=218549
+국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다
+https://www.aitimes.com/news/articleView.html?idxno=218576
 
-앤트로픽, 뒤늦게 '클로드로 로그인' 출시...외부 서비스 계정 연동
-https://www.aitimes.com/news/articleView.html?idxno=218548
+피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치
+https://www.aitimes.com/news/articleView.html?idxno=218575
 
-엔비디아 칩만 쓰겠다더니...스페이스X도 자체 AI 칩 개발 나서
-https://www.aitimes.com/news/articleView.html?idxno=218547
+티머니모빌리티 "PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어"
+https://www.aitimes.com/news/articleView.html?idxno=218574
 
-크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주
-https://www.aitimes.com/news/articleView.html?idxno=218546
+GPT-6.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정
+https://www.aitimes.com/news/articleView.html?idxno=218573
 
-앤트로픽, 미공개 '페이블 넥스트' 포착..."오퍼스 넥스트보다 뛰어나"
-https://www.aitimes.com/news/articleView.html?idxno=218545
+[게시판] 일레븐랩스, 자체 에이전트에 메모리·루틴 기능 추가 등 단신
+https://www.aitimes.com/news/articleView.html?idxno=218572
