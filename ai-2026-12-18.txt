@@ -1,0 +1,31 @@
+🤖 26년 12월 18일 금요일 AI 뉴스
+
+미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수
+https://www.aitimes.com/news/articleView.html?idxno=218581
+
+미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과
+https://www.aitimes.com/news/articleView.html?idxno=218580
+
+바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시
+https://www.aitimes.com/news/articleView.html?idxno=218579
+
+알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경
+https://www.aitimes.com/news/articleView.html?idxno=218578
+
+AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개
+https://www.aitimes.com/news/articleView.html?idxno=218577
+
+국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다
+https://www.aitimes.com/news/articleView.html?idxno=218576
+
+피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치
+https://www.aitimes.com/news/articleView.html?idxno=218575
+
+티머니모빌리티 "PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어"
+https://www.aitimes.com/news/articleView.html?idxno=218574
+
+GPT-6.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정
+https://www.aitimes.com/news/articleView.html?idxno=218573
+
+[게시판] 일레븐랩스, 자체 에이전트에 메모리·루틴 기능 추가 등 단신
+https://www.aitimes.com/news/articleView.html?idxno=218572
