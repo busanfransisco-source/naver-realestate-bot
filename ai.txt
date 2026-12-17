@@ -1,31 +1,31 @@
 🤖 26년 12월 17일 목요일 AI 뉴스
 
-오픈AI, 내년 봄 상장 추진...은행들은 추가 대출에 난색
-https://www.aitimes.com/news/articleView.html?idxno=218539
+"군은 통제·민간은 운영”…네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개
+https://www.aitimes.com/news/articleView.html?idxno=218556
 
-영국 가전매장서 콘센트형 태양광 판매…연간 전기료 최대 19만원 절감
-https://www.aitimes.com/news/articleView.html?idxno=218538
+대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류
+https://www.aitimes.com/news/articleView.html?idxno=218554
 
-EU 태양광 신규 설치량 내년 12% 감소 전망…2030년 보급 목표도 불투명
-https://www.aitimes.com/news/articleView.html?idxno=218536
+메타, AI 안경에 에이전트 '뮤즈' 탑재...음성으로 작업까지 수행
+https://www.aitimes.com/news/articleView.html?idxno=218553
 
-래블업, '토큰 팩토리 스위트' 출시..."토큰 생산·판매 전 과정 지원"
-https://www.aitimes.com/news/articleView.html?idxno=218535
+"AI는 싸졌는데 기업 비용은 왜 늘까"...노타, ‘2027 추론 경제 리포트’ 발간
+https://www.aitimes.com/news/articleView.html?idxno=218552
 
-노르웨이 연구진, 눈·서리로 겨울철 태양광 발전량 약 17% 감소 확인
-https://www.aitimes.com/news/articleView.html?idxno=218534
+브릴스, 카타르서 피지컬 AI 공급…에너지엑스와 AI 팩토리 협력
+https://www.aitimes.com/news/articleView.html?idxno=218550
 
-구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서
-https://www.aitimes.com/news/articleView.html?idxno=218530
+중국 연구원, 아스트라로 타원곡선 암호 공격법 발견..."암호 전환 서둘러야"
+https://www.aitimes.com/news/articleView.html?idxno=218549
 
-배경훈 부총리 "모두의 AI, 피클과 연동 고민…미팅 요청 중"
-https://www.aitimes.com/news/articleView.html?idxno=218527
+앤트로픽, 뒤늦게 '클로드로 로그인' 출시...외부 서비스 계정 연동
+https://www.aitimes.com/news/articleView.html?idxno=218548
 
-구글 '플로우 에이전트', 60초 영상 기획부터 최종 편집까지 자동화
-https://www.aitimes.com/news/articleView.html?idxno=218526
+엔비디아 칩만 쓰겠다더니...스페이스X도 자체 AI 칩 개발 나서
+https://www.aitimes.com/news/articleView.html?idxno=218547
 
-오픈AI, 미국·국제 AI 감독기구 신설 제안...정부 개입 요구 수위 높여
-https://www.aitimes.com/news/articleView.html?idxno=218525
+크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주
+https://www.aitimes.com/news/articleView.html?idxno=218546
 
-구글, AI 활용 실태 공개..."과학자 주 8시간 절약·대화 90%는 업무와 무관"
-https://www.aitimes.com/news/articleView.html?idxno=218524
+앤트로픽, 미공개 '페이블 넥스트' 포착..."오퍼스 넥스트보다 뛰어나"
+https://www.aitimes.com/news/articleView.html?idxno=218545
