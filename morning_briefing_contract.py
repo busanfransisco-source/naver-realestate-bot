@@ -96,7 +96,10 @@ def _body_issues(key, body, today, evidence):
                      or '(2주 이내 접수 예정인 단지가 없습니다)' in body)):
             issues.append('subs: verified subscription rows or explicit zero result required')
     elif key == 'trend':
-        for token in ('전국 아파트', '지역별 매매가 변동률', '지역별 전세가 변동률'):
+        if '전국 아파트' not in body and not re.search(
+                r'^🏠 전국 변동률\s+매매가 [^\n]+\n전세가 [^\n]+', body, re.M):
+            issues.append('trend: missing national summary')
+        for token in ('지역별 매매가 변동률', '지역별 전세가 변동률'):
             if token not in body:
                 issues.append(f'trend: missing {token}')
     elif key == 'fuelfx':

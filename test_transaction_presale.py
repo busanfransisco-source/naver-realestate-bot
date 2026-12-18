@@ -162,3 +162,17 @@ class PresaleTests(TestCase):
             factory.return_value.__enter__.return_value.get.side_effect=TimeoutError('timeout')
             self.assertEqual(presale.fetch_payload(TODAY),[RIGHT])
             fallback.assert_called_once()
+
+
+class DirectDayBaselineTests(TestCase):
+    def test_direct_day_preserves_summary_and_seeds_next_comparison_once(self):
+        with TemporaryDirectory() as folder:
+            body = PresaleTests().write_fixture(folder,last_output_date='2026-11-26',seen_tokens=[])
+            fetch = Mock(return_value=[RIGHT])
+            self.assertTrue(presale.refresh(TODAY,folder,fetch))
+            self.assertFalse(presale.refresh(TODAY,folder,fetch))
+            fetch.assert_called_once_with(TODAY)
+            state = json.loads((Path(folder)/'transactions-state.json').read_text(encoding='utf8'))
+            self.assertEqual(state['presale_baseline_date'],str(TODAY))
+            self.assertEqual(state['seen_tokens'],list(tokenized_rows([RIGHT])))
+            self.assertEqual((Path(folder)/'transactions.txt').read_text(encoding='utf8'),body)

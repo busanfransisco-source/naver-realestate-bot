@@ -120,7 +120,23 @@ def refresh(today, directory=Path('.'), fetcher=fetch_rows):
     directory = Path(directory)
     path = directory/'transactions-state.json'
     state = json.loads(path.read_text(encoding='utf-8'))
-    if state.get('last_output_date') != today.isoformat() or state_status(state) == 'ok':
+    if state.get('last_output_date') != today.isoformat():
+        # Direct summaries do not pass through the nationwide API collector.
+        # Seed tomorrow's CSV comparison without changing today's published totals.
+        if (state.get('presale_baseline_date', '') or '') >= today.isoformat():
+            return False
+        from ensure_transactions_daily import check_today
+        if not check_today(directory, today):
+            return False
+        rows = fetcher(today)
+        if not rows or not all(r.get('is_presale') for r in rows):
+            return False
+        state['seen_tokens'] = sorted(set(state.get('seen_tokens', [])) | set(tokenized_rows(rows)))
+        state['presale_baseline_date'] = state['presale_baseline_started_date'] = today.isoformat()
+        state['presale_collected_at'] = datetime.now(KST).isoformat()
+        path.write_text(json.dumps(state, ensure_ascii=False, separators=(',', ':'), sort_keys=True)+'\n', encoding='utf-8')
+        return True
+    if state_status(state) == 'ok':
         return False
     if state_status(state) == 'baseline_pending' and state.get('presale_baseline_date') == today.isoformat():
         return False
@@ -166,4 +182,36 @@ def refresh(today, directory=Path('.'), fetcher=fetch_rows):
         fixed = re.sub(r'^분양권/입주권 [^\n]*', count_line(total), text, count=1, flags=re.M)
         for name in ('transactions.txt', f'transactions-{WEEKDAY_EN[today.weekday()]}.txt', f'transactions-{today.isoformat()}.txt'):
             (directory/name).write_text(fixed, encoding='utf-8')
+    return True
+
+
+def supplement_direct(today, directory, text, fetch):
+    """A same-day published total is independent of the CSV comparison window."""
+    from ensure_transactions_daily import validate_summary
+    from apt_today_closings_fetch import parse_today_summary
+    from realestate_transactions_fetch import WEEKDAY_EN
+    path = directory/'transactions-state.json'
+    try:
+        state = json.loads(path.read_text(encoding='utf8'))
+        if (state.get('last_output_date') != today.isoformat()
+                or state_status(state) != 'baseline_pending'):
+            return False
+        summary = parse_today_summary(fetch())
+        validate_summary(summary, today)
+        total = int(re.search(r'^전국 ([\d,]+)건', text, re.M)[1].replace(',', ''))
+        if total != summary['totalCount'] or total != sum(
+                not r.get('is_presale') for r in state['today_new_records']):
+            return False
+    except Exception as error:
+        print('Direct presale total unavailable:', type(error).__name__)
+        return False
+    n = summary['preconstructedSaleCount']
+    fixed = text.replace(count_line(None, 'baseline_pending'), count_line(n), 1)
+    if fixed == text:
+        return False
+    state.update(today_presale_count=n, presale_status='ok', presale_count_source='apt.today')
+    for name in ('transactions.txt', f'transactions-{WEEKDAY_EN[today.weekday()]}.txt',
+                 f'transactions-{today.isoformat()}.txt'):
+        (directory/name).write_text(fixed, encoding='utf8')
+    path.write_text(json.dumps(state, ensure_ascii=False, separators=(',', ':'), sort_keys=True)+'\n', encoding='utf8')
     return True

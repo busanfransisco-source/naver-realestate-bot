@@ -16,6 +16,7 @@ import json
 import os
 import threading
 import time
+import http.client
 import sys
 import urllib.parse
 import urllib.request
@@ -220,7 +221,7 @@ def api_request(api_url, service_key, region_code, year_month, page_no):
                 time.sleep(5 * (attempt + 1))
             else:
                 time.sleep(2 ** attempt)
-    raise RuntimeError(f"{region_code}/{year_month}/{page_no}: {last_error}")
+    raise RuntimeError(f"{region_code}/{year_month}/{page_no}: {type(last_error).__name__}") from last_error
 
 
 def parse_api_item(item, region_name, property_type="아파트"):
@@ -297,34 +298,34 @@ def fetch_nationwide_api(today, service_key, workers=4):
         service_key, api_url, code, name, month, property_type
     )
     print(f"공공데이터 API 사전 확인 완료: {property_type}/{code}/{month}")
-    errors = []
+    # Keep complete regions. Retry only transient gaps once after the first pass.
     with ThreadPoolExecutor(max_workers=workers) as executor:
-        futures = {
-            executor.submit(
-                fetch_api_region_month,
-                service_key,
-                api_url,
-                code,
-                name,
-                month,
-                property_type,
-            ): (property_type, code, month)
-            for api_url, code, name, month, property_type in jobs
-        }
-        for future in as_completed(futures):
-            property_type, code, month = futures[future]
-            try:
-                rows.extend(future.result())
-            except Exception as exc:
-                errors.append(f"{property_type}/{code}/{month}: {exc}")
-                # 한 지역이라도 끝내 실패하면 전국 합계가 불완전해진다.
-                # 남은 대기 작업을 취소하고 다음 예약에서 전체를 다시 시도한다.
-                for pending in futures:
-                    pending.cancel()
+        pending = jobs
+        for attempt in range(2):
+            futures = {executor.submit(fetch_api_region_month, service_key, *job): job
+                       for job in pending}
+            pending = []
+            for future in as_completed(futures):
+                job = futures[future]
+                try:
+                    rows.extend(future.result())
+                except Exception as exc:
+                    cause = exc.__cause__ or exc
+                    status = getattr(cause, 'code', None)
+                    transient = (status in (500, 502, 503, 504) or
+                                 (status is None and isinstance(cause, (OSError, ET.ParseError, http.client.IncompleteRead))))
+                    if not transient or len(pending) >= 16:
+                        for other in futures:
+                            other.cancel()
+                        raise RuntimeError(f"전국 API 중단 {job[1]}/{job[3]}: {type(cause).__name__}") from None
+                    pending.append(job)
+            if not pending:
                 break
-    if errors:
-        preview = "; ".join(errors[:3])
-        raise RuntimeError(f"전국 API 일부 지역 실패 {len(errors)}/{len(jobs)}: {preview}")
+            if not attempt:
+                print(f"전국 API 누락 {len(pending)}개 지역·월만 재조회")
+                time.sleep(3)
+        if pending:
+            raise RuntimeError(f"전국 API 일부 지역 실패 {len(pending)}/{len(jobs)+1}")
     if not rows:
         raise RuntimeError("국토부 전국 API에 정상 거래가 없습니다")
     return rows

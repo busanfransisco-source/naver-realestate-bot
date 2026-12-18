@@ -72,6 +72,9 @@ def recover(today, directory=Path('.'), fetch=fetch_page_html, sleeper=time.slee
     except OSError:
         content = ''
     if complete_today(content, today):
+        if '분양권/입주권 집계 미확인(비교 기준 미확보)' in content:
+            from transaction_presale import supplement_direct
+            supplement_direct(today, directory, content, fetch)
         print('Transactions already complete for', today, '; no duplicate collection')
         return True
     for attempt in range(2):
