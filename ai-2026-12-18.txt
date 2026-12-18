@@ -1,31 +1,31 @@
 🤖 26년 12월 18일 금요일 AI 뉴스
 
+싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218626
+
+과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진
+https://www.aitimes.com/news/articleView.html?idxno=218625
+
+캐릭터닷AI, 200억 더 제시한 중국계 업체에 매각 거부...개인정보 유출 차단
+https://www.aitimes.com/news/articleView.html?idxno=218623
+
+'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원
+https://www.aitimes.com/news/articleView.html?idxno=218621
+
+엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보
+https://www.aitimes.com/news/articleView.html?idxno=218620
+
+대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개
+https://www.aitimes.com/news/articleView.html?idxno=218615
+
 MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화
 https://www.aitimes.com/news/articleView.html?idxno=218613
 
-AI 구독료도 '소비자물가지수'에 반영…국가데이터처, 5년 만에 개편
-https://www.aitimes.com/news/articleView.html?idxno=218612
+클로드, 두 달 만에 생물학 가설 수만건 발굴...검증에 최대 1340억 지원
+https://www.aitimes.com/news/articleView.html?idxno=218611
 
 미 상무장관 "중국 밀수 AI 칩 원격 차단하는 '킬 스위치' 의무화 추진"
 https://www.aitimes.com/news/articleView.html?idxno=218610
 
 KAIST 박진호 교수, 사라진 '바미안 대석불' K-AI로 복원...홍콩서 전시
 https://www.aitimes.com/news/articleView.html?idxno=218608
-
-LS일렉트릭, AIDC용 '반도체 변압기' 미국 특허…북미 직류 시장 정조준
-https://www.aitimes.com/news/articleView.html?idxno=218607
-
-브린, 구글 AI 'RSI' 중심으로 개편...핵심 연구진 잇따라 이탈
-https://www.aitimes.com/news/articleView.html?idxno=218606
-
-채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파
-https://www.aitimes.com/news/articleView.html?idxno=218605
-
-정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환
-https://www.aitimes.com/news/articleView.html?idxno=218601
-
-NC, 2027년 '김택진 단독대표 체제'로 전환
-https://www.aitimes.com/news/articleView.html?idxno=218600
-
-미국 캘리포니아, 내년부터 신규 태양광·연계 배터리에 재산세 부과 예정
-https://www.aitimes.com/news/articleView.html?idxno=218591
