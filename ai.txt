@@ -1,5 +1,8 @@
 🤖 26년 12월 19일 토요일 AI 뉴스
 
+구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1
+https://www.aitimes.com/news/articleView.html?idxno=218629
+
 싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개
 https://www.aitimes.com/news/articleView.html?idxno=218626
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218615
 
 오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진
 https://www.aitimes.com/news/articleView.html?idxno=218614
-
-MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화
-https://www.aitimes.com/news/articleView.html?idxno=218613
