@@ -1,8 +1,40 @@
 {
-  "updated_at_kst": "2026-12-18 17:53:29",
+  "updated_at_kst": "2026-12-18 18:23:47",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 18일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508362"
+    },
+    {
+      "title": "대학 캠퍼스에 들어선 언덕 위의 아파트…한국 부촌 역사를 바꿨다 [슈퍼리치의 아파트]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779987"
+    },
+    {
+      "title": "[동십자각] 규제의 유효기간",
+      "url": "https://n.news.naver.com/mnews/article/011/0004694438"
+    },
+    {
+      "title": "\"작아도 역세권이면 통한다\"…'남한산성입구역 한신더휴 아르크엘' 이달 분양",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621566"
+    },
+    {
+      "title": "[인사] 새만금개발청",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353690"
+    },
+    {
+      "title": "새만금개발청, AI 특화 시범도시 지원협의체 첫 회의",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353687"
+    },
+    {
+      "title": "LH \"2030년까지 수도권에 전세임대주택 10.8만가구 공급\"",
+      "url": "https://n.news.naver.com/mnews/article/422/0000937738"
+    },
+    {
+      "title": "서울·분당·과천 등 12곳 … 토허제 내년6월까지 연장",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779971"
+    },
     {
       "title": "[인사] 계룡건설",
       "url": "https://n.news.naver.com/mnews/article/119/0003168198"
@@ -10,38 +42,6 @@
     {
       "title": "“일자리·교통망 확충 시급…산학연 클러스터로 시너지 내야”",
       "url": "https://n.news.naver.com/mnews/article/011/0004694419"
-    },
-    {
-      "title": "가족은 수도권, 기관만 지방으로…중심상권 1층도 ‘임대 딱지’ [이슈 포커스]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694417"
-    },
-    {
-      "title": "포스코이앤씨 ‘더샵’ 회원 개인정보 유출…피해 규모 파악 중",
-      "url": "https://n.news.naver.com/mnews/article/119/0003168196"
-    },
-    {
-      "title": "국토부, 바레인 정부와 인프라·스마트 모빌리티 협력 강화",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457490"
-    },
-    {
-      "title": "AI로 교통안전 '파란불'…졸음운전 감지·위험구간 예측",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367487"
-    },
-    {
-      "title": "위례과천선·충청권 CTX 민간사업자 공모…2029년 착공 목표",
-      "url": "https://n.news.naver.com/mnews/article/119/0003168193"
-    },
-    {
-      "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779959"
-    },
-    {
-      "title": "위례과천선·CTX 민자철도사업 본격화…내년 상반기 우선협상",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367479"
-    },
-    {
-      "title": "대우건설, 3.2조 파푸아뉴기니 LNG 플랜트 수주",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367478"
     }
   ]
 }
