@@ -1,31 +1,31 @@
 🤖 26년 12월 18일 금요일 AI 뉴스
 
-클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로
-https://www.aitimes.com/news/articleView.html?idxno=218582
+MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화
+https://www.aitimes.com/news/articleView.html?idxno=218613
 
-미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수
-https://www.aitimes.com/news/articleView.html?idxno=218581
+AI 구독료도 '소비자물가지수'에 반영…국가데이터처, 5년 만에 개편
+https://www.aitimes.com/news/articleView.html?idxno=218612
 
-미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과
-https://www.aitimes.com/news/articleView.html?idxno=218580
+미 상무장관 "중국 밀수 AI 칩 원격 차단하는 '킬 스위치' 의무화 추진"
+https://www.aitimes.com/news/articleView.html?idxno=218610
 
-바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시
-https://www.aitimes.com/news/articleView.html?idxno=218579
+KAIST 박진호 교수, 사라진 '바미안 대석불' K-AI로 복원...홍콩서 전시
+https://www.aitimes.com/news/articleView.html?idxno=218608
 
-알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경
-https://www.aitimes.com/news/articleView.html?idxno=218578
+LS일렉트릭, AIDC용 '반도체 변압기' 미국 특허…북미 직류 시장 정조준
+https://www.aitimes.com/news/articleView.html?idxno=218607
 
-AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개
-https://www.aitimes.com/news/articleView.html?idxno=218577
+브린, 구글 AI 'RSI' 중심으로 개편...핵심 연구진 잇따라 이탈
+https://www.aitimes.com/news/articleView.html?idxno=218606
 
-국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다
-https://www.aitimes.com/news/articleView.html?idxno=218576
+채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파
+https://www.aitimes.com/news/articleView.html?idxno=218605
 
-피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치
-https://www.aitimes.com/news/articleView.html?idxno=218575
+정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환
+https://www.aitimes.com/news/articleView.html?idxno=218601
 
-티머니모빌리티 "PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어"
-https://www.aitimes.com/news/articleView.html?idxno=218574
+NC, 2027년 '김택진 단독대표 체제'로 전환
+https://www.aitimes.com/news/articleView.html?idxno=218600
 
-GPT-6.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정
-https://www.aitimes.com/news/articleView.html?idxno=218573
+미국 캘리포니아, 내년부터 신규 태양광·연계 배터리에 재산세 부과 예정
+https://www.aitimes.com/news/articleView.html?idxno=218591
