@@ -1,8 +1,20 @@
 {
-  "updated_at_kst": "2026-12-18 23:53:23",
+  "updated_at_kst": "2026-12-19 01:44:05",
   "source": "https://news.naver.com/breakingnews/section/101/260",
-  "headline": "26년 12월 18일 금요일 부동산 주요뉴스",
+  "headline": "26년 12월 19일 토요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "서울 전역·경기 12곳 토허제 6개월 연장",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016293"
+    },
+    {
+      "title": "토허제 6개월 더…전세 대신 서울 내 집 마련, 10억이면 될까",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427858"
+    },
+    {
+      "title": "노홍철, 152억 가로수길 빌딩에 '캡슐호텔' 띄우나",
+      "url": "https://n.news.naver.com/mnews/article/003/0014393467"
+    },
     {
       "title": "2025년 부동산서비스업 매출·고용 동반 감소…43% “경영성과 나빠졌다”",
       "url": "https://n.news.naver.com/mnews/article/022/0004184182"
@@ -30,18 +42,6 @@
     {
       "title": "빚 내서 집 샀는데 빚을 못 갚겠네…금리 인상에 경매물건↑",
       "url": "https://n.news.naver.com/mnews/article/021/0002841134"
-    },
-    {
-      "title": "[인사] 국토교통부",
-      "url": "https://n.news.naver.com/mnews/article/119/0003168213"
-    },
-    {
-      "title": "'0' 하나 더 썼나…6억대 김포 아파트 41억원에 낙찰",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393403"
-    },
-    {
-      "title": "집값 다시 오를라…수도권 토허제 6개월 연장",
-      "url": "https://n.news.naver.com/mnews/article/422/0000937758"
     }
   ]
 }
