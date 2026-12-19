@@ -272,6 +272,8 @@ def fetch_api_region_month(
         if result_code not in (None, "00", "000"):
             message = root.findtext(".//resultMsg")
             raise RuntimeError(f"API 오류 {result_code}: {message}")
+        if root.findtext(".//totalCount") is None:
+            raise ET.ParseError("missing nationwide API total")
         for item in root.findall(".//item"):
             parsed = parse_api_item(item, region_name, property_type)
             if parsed:
@@ -282,7 +284,15 @@ def fetch_api_region_month(
         page_no += 1
 
 
-def fetch_nationwide_api(today, service_key, workers=4):
+def transient_api_error(exc):
+    cause = exc.__cause__ or exc
+    status = getattr(cause, "code", None)
+    return status in (500, 502, 503, 504) or (
+        status is None and isinstance(cause, (OSError, ET.ParseError, http.client.IncompleteRead))
+    )
+
+
+def fetch_nationwide_api(today, service_key, workers=8):
     regions = json.loads(REGION_CODES_PATH.read_text(encoding="utf-8"))
     jobs = []
     for code, name in regions.items():
@@ -290,18 +300,26 @@ def fetch_nationwide_api(today, service_key, workers=4):
             (APT_API_URL, code, name, month, "아파트")
             for month in api_months(today, APT_LOOKBACK_MONTHS)
         )
-    # 전국 작업 수백 개를 만들기 전에 한 지역으로 API 상태부터 확인한다.
-    # 장애 중이면 약 1분 안에 종료해 다음 20분 예약이 다시 시도할 수 있게 한다.
-    preflight = jobs.pop(0)
-    api_url, code, name, month, property_type = preflight
-    rows = fetch_api_region_month(
-        service_key, api_url, code, name, month, property_type
-    )
-    print(f"공공데이터 API 사전 확인 완료: {property_type}/{code}/{month}")
-    # Keep complete regions. Retry only transient gaps once after the first pass.
+    # Probe different regions/months. Keep failed probes in the full job list.
+    for job in (jobs[0], jobs[len(jobs)//2], jobs[-1]):
+        try:
+            rows = fetch_api_region_month(service_key, *job)
+        except Exception as exc:
+            if not transient_api_error(exc):
+                raise
+            print(f"사전 요청 일시 실패: {job[1]}/{job[3]}", flush=True)
+            continue
+        jobs.remove(job)
+        print(f"공공데이터 API 사전 확인 완료: {job[1]}/{job[3]}", flush=True)
+        break
+    else:
+        raise RuntimeError("전국 API 사전 요청 모두 실패")
+    # Interleave disconnected requests with other regions instead of restarting
+    # the nationwide scan. All passes share the same request rate limiter.
+    delays = (5, 15, 30, 60)
     with ThreadPoolExecutor(max_workers=workers) as executor:
         pending = jobs
-        for attempt in range(2):
+        for attempt in range(len(delays) + 1):
             futures = {executor.submit(fetch_api_region_month, service_key, *job): job
                        for job in pending}
             pending = []
@@ -311,19 +329,19 @@ def fetch_nationwide_api(today, service_key, workers=4):
                     rows.extend(future.result())
                 except Exception as exc:
                     cause = exc.__cause__ or exc
-                    status = getattr(cause, 'code', None)
-                    transient = (status in (500, 502, 503, 504) or
-                                 (status is None and isinstance(cause, (OSError, ET.ParseError, http.client.IncompleteRead))))
-                    if not transient or len(pending) >= 16:
+                    if not transient_api_error(exc):
                         for other in futures:
                             other.cancel()
                         raise RuntimeError(f"전국 API 중단 {job[1]}/{job[3]}: {type(cause).__name__}") from None
                     pending.append(job)
             if not pending:
                 break
-            if not attempt:
-                print(f"전국 API 누락 {len(pending)}개 지역·월만 재조회")
-                time.sleep(3)
+            print(f"전국 API {attempt+1}차: {len(futures)}개 중 {len(pending)}개 미완료", flush=True)
+            if len(pending) == len(futures) and len(futures) >= 100:
+                break  # confirmed wide outage; do not repeat a whole batch
+            if attempt < len(delays):
+                pending.reverse()
+                time.sleep(delays[attempt])
         if pending:
             raise RuntimeError(f"전국 API 일부 지역 실패 {len(pending)}/{len(jobs)+1}")
     if not rows:

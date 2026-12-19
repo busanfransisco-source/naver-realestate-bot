@@ -18,7 +18,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 28
+    timeout-minutes: 48
     outputs:
       eligible: ${{ steps.window.outputs.eligible }}
     steps:
@@ -62,19 +62,9 @@ jobs:
             python realestate_transactions_fetch.py --refresh-presale-only || echo "Presale remains unconfirmed; publish verified apartments"
             exit 0
           fi
-          for attempt in 1 2; do
-            if python realestate_transactions_fetch.py; then
-              if python ensure_transactions_daily.py --check-only; then
-                exit 0
-              fi
-              echo "Collector returned without a completed today source; retrying"
-            fi
-            if [ "$attempt" = "2" ]; then
-              echo "Collection failed twice; no fabricated zero published."
-              exit 1
-            fi
-            sleep 30
-          done
+          # Only missing region/month pairs are retried inside the collector.
+          python -u realestate_transactions_fetch.py
+          python ensure_transactions_daily.py --check-only
         env:
           MOLIT_API_KEY: ${{ secrets.MOLIT_API_KEY }}
       - name: Preserve collected source independently of publication

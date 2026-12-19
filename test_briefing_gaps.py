@@ -35,6 +35,21 @@ class GapTests(TestCase):
             with self.assertRaises(RuntimeError):
                 api.fetch_nationwide_api(date.today(),"test")
 
+    @patch.object(api.time, "sleep")
+    def test_more_than_sixteen_disconnects_preserve_successes(self, sleep):
+        calls = Counter()
+        codes = {str(i):str(i) for i in range(50)}
+        def fetch(key, url, code, *args):
+            calls[code] += 1
+            if 0 <= int(code) <= 20 and calls[code] <= 2:
+                raise RuntimeError("request failed") from RemoteDisconnected()
+            return [code]
+        regions = Mock()
+        regions.read_text.return_value = json.dumps(codes)
+        with patch.object(api,"REGION_CODES_PATH",regions), patch.object(api,"api_months",return_value=["202612"]), patch.object(api,"fetch_api_region_month",fetch):
+            self.assertCountEqual(api.fetch_nationwide_api(date.today(),"test"),codes.keys())
+        self.assertEqual(calls, {c:3 if 0 <= int(c) <= 20 else 1 for c in codes})
+
     def test_verified_direct_count_only(self):
         day = date(2026,12,18)
         with TemporaryDirectory() as folder:

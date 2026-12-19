@@ -7,15 +7,14 @@ class TransactionScheduleTests(unittest.TestCase):
         workflow = Path(".github/workflows/transactions.yml").read_text(encoding="utf-8")
         for hour in range(20, 24):
             self.assertIn(f'- cron: "10 {hour} * * 1-5"', workflow)
-        self.assertIn("timeout-minutes: 28", workflow)
+        self.assertIn("timeout-minutes: 48", workflow)
         self.assertIn("group: nationwide-transactions", workflow)
         self.assertNotIn("--skip-if-collected-today", workflow)
         self.assertIn("python realestate_transactions_fetch.py", workflow)
         self.assertIn("MOLIT_API_KEY", workflow)
-        self.assertIn('for attempt in 1 2; do', workflow)
-        self.assertIn('if python realestate_transactions_fetch.py; then', workflow)
-        self.assertIn('sleep 30', workflow)
-        self.assertIn('no fabricated zero published', workflow)
+        self.assertNotIn('for attempt in 1 2; do', workflow)
+        self.assertEqual(workflow.count("python -u realestate_transactions_fetch.py"), 1)
+        self.assertIn('python ensure_transactions_daily.py --check-only', workflow)
 
     def test_general_briefing_recovers_missing_transactions_in_every_run(self):
         workflow = Path(".github/workflows/manual-briefing.yml").read_text(encoding="utf-8")
@@ -33,7 +32,7 @@ class TransactionScheduleTests(unittest.TestCase):
     def test_dedicated_daytime_retry_and_health_repair_are_present(self):
         workflow = Path('.github/workflows/transactions.yml').read_text(encoding='utf-8')
         self.assertIn('cron: "35 0-8 * * 2-6"', workflow)
-        self.assertLess(workflow.index('python ensure_transactions_daily.py'), workflow.index('if python realestate_transactions_fetch.py'))
+        self.assertLess(workflow.index('python ensure_transactions_daily.py'), workflow.index('python -u realestate_transactions_fetch.py'))
         health = Path('briefing_health.py').read_text(encoding='utf-8')
         self.assertIn("'transactions': 'ensure_transactions_daily.py'", health)
         self.assertIn('curl_cffi', Path('requirements.txt').read_text(encoding='utf-8'))
