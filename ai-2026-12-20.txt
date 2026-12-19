@@ -1,5 +1,11 @@
 🤖 26년 12월 20일 일요일 AI 뉴스
 
+미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 "여객기 충돌 위험"
+https://www.aitimes.com/news/articleView.html?idxno=218650
+
+앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발
+https://www.aitimes.com/news/articleView.html?idxno=218649
+
 오픈AI·앤트로픽 전 연구원들 "안전성 검증은 모델 출시를 위한 절차에 불과"
 https://www.aitimes.com/news/articleView.html?idxno=218648
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218641
 
 엔비디아 이사회 "젠슨 황 복귀, 회사와 주주 위한 결정"...트럼프 개입엔 침묵
 https://www.aitimes.com/news/articleView.html?idxno=218640
-
-앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로
-https://www.aitimes.com/news/articleView.html?idxno=218639
-
-메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어
-https://www.aitimes.com/news/articleView.html?idxno=218638
