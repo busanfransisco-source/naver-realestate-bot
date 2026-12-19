@@ -3,6 +3,12 @@
 구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1
 https://www.aitimes.com/news/articleView.html?idxno=218629
 
+[내면 지도 그리기] 47 Inner Mapping: 나를 찾는 지도
+https://www.aitimes.com/news/articleView.html?idxno=218628
+
+[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기
+https://www.aitimes.com/news/articleView.html?idxno=218627
+
 싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개
 https://www.aitimes.com/news/articleView.html?idxno=218626
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218620
 
 '그록' 이용자 사망으로 머스크 피소...도박 중독·안전장치 쟁점
 https://www.aitimes.com/news/articleView.html?idxno=218616
-
-대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개
-https://www.aitimes.com/news/articleView.html?idxno=218615
-
-오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진
-https://www.aitimes.com/news/articleView.html?idxno=218614
