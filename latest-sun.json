@@ -1,8 +1,20 @@
 {
-  "updated_at_kst": "2026-12-20 06:46:41",
+  "updated_at_kst": "2026-12-20 07:20:33",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 20일 일요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "증시 주춤하자 다시 부동산으로…청약시장 ‘옥석 가리기’",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168354"
+    },
+    {
+      "title": "배달 오토바이 못 가는 '천룡인 아파트' 청담르엘",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053659"
+    },
+    {
+      "title": "세종 아파트값 두 달 연속 상승…전셋값 6.45% 뛰고 공공기관 이전까지",
+      "url": "https://n.news.naver.com/mnews/article/421/0009354606"
+    },
     {
       "title": "건설사고 1순위 '추락'…위험 줄일 로봇 가로막는 규제",
       "url": "https://n.news.naver.com/mnews/article/008/0005457698"
@@ -30,18 +42,6 @@
     {
       "title": "같은 반포, 다른 운명…한쪽은 3억, 한쪽은 0원[재초환 부과 초읽기②]",
       "url": "https://n.news.naver.com/mnews/article/003/0014394284"
-    },
-    {
-      "title": "서울 아파트값 상승세 '마침표'?…KB도 97주 만에 하락 전환",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457686"
-    },
-    {
-      "title": "으랏차차 '하정우 빌딩'…옆 건물 179억에 팔려, 9년 새 51억 껑충",
-      "url": "https://n.news.naver.com/mnews/article/421/0009354543"
-    },
-    {
-      "title": "32억 찍었던 '올파포', 23억대 급매…서울 집값 하락 확산",
-      "url": "https://n.news.naver.com/mnews/article/003/0014394260"
     }
   ]
 }
