@@ -1,10 +1,25 @@
 🤖 26년 12월 21일 월요일 AI 뉴스
 
+앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의
+https://www.aitimes.com/news/articleView.html?idxno=218666
+
+AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐
+https://www.aitimes.com/news/articleView.html?idxno=218665
+
 [AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제
 https://www.aitimes.com/news/articleView.html?idxno=218664
 
+오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등
+https://www.aitimes.com/news/articleView.html?idxno=218663
+
 중국 주도 세계AI협력기구 공식 가동...왕이 "실리콘 커튼 반대"
 https://www.aitimes.com/news/articleView.html?idxno=218662
+
+[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종
+https://www.aitimes.com/news/articleView.html?idxno=218661
+
+클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
+https://www.aitimes.com/news/articleView.html?idxno=218660
 
 앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상
 https://www.aitimes.com/news/articleView.html?idxno=218658
@@ -12,20 +27,5 @@ https://www.aitimes.com/news/articleView.html?idxno=218658
 오픈AI "기존 답변 형식이 AI 활용에 걸림돌"...UI 생성 기술 공개
 https://www.aitimes.com/news/articleView.html?idxno=218657
 
-구글, 스마트폰서 의료 영상·진료 기록 검색하는 '임베딩젬마' 출시
-https://www.aitimes.com/news/articleView.html?idxno=218655
-
-콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속
-https://www.aitimes.com/news/articleView.html?idxno=218654
-
-구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원
-https://www.aitimes.com/news/articleView.html?idxno=218653
-
-줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란
-https://www.aitimes.com/news/articleView.html?idxno=218652
-
-메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용
-https://www.aitimes.com/news/articleView.html?idxno=218651
-
-미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 "여객기 충돌 위험"
-https://www.aitimes.com/news/articleView.html?idxno=218650
+AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지
+https://www.aitimes.com/news/articleView.html?idxno=218656
