@@ -1,5 +1,8 @@
 🤖 26년 12월 20일 일요일 AI 뉴스
 
+[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종
+https://www.aitimes.com/news/articleView.html?idxno=218661
+
 클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
 https://www.aitimes.com/news/articleView.html?idxno=218660
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218652
 
 메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용
 https://www.aitimes.com/news/articleView.html?idxno=218651
-
-미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 "여객기 충돌 위험"
-https://www.aitimes.com/news/articleView.html?idxno=218650
