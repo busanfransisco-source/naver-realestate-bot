@@ -3,9 +3,6 @@
 콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속
 https://www.aitimes.com/news/articleView.html?idxno=218654
 
-미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 "여객기 충돌 위험"
-https://www.aitimes.com/news/articleView.html?idxno=218650
-
 앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발
 https://www.aitimes.com/news/articleView.html?idxno=218649
 
@@ -18,9 +15,6 @@ https://www.aitimes.com/news/articleView.html?idxno=218647
 MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축
 https://www.aitimes.com/news/articleView.html?idxno=218646
 
-엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재
-https://www.aitimes.com/news/articleView.html?idxno=218645
-
 GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원
 https://www.aitimes.com/news/articleView.html?idxno=218644
 
@@ -29,3 +23,9 @@ https://www.aitimes.com/news/articleView.html?idxno=218643
 
 FT, 앤트로픽 창업자 아모데이 남매 '올해의 인물' 선정
 https://www.aitimes.com/news/articleView.html?idxno=218641
+
+엔비디아 이사회 "젠슨 황 복귀, 회사와 주주 위한 결정"...트럼프 개입엔 침묵
+https://www.aitimes.com/news/articleView.html?idxno=218640
+
+메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어
+https://www.aitimes.com/news/articleView.html?idxno=218638
