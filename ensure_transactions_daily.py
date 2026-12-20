@@ -1,5 +1,6 @@
 """Recover missing box 19 in the current publishing run; never send messages."""
 import argparse
+import json
 import time
 from datetime import datetime
 from pathlib import Path
@@ -55,13 +56,45 @@ def check_today(directory=Path('.'), today=None):
     return complete_today(text, today)
 
 
+def restore_snapshot(today, directory):
+    """Rebuild only from same-day official records corroborated by an intact copy."""
+    from realestate_transactions_fetch import STATE_VERSION, build_digest as render
+    from transaction_presale import state_status
+    try:
+        state = json.loads((directory / 'transactions-state.json').read_text(encoding='utf8'))
+        day = today.isoformat()
+        if (state.get('version') != STATE_VERSION or state.get('last_output_date') != day
+                or datetime.fromisoformat(state['collected_at']).astimezone(KST).date() != today
+                or day in (state.get('bootstrap_preserve_date'), state.get('preserve_output_date'))):
+            return False
+        rows = state['today_new_records']
+        if not rows or not all(type(r['is_record']) is bool and type(r['is_presale']) is bool for r in rows):
+            return False
+        count = state.get('today_presale_count')
+        if state_status(state) == 'ok' and (type(count) is not int or count < 0):
+            return False
+        body = render(today, rows, presale_status=state_status(state), presale_count=count).strip()
+        if not complete_today(body, today):
+            return False
+        names = ['transactions.txt', f'transactions-{WEEKDAY_EN[today.weekday()]}.txt']
+        if not any((directory / name).is_file() and
+                   (directory / name).read_text(encoding='utf8').strip() == body for name in names):
+            return False
+    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+        return False
+    (directory / f'transactions-{day}.txt').write_text(body + '\n', encoding='utf8')
+    print('Restored box 19 from verified daily records and matching copy')
+    return True
+
+
 def recover(today, directory=Path('.'), fetch=fetch_page_html, sleeper=time.sleep):
     if not production_day(today):
         print('Box 19 not produced on Sunday/Monday KST; no collection or output writes')
         return True
     directory = Path(directory)
     from transaction_presale import repair_outputs
-    repair_outputs(today, directory)
+    if check_today(directory, today) or restore_snapshot(today, directory):
+        repair_outputs(today, directory)
     dated = directory / f'transactions-{today.isoformat()}.txt'
     try:
         content = dated.read_text(encoding='utf-8')

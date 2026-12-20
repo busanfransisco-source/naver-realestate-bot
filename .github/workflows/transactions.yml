@@ -21,6 +21,7 @@ jobs:
     timeout-minutes: 48
     outputs:
       eligible: ${{ steps.window.outputs.eligible }}
+      base: ${{ steps.collect_source.outputs.base }}
     steps:
       - name: Defer before actual 05-00 KST source publication
         id: window
@@ -52,9 +53,11 @@ jobs:
         run: |
           python -c "import requests, bs4; import gen_briefing; from production_data_cards import load_contents; gen_briefing.build_html(new_data_contents=load_contents())"
       - name: Collect nationwide official transactions
+        id: collect_source
         if: steps.window.outputs.eligible == 'true'
         shell: bash
         run: |
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           # Preserve a verified daily source, or recover the complete 05:00 batch.
           if python ensure_transactions_daily.py; then
             # Retry only the auxiliary CSV under its own 20-second wall-clock budget.
@@ -84,6 +87,8 @@ jobs:
     if: needs.collect.outputs.eligible == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      revision: ${{ steps.render.outputs.revision }}
     concurrency:
       group: manual-briefing
       cancel-in-progress: false
@@ -96,6 +101,14 @@ jobs:
           python-version: "3.11"
       - name: Install publication dependencies
         run: pip install -r requirements.txt
+      - name: Protect newer transaction files from stale artifacts
+        env:
+          BASE: ${{ needs.collect.outputs.base }}
+        run: |
+          if [ "$BASE" != "$(git rev-parse HEAD)" ]; then
+            git fetch --depth=1 origin "$BASE"
+            git diff --exit-code --quiet "$BASE" HEAD -- 'transactions*.txt' transactions-state.json
+          fi
       - name: Restore this run's completed collection
         uses: actions/download-artifact@v4
         with:
@@ -110,15 +123,31 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
       - name: Render and publish latest merged briefing
+        id: render
         run: |
           python gen_briefing.py
           git add briefing.html
           git diff --cached --quiet || git commit -m "Publish briefing with completed transactions"
           git push origin HEAD:main
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish.outputs.revision }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install verification dependencies
+        run: pip install -r requirements.txt
       - name: Verify today's transaction body and all published cards
         run: |
           python verify_transaction_publication.py
-          python briefing_health.py --url https://busanfransisco-source.github.io/naver-realestate-bot/briefing.html
       - name: Save per-card health report
         if: always()
         uses: actions/upload-artifact@v4

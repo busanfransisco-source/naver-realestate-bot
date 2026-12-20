@@ -6,7 +6,7 @@ from verify_transaction_publication import verify_body
 class TransactionWorkflowContract(unittest.TestCase):
     def test_dependencies_and_preflight_before_collection(self):
         text = Path('.github/workflows/transactions.yml').read_text(encoding='utf-8')
-        self.assertEqual(text.count('pip install -r requirements.txt'), 2)
+        self.assertEqual(text.count('pip install -r requirements.txt'), 3)
         self.assertLess(text.index('Preflight publication'), text.index('Collect nationwide official'))
         self.assertIn('needs: collect', text)
         self.assertIn('actions/download-artifact@v4', text)

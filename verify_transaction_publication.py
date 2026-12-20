@@ -1,4 +1,5 @@
 """Transactions must match today's completed source even before noon."""
+import json
 import time
 from datetime import datetime
 from pathlib import Path
@@ -9,6 +10,26 @@ from bs4 import BeautifulSoup
 from gen_briefing import KST
 from morning_source_publication import verify_source_card
 from transaction_schedule import off_day_notice, production_day, verify_body
+
+
+def report_public_health(html, now, report=Path("briefing-health.json")):
+    from briefing_health import inspect
+    rows = inspect(html, now)
+    structural = any(issue.startswith(("missing/duplicate/wrong slot", "page must contain"))
+                     for row in rows for issue in row["issues"])
+    local = inspect(Path("briefing.html").read_text(encoding="utf8"), now)
+    matches = not structural and [(r["key"], r["sha256"]) for r in local] == [
+        (r["key"], r["sha256"]) for r in rows]
+    if not matches and not structural:
+        print("::warning::Other public cards differ from the transaction publish revision")
+    report.write_text(json.dumps(dict(checkedAtKst=now.isoformat(), cards=rows,
+                                      scope="transactions", publicMatches=matches),
+                                 ensure_ascii=False, indent=2), encoding="utf8")
+    if structural or any(r["key"] == "transactions" and r["status"] == "failed" for r in rows):
+        raise ValueError("Invalid card structure or transaction health")
+    for row in rows:
+        if row["status"] == "failed":
+            print(f"::warning::Separate card health failure: {row['slot']} {row['key']}")
 
 
 def main():
@@ -26,6 +47,7 @@ def main():
             disabled = soup.select_one('#ta-transactions').find_parent('section').select_one('button.copy-btn').has_attr('disabled')
             if disabled == production_day(today):
                 raise ValueError('Unexpected copy button state')
+            report_public_health(response.content.decode('utf8'), datetime.now(KST))
             print('PASS: public box 19 exactly matches today source or non-production notice')
             return
         except (requests.RequestException, ValueError):

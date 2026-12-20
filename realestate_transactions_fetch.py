@@ -187,6 +187,28 @@ def api_months(today, count=2):
     return list(reversed(months))
 
 
+def parse_api_page(payload, page_no):
+    """Check the raw page before filtering cancelled deals."""
+    root = ET.fromstring(payload)
+    result = root.findtext(".//resultCode")
+    if result not in ("00", "000"):
+        if result in (None, "01", "02", "04", "05"):
+            raise ET.ParseError("missing or transient API response")
+        raise RuntimeError("Government API rejected request")
+    total = (root.findtext(".//totalCount") or "").strip()
+    if not total.isdecimal():
+        raise ET.ParseError("invalid nationwide API total")
+    total = int(total)
+    page = (root.findtext(".//pageNo") or "").strip()
+    if (page or page_no > 1) and page != str(page_no):
+        raise ET.ParseError("wrong nationwide API page")
+    items = root.findall(".//item")
+    expected = min(1000, total - (page_no - 1) * 1000)
+    if len(items) != expected:
+        raise ET.ParseError("incomplete nationwide API page")
+    return total, items
+
+
 def api_request(api_url, service_key, region_code, year_month, page_no):
     global _API_LAST_REQUEST_AT
     params = urllib.parse.urlencode(
@@ -212,8 +234,10 @@ def api_request(api_url, service_key, region_code, year_month, page_no):
                     time.sleep(wait)
                 _API_LAST_REQUEST_AT = time.monotonic()
             with urllib.request.urlopen(request, timeout=API_REQUEST_TIMEOUT_SECONDS) as response:
-                return response.read()
+                return parse_api_page(response.read(), page_no)
         except Exception as exc:
+            if not transient_api_error(exc) and getattr(exc, "code", None) != 429:
+                raise RuntimeError(f"{region_code}/{year_month}/{page_no}: request rejected") from None
             last_error = exc
             if attempt == API_MAX_ATTEMPTS - 1:
                 break
@@ -221,6 +245,8 @@ def api_request(api_url, service_key, region_code, year_month, page_no):
                 time.sleep(5 * (attempt + 1))
             else:
                 time.sleep(2 ** attempt)
+    if getattr(last_error, "code", None) == 429:
+        raise RuntimeError("API rate limit persisted after bounded retries") from None
     raise RuntimeError(f"{region_code}/{year_month}/{page_no}: {type(last_error).__name__}") from last_error
 
 
@@ -264,21 +290,18 @@ def fetch_api_region_month(
 ):
     rows = []
     page_no = 1
+    initial_total = None
     while True:
-        root = ET.fromstring(
-            api_request(api_url, service_key, region_code, year_month, page_no)
-        )
-        result_code = root.findtext(".//resultCode")
-        if result_code not in (None, "00", "000"):
-            message = root.findtext(".//resultMsg")
-            raise RuntimeError(f"API 오류 {result_code}: {message}")
-        if root.findtext(".//totalCount") is None:
-            raise ET.ParseError("missing nationwide API total")
-        for item in root.findall(".//item"):
+        total_count, items = api_request(api_url, service_key, region_code, year_month, page_no)
+        if initial_total is not None and total_count != initial_total:
+            raise ET.ParseError("total changed during pagination")
+        initial_total = total_count
+        for item in items:
             parsed = parse_api_item(item, region_name, property_type)
             if parsed:
                 rows.append(parsed)
-        total_count = int(root.findtext(".//totalCount", default="0"))
+            elif not (item.findtext("cdealDay") or "").strip():
+                raise ET.ParseError("invalid active transaction")
         if page_no * 1000 >= total_count:
             return rows
         page_no += 1
@@ -287,7 +310,7 @@ def fetch_api_region_month(
 def transient_api_error(exc):
     cause = exc.__cause__ or exc
     status = getattr(cause, "code", None)
-    return status in (500, 502, 503, 504) or (
+    return status in (408, 500, 502, 503, 504) or (
         status is None and isinstance(cause, (OSError, ET.ParseError, http.client.IncompleteRead))
     )
 
@@ -577,11 +600,11 @@ def already_collected_today(today):
         content = Path("transactions.txt").read_text(encoding="utf-8")
     except (OSError, ValueError, json.JSONDecodeError):
         return False
-    expected_title = f"{today.month}/{today.day}({WEEKDAY_KR_SHORT[today.weekday()]})"
+    from transaction_schedule import complete_today
     return (
         state.get("version") == STATE_VERSION
         and state.get("last_output_date") == today.isoformat()
-        and content.startswith(expected_title)
+        and complete_today(content, today)
     )
 
 

@@ -62,9 +62,15 @@ class HealthTests(unittest.TestCase):
         self.assertEqual(row['status'], 'failed')
 
     def test_workflows_gate_after_publish(self):
-        for name in ('manual-briefing', 'naver-realestate', 'daily-data-cards', 'transactions', 'weather'):
+        for name in ('manual-briefing', 'naver-realestate', 'daily-data-cards', 'weather'):
             text = Path(f'.github/workflows/{name}.yml').read_text(encoding='utf-8')
             self.assertIn('briefing_health.py --url', text)
+
+        transactions = Path('.github/workflows/transactions.yml').read_text(encoding='utf-8')
+        self.assertGreater(transactions.index('python verify_transaction_publication.py'), transactions.rindex('git push'))
+        self.assertIn('path: briefing-health.json', transactions)
+        self.assertIn('report_public_health(response.content.decode', Path(
+            'verify_transaction_publication.py').read_text(encoding='utf-8'))
 
         fortune = Path('.github/workflows/fortune.yml').read_text(encoding='utf-8')
         self.assertGreater(fortune.index('python verify_fortune_publication.py'), fortune.index('git push'))

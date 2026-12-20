@@ -227,7 +227,7 @@ class TransactionDigestTests(unittest.TestCase):
                     encoding="utf-8",
                 )
                 Path("transactions.txt").write_text(
-                    "9/14(월) 신규 등록 실거래가\n\n전국 57건 (🔥5)\n",
+                    "9/14(월) 신규 등록 실거래가\n\n전국 0건 (🔥0)\n분양권/입주권 0건\n[지역별 실거래가]\n",
                     encoding="utf-8",
                 )
                 self.assertTrue(already_collected_today(target))
