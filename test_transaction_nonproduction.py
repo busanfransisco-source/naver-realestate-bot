@@ -75,7 +75,7 @@ class NonProductionTests(unittest.TestCase):
         self.assertFalse(recovery.check_today('/not-existing', today))
         self.assertFalse(verify_body(off_day_notice(date(2026, 12, 14)), today))
         with patch.object(gen_briefing.Path, 'exists', return_value=True), \
-                patch.object(gen_briefing.Path, 'read_text', return_value='12/15(화) 신규 등록 실거래가\n전국 100건'):
+                patch.object(gen_briefing.Path, 'read_text', return_value='12/15(화) 신규 등록 실거래가\n전국 100건 (🔥0)\n분양권/입주권 0건\n[지역별 실거래가]\n서울 100건 (🔥0)'):
             self.assertIn('전국 100건', gen_briefing.read_transactions_text(today))
 
 

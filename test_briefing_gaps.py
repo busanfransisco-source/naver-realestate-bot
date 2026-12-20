@@ -54,7 +54,7 @@ class GapTests(TestCase):
         day = date(2026,12,18)
         with TemporaryDirectory() as folder:
             root = Path(folder)
-            text = "12/18(금) 신규 등록 실거래가\n\n전국 2건 (🔥0)\n분양권/입주권 집계 미확인(비교 기준 미확보)"
+            text = "12/18(금) 신규 등록 실거래가\n\n전국 2건 (🔥0)\n분양권/입주권 집계 미확인(비교 기준 미확보)\n[지역별 실거래가]\n서울 2건 (🔥0)"
             source = root/"transactions-2026-12-18.txt"
             source.write_text(text,encoding="utf8")
             state = dict(last_output_date=str(day),presale_status="baseline_pending",today_new_records=[{},{}])
@@ -66,4 +66,4 @@ class GapTests(TestCase):
                 recover(day,root,Mock())
                 self.assertEqual(source.read_text(encoding="utf8"),text)
                 recover(day,root,Mock())
-                self.assertEqual(source.read_text(encoding="utf8"),text.split("집계")[0]+"1건")
+                self.assertEqual(source.read_text(encoding="utf8"),text.replace("집계 미확인(비교 기준 미확보)", "1건"))

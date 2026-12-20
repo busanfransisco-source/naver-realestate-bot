@@ -64,7 +64,7 @@ class BriefingResilienceTests(unittest.TestCase):
             os.chdir(tmp)
             try:
                 Path("transactions-2026-10-01.txt").write_text(
-                    "10/1(목) 신규 등록 실거래가\n\n전국 321건", encoding="utf-8"
+                    "10/1(목) 신규 등록 실거래가\n\n전국 321건 (🔥0)\n분양권/입주권 0건\n[지역별 실거래가]\n서울 321건 (🔥0)", encoding="utf-8"
                 )
                 Path("transactions-thu.txt").write_text(
                     "9/24(목) 신규 등록 실거래가\n\n전국 1,736건", encoding="utf-8"

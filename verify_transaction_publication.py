@@ -2,16 +2,14 @@
 import time
 from datetime import datetime
 from pathlib import Path
+
 import requests
 from bs4 import BeautifulSoup
-from gen_briefing import KST, WEEKDAY_KR_SHORT, has_fetch_failure
-from transaction_schedule import production_day, off_day_notice
 
-def verify_body(text, today):
-    if not production_day(today):
-        return text == off_day_notice(today)
-    title = f'{today.month}/{today.day}({WEEKDAY_KR_SHORT[today.weekday()]}) 신규 등록 실거래가'
-    return text.startswith(title) and '전국 ' in text and '수집 중' not in text and not has_fetch_failure(text)
+from gen_briefing import KST
+from morning_source_publication import verify_source_card
+from transaction_schedule import off_day_notice, production_day, verify_body
+
 
 def main():
     today = datetime.now(KST).date()
@@ -23,11 +21,14 @@ def main():
         try:
             response = requests.get('https://busanfransisco-source.github.io/naver-realestate-bot/briefing.html', params={'transactions_verify': time.time_ns()}, timeout=20)
             response.raise_for_status()
-            node = BeautifulSoup(response.text, 'html.parser').find('textarea', id='ta-transactions')
-            if node and node.get_text().strip() == local:
-                print('PASS: public box 19 exactly matches today source or non-production notice')
-                return
-        except requests.RequestException:
+            soup = BeautifulSoup(response.content.decode('utf-8'), 'html.parser')
+            verify_source_card(soup, 'transactions', 19, local)
+            disabled = soup.select_one('#ta-transactions').find_parent('section').select_one('button.copy-btn').has_attr('disabled')
+            if disabled == production_day(today):
+                raise ValueError('Unexpected copy button state')
+            print('PASS: public box 19 exactly matches today source or non-production notice')
+            return
+        except (requests.RequestException, ValueError):
             pass
         if attempt < 11:
             time.sleep(10)

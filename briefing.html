@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>오늘의 브리핑</title>
 <style>
 * { box-sizing: border-box; }
@@ -30,10 +30,14 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
   margin-bottom: 8px;
 }
 .card-head h2 {
   font-size: 17px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
   margin: 0;
 }
 .update-time {
@@ -51,7 +55,16 @@ h1 {
   background: #3b82f6;
   color: #fff;
   cursor: pointer;
-  min-width: 76px;
+  flex: none;
+  min-width: 84px;
+  min-height: 44px;
+  padding-inline: 12px;
+  white-space: nowrap;
+}
+.copy-btn:disabled {
+  background: #e2e8f0;
+  color: #334155;
+  cursor: default;
 }
 .copy-btn.copied {
   background: #22c55e;
@@ -95,7 +108,7 @@ h1 {
 
 <div id="main-content" style="display:none;">
 <h1>📅 2026년 12월 20일 일요일</h1>
-<p class="update-time">🕐 마지막 업데이트: 12월 20일 10:29</p>
+<p class="update-time">🕐 마지막 업데이트: 12월 20일 11:11</p>
 
 <section class="card" data-slot="1">
   <div class="card-head">
@@ -920,7 +933,7 @@ https://www.aitimes.com/news/articleView.html?idxno=218638</textarea>
 <section class="card" data-slot="19">
   <div class="card-head">
     <h2>19. 🏢 전국 신규 등록 실거래가</h2>
-    <button class="copy-btn" onclick="copySection('transactions', this)">복사</button>
+    <button class="copy-btn" onclick="copySection('transactions', this)" disabled>휴재</button>
   </div>
   <p class="data-status" style="display:none;color:#a15c00;margin:0 0 8px;font-size:13px;font-weight:600" role="status"></p>
   <textarea id="ta-transactions" class="preview" readonly>12/20(일) 신규 등록 실거래가
@@ -1260,18 +1273,30 @@ var BUILD_DATE = '2026-12-20';
 })();
 
 function markCopied(btn) {
+  if (btn.disabled || btn.classList.contains("copied")) return;
   const original = btn.textContent;
   btn.textContent = '복사됨';
   btn.classList.add('copied');
   setTimeout(() => {
-    btn.textContent = original;
+    if (!btn.disabled) btn.textContent = original;
     btn.classList.remove('copied');
   }, 1200);
 }
 
 async function copySection(key, btn) {
   refreshDataCardExpiry();
-  if (btn.disabled) return;
+  if (btn.disabled || btn.dataset.copying || btn.classList.contains("copied")) return;
+  btn.dataset.copying = '1';
+  btn.setAttribute('aria-busy', 'true');
+  try {
+    await writeSection(key, btn);
+  } finally {
+    delete btn.dataset.copying;
+    btn.removeAttribute('aria-busy');
+  }
+}
+
+async function writeSection(key, btn) {
   const ta = document.getElementById('ta-' + key);
   const previewValue = ta.value;
   const text = window['__content_' + key] || previewValue;

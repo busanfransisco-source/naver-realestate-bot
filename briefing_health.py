@@ -62,10 +62,10 @@ def inspect(page, now=None):
         if not card or str(card.get('data-slot')) != str(slot):
             issues.append('missing/duplicate/wrong slot')
         if key == 'transactions':
-            from transaction_schedule import production_day, off_day_notice
+            from transaction_schedule import production_day, verify_body
+            if not verify_body(text, today):
+                issues.append('transaction date, regional totals or record-high list mismatch')
             if not production_day(today):
-                if text != off_day_notice(today):
-                    issues.append('transaction non-production day must not publish counts or stale material')
                 results.append(dict(slot=slot, key=key, status='failed' if issues else 'skipped',
                                     sourceDelayed=False, issues=issues,
                                     sha256=hashlib.sha256(text.encode()).hexdigest()))

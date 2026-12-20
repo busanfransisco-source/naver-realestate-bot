@@ -100,17 +100,14 @@ def read_section_text(prefix, weekday, now=None):
 
 def read_transactions_text(today):
     """실거래 박스에는 실제로 오늘 수집된 내용만 표시한다."""
-    from transaction_schedule import production_day, off_day_notice
+    from transaction_schedule import production_day, off_day_notice, complete_today, report_title
     if not production_day(today):
         return off_day_notice(today)
-    title = (
-        f"{today.month}/{today.day}({WEEKDAY_KR_SHORT[today.weekday()]}) "
-        "신규 등록 실거래가"
-    )
+    title = report_title(today)
     path = Path(f"transactions-{today.isoformat()}.txt")
     if path.exists():
         content = path.read_text(encoding="utf-8").strip()
-        if content.startswith(title) and not has_fetch_failure(content):
+        if complete_today(content, today):
             return content
     print(f"transactions: {today.isoformat()} 정상 수집 자료가 없어 집계 대기 표시")
     return f"{title}\n\n오늘 신규 등록 실거래가를 수집 중입니다.\n집계가 완료되면 업데이트됩니다."
@@ -361,8 +358,15 @@ def build_html(*, new_data_contents=None):
     ordered.extend(section for section in core_sections if section[0].startswith('analysis'))
     ordered.append(("analysis7", "📰 부동산 불장의 진실 정책분석", read_policy_text("analysis7", now)))
     ordered.sort(key=lambda section: SLOT_BY_KEY[section[0]])
-    rendered_sections = [(SLOT_BY_KEY[section[0]], *section) for section in ordered]
-    for number, key, label, content in rendered_sections:
+    for key, label, content in ordered:
+        number = SLOT_BY_KEY[key]
+        unavailable = ''
+        if key == 'transactions':
+            from transaction_schedule import production_day, complete_today
+            if not production_day(now.date()):
+                unavailable = '휴재'
+            elif not complete_today(content, now.date()):
+                unavailable = '집계 대기'
         if key == 'seoulcommerce' and '(오늘 임시 배포 · KST)' in content:
             label = '📍 서울 주요 상권 · 오늘 임시 배포'
         content_json = json.dumps(content, ensure_ascii=False)
@@ -387,7 +391,7 @@ def build_html(*, new_data_contents=None):
 <section class="card" data-slot="{number}"{expiry_attribute}>
   <div class="card-head">
     <h2>{number}. {label}</h2>
-    <button class="copy-btn" onclick="copySection('{key}', this)">복사</button>
+    <button class="copy-btn" onclick="copySection('{key}', this)"{' disabled' if unavailable else ''}>{unavailable or '복사'}</button>
   </div>
   <p class="data-status" style="display:none;color:#a15c00;margin:0 0 8px;font-size:13px;font-weight:600" role="status"></p>
   {preview_markup}
@@ -403,7 +407,7 @@ def build_html(*, new_data_contents=None):
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>오늘의 브리핑</title>
 <style>
 * {{ box-sizing: border-box; }}
@@ -431,10 +435,14 @@ h1 {{
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
   margin-bottom: 8px;
 }}
 .card-head h2 {{
   font-size: 17px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
   margin: 0;
 }}
 .update-time {{
@@ -452,7 +460,16 @@ h1 {{
   background: #3b82f6;
   color: #fff;
   cursor: pointer;
-  min-width: 76px;
+  flex: none;
+  min-width: 84px;
+  min-height: 44px;
+  padding-inline: 12px;
+  white-space: nowrap;
+}}
+.copy-btn:disabled {{
+  background: #e2e8f0;
+  color: #334155;
+  cursor: default;
 }}
 .copy-btn.copied {{
   background: #22c55e;
@@ -495,18 +512,30 @@ var BUILD_DATE = '{build_date}';
 }})();
 
 function markCopied(btn) {{
+  if (btn.disabled || btn.classList.contains("copied")) return;
   const original = btn.textContent;
   btn.textContent = '복사됨';
   btn.classList.add('copied');
   setTimeout(() => {{
-    btn.textContent = original;
+    if (!btn.disabled) btn.textContent = original;
     btn.classList.remove('copied');
   }}, 1200);
 }}
 
 async function copySection(key, btn) {{
   refreshDataCardExpiry();
-  if (btn.disabled) return;
+  if (btn.disabled || btn.dataset.copying || btn.classList.contains("copied")) return;
+  btn.dataset.copying = '1';
+  btn.setAttribute('aria-busy', 'true');
+  try {{
+    await writeSection(key, btn);
+  }} finally {{
+    delete btn.dataset.copying;
+    btn.removeAttribute('aria-busy');
+  }}
+}}
+
+async function writeSection(key, btn) {{
   const ta = document.getElementById('ta-' + key);
   const previewValue = ta.value;
   const text = window['__content_' + key] || previewValue;

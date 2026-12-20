@@ -15,7 +15,7 @@ class TransactionWorkflowContract(unittest.TestCase):
         self.assertEqual(text.count('overwrite: true'), 2)
 
     def test_today_only_including_true_zero(self):
-        self.assertTrue(verify_body('10/7(수) 신규 등록 실거래가\n전국 0건', date(2026, 10, 7)))
+        self.assertTrue(verify_body('10/7(수) 신규 등록 실거래가\n전국 0건 (🔥0)\n분양권/입주권 0건\n[지역별 실거래가]', date(2026, 10, 7)))
         self.assertFalse(verify_body('10/6(화) 신규 등록 실거래가\n전국 114건', date(2026, 10, 7)))
         self.assertFalse(verify_body('10/7(수) 신규 등록 실거래가\n수집 중입니다', date(2026, 10, 7)))
 

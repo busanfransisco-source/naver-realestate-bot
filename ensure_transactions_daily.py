@@ -1,23 +1,19 @@
 """Recover missing box 19 in the current publishing run; never send messages."""
-import re
-import time
 import argparse
+import time
 from datetime import datetime
 from pathlib import Path
-from transaction_schedule import production_day
 
 from apt_today_closings_fetch import (
-    KST, WEEKDAY_EN, WEEKDAY_KR_SHORT, SourceBlocked, build_digest, fetch_page_html,
-    parse_today_summary, summary_date,
+    KST,
+    WEEKDAY_EN,
+    SourceBlocked,
+    build_digest,
+    fetch_page_html,
+    parse_today_summary,
+    summary_date,
 )
-
-
-def complete_today(text, today):
-    title = f'{today.month}/{today.day}({WEEKDAY_KR_SHORT[today.weekday()]}) 신규 등록 실거래가'
-    return (text.startswith(title+'\n')
-            and re.search(r'^전국 [\d,]+건 \(🔥[\d,]+\)', text, re.M) is not None
-            and '분양권/입주권 ' in text
-            and not any(marker in text for marker in ('수집 중', '집계 대기', '기준점 저장', '수집 실패')))
+from transaction_schedule import complete_today, production_day
 
 
 def validate_summary(summary, today):
