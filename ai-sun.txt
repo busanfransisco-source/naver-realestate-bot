@@ -1,5 +1,8 @@
 🤖 26년 12월 20일 일요일 AI 뉴스
 
+클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
+https://www.aitimes.com/news/articleView.html?idxno=218660
+
 앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상
 https://www.aitimes.com/news/articleView.html?idxno=218658
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218651
 
 미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 "여객기 충돌 위험"
 https://www.aitimes.com/news/articleView.html?idxno=218650
-
-앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발
-https://www.aitimes.com/news/articleView.html?idxno=218649
