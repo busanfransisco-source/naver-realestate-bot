@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-20 22:10:36",
+  "updated_at_kst": "2026-12-20 23:53:24",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 20일 일요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "갱신권 쓴 2만4000건 계약 만료… 내년 봄 전세난 우려",
+      "url": "https://n.news.naver.com/mnews/article/005/0001892366"
+    },
+    {
+      "title": "부산대저 공공주택지구 조성 속도…1만 7973가구 공급",
+      "url": "https://n.news.naver.com/mnews/article/421/0009355343"
+    },
     {
       "title": "재건축·재개발, 서울 비중이 72%…지방 일감은 못 쳐다보는 건설사들",
       "url": "https://n.news.naver.com/mnews/article/009/0005780409"
@@ -34,14 +42,6 @@
     {
       "title": "HS화성, 안산장상 공공분양 아파트 수주…지분 계약액 약 760억원",
       "url": "https://n.news.naver.com/mnews/article/018/0006428307"
-    },
-    {
-      "title": "옛 공항고 부지에 공공주택·학생체육관 짓는다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621940"
-    },
-    {
-      "title": "정비사업 수주 경쟁 과열… 신탁사 수수료율 0.28%까지 추락",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621939"
     }
   ]
 }
