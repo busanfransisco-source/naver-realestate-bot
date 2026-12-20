@@ -1,31 +1,31 @@
-🤖 26년 12월 14일 월요일 AI 뉴스
+🤖 26년 12월 21일 월요일 AI 뉴스
 
-LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인
-https://www.aitimes.com/news/articleView.html?idxno=218443
+앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의
+https://www.aitimes.com/news/articleView.html?idxno=218666
 
-아모데이 "출시하기에 너무 위험한 AI 모델은 아직 없어"
-https://www.aitimes.com/news/articleView.html?idxno=218442
+AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐
+https://www.aitimes.com/news/articleView.html?idxno=218665
 
-알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218441
+[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제
+https://www.aitimes.com/news/articleView.html?idxno=218664
 
-“모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”
-https://www.aitimes.com/news/articleView.html?idxno=218440
+오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등
+https://www.aitimes.com/news/articleView.html?idxno=218663
 
-[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종
-https://www.aitimes.com/news/articleView.html?idxno=218439
+중국 주도 세계AI협력기구 공식 가동...왕이 "실리콘 커튼 반대"
+https://www.aitimes.com/news/articleView.html?idxno=218662
 
-블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위
-https://www.aitimes.com/news/articleView.html?idxno=218438
+[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종
+https://www.aitimes.com/news/articleView.html?idxno=218661
 
-모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은
-https://www.aitimes.com/news/articleView.html?idxno=218437
+클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
+https://www.aitimes.com/news/articleView.html?idxno=218660
 
-웨이모, 3억5500만km 주행 분석...인간보다 보험 청구 95% 적어
-https://www.aitimes.com/news/articleView.html?idxno=218436
+앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상
+https://www.aitimes.com/news/articleView.html?idxno=218658
 
-AI '제번스의 역설' 흔들리나...토큰 소비 89% 늘었지만 지출은 제자리
-https://www.aitimes.com/news/articleView.html?idxno=218435
+오픈AI "기존 답변 형식이 AI 활용에 걸림돌"...UI 생성 기술 공개
+https://www.aitimes.com/news/articleView.html?idxno=218657
 
-지식재산처, 소비자가 신청하는 AI 기반 ‘위조상품 확인 서비스’ 시범 운영
-https://www.aitimes.com/news/articleView.html?idxno=218434
+AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지
+https://www.aitimes.com/news/articleView.html?idxno=218656
