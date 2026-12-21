@@ -1,5 +1,8 @@
 🤖 26년 12월 22일 화요일 AI 뉴스
 
+AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소
+https://www.aitimes.com/news/articleView.html?idxno=218725
+
 알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인
 https://www.aitimes.com/news/articleView.html?idxno=218722
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218714
 
 머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막
 https://www.aitimes.com/news/articleView.html?idxno=218712
-
-AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증
-https://www.aitimes.com/news/articleView.html?idxno=218711
