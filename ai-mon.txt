@@ -3,8 +3,14 @@
 알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인
 https://www.aitimes.com/news/articleView.html?idxno=218722
 
+행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성
+https://www.aitimes.com/news/articleView.html?idxno=218721
+
 해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변
 https://www.aitimes.com/news/articleView.html?idxno=218720
+
+구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용
+https://www.aitimes.com/news/articleView.html?idxno=218719
 
 구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출
 https://www.aitimes.com/news/articleView.html?idxno=218718
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218712
 
 AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증
 https://www.aitimes.com/news/articleView.html?idxno=218711
-
-내년 공공 SW·ICT장비 사업 7.3조…AX 투자 확대에 22% 증가
-https://www.aitimes.com/news/articleView.html?idxno=218710
-
-메디인테크, AI 내시경으로 438억 시리즈C 투자 유치
-https://www.aitimes.com/news/articleView.html?idxno=218709
