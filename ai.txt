@@ -1,5 +1,14 @@
 🤖 26년 12월 21일 월요일 AI 뉴스
 
+기아도 CES 로봇 대전에 가세…삼성·LG와 'K-로봇' 무대 나선다
+https://www.aitimes.com/news/articleView.html?idxno=218675
+
+보이스루, AI 캐릭터챗 '매들랭' 한·일 동시 출시
+https://www.aitimes.com/news/articleView.html?idxno=218673
+
+코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개
+https://www.aitimes.com/news/articleView.html?idxno=218672
+
 앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의
 https://www.aitimes.com/news/articleView.html?idxno=218666
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218661
 
 클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
 https://www.aitimes.com/news/articleView.html?idxno=218660
-
-앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상
-https://www.aitimes.com/news/articleView.html?idxno=218658
-
-오픈AI "기존 답변 형식이 AI 활용에 걸림돌"...UI 생성 기술 공개
-https://www.aitimes.com/news/articleView.html?idxno=218657
-
-AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지
-https://www.aitimes.com/news/articleView.html?idxno=218656
