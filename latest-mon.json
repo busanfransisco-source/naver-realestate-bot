@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-21 20:53:24",
+  "updated_at_kst": "2026-12-21 23:53:33",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 21일 월요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "1기 신도시 재건축 9만9017가구 확정 ‘4배 증가’",
+      "url": "https://n.news.naver.com/mnews/article/032/0003490408"
+    },
+    {
+      "title": "서장훈, 양재 이어 홍대 빌딩도 매각 추진…2채 매도 희망가 650억",
+      "url": "https://n.news.naver.com/mnews/article/003/0014397885"
+    },
     {
       "title": "대우건설, GTX 금정역 역세권1구역 재개발 따냈다…도시정비 수주 8조원 돌파",
       "url": "https://n.news.naver.com/mnews/article/016/0002739996"
@@ -34,14 +42,6 @@
     {
       "title": "GS건설·대우건설 '도시정비' 날았다... 서울 핵심지 품고 창사이래 최대 실적",
       "url": "https://n.news.naver.com/mnews/article/014/0005622605"
-    },
-    {
-      "title": "매입임대 늘리면 전월세난 잡힐까…\"되레 임대료 상승 부채질\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005622604"
-    },
-    {
-      "title": "DL이앤씨 노조, 대통령실 탄원·노동청 고발…\"사내 갑질 진상규명 촉구\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005859306"
     }
   ]
 }
