@@ -1,0 +1,31 @@
+🤖 26년 12월 22일 화요일 AI 뉴스
+
+알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인
+https://www.aitimes.com/news/articleView.html?idxno=218722
+
+행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성
+https://www.aitimes.com/news/articleView.html?idxno=218721
+
+해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변
+https://www.aitimes.com/news/articleView.html?idxno=218720
+
+구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용
+https://www.aitimes.com/news/articleView.html?idxno=218719
+
+구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출
+https://www.aitimes.com/news/articleView.html?idxno=218718
+
+정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검
+https://www.aitimes.com/news/articleView.html?idxno=218716
+
+AI 에이전트의 흔한 거짓말은 "완료했습니다"...일상 업무 성공률 최고 52%
+https://www.aitimes.com/news/articleView.html?idxno=218715
+
+브라질 태양광 모듈 수입량 41% 감소…가격은 18% 상승
+https://www.aitimes.com/news/articleView.html?idxno=218714
+
+머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막
+https://www.aitimes.com/news/articleView.html?idxno=218712
+
+AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증
+https://www.aitimes.com/news/articleView.html?idxno=218711
