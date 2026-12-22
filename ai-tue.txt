@@ -1,5 +1,20 @@
 🤖 26년 12월 22일 화요일 AI 뉴스
 
+AI 공격에 사이버 보험금 청구 급증...에이전트 사고 보상도 난제
+https://www.aitimes.com/news/articleView.html?idxno=218751
+
+젠슨 황, 직원들에게 재차 사과...주주들은 이사회 감독 강화 요구
+https://www.aitimes.com/news/articleView.html?idxno=218743
+
+구글, '안티그래비티' 모바일 앱 출시...스마트폰으로 AI 코딩 제어
+https://www.aitimes.com/news/articleView.html?idxno=218742
+
+미 의회, 반도체 수출통제 강화법 만장일치 통과...트럼프 서명만 남아
+https://www.aitimes.com/news/articleView.html?idxno=218741
+
+앤트로픽, '클로드 헌법' 개정..."AI 일탈 발견하면 인간에 신고"
+https://www.aitimes.com/news/articleView.html?idxno=218738
+
 블랙스톤 투자 퓨트로닉, CES서 휴머노이드용 액추에이터 첫 공개
 https://www.aitimes.com/news/articleView.html?idxno=218737
 
@@ -14,18 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218733
 
 오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분
 https://www.aitimes.com/news/articleView.html?idxno=218731
-
-오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방
-https://www.aitimes.com/news/articleView.html?idxno=218727
-
-앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로
-https://www.aitimes.com/news/articleView.html?idxno=218726
-
-AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소
-https://www.aitimes.com/news/articleView.html?idxno=218725
-
-알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인
-https://www.aitimes.com/news/articleView.html?idxno=218722
-
-행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성
-https://www.aitimes.com/news/articleView.html?idxno=218721
