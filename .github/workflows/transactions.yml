@@ -1,6 +1,12 @@
 name: Nationwide Transaction Refresh
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      archive_months:
+        description: "Read-only archive preparation (YYYYMM,YYYYMM). Leave empty for normal refresh."
+        required: false
+        type: string
+        default: ''
   workflow_call: {}
   schedule:
     # Tuesday~Saturday 05:10~08:10 KST (Monday~Friday UTC).
@@ -16,7 +22,33 @@ concurrency:
   group: nationwide-transactions
   cancel-in-progress: false
 jobs:
+  archive:
+    if: github.event_name == 'workflow_dispatch' && inputs.archive_months != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Validate historical apartment sales without publishing
+        env:
+          MONTHS: ${{ inputs.archive_months }}
+        run: python -u transaction_archive.py "$MONTHS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified-months
+          path: verified-months/*.json.gz
+          retention-days: 3
+          if-no-files-found: error
   collect:
+    if: github.event_name != 'workflow_dispatch' || inputs.archive_months == ''
     runs-on: ubuntu-latest
     timeout-minutes: 48
     outputs:
