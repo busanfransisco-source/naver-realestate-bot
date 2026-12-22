@@ -6,6 +6,9 @@ https://www.aitimes.com/news/articleView.html?idxno=218737
 LGU+, AI 비서 '피클' 연동 및 인프라 지원 추진
 https://www.aitimes.com/news/articleView.html?idxno=218735
 
+오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서
+https://www.aitimes.com/news/articleView.html?idxno=218734
+
 노태문 삼성전자 사장, 에이전틱 AI 시대 '신뢰와 선택권' 강조
 https://www.aitimes.com/news/articleView.html?idxno=218733
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218721
 
 해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변
 https://www.aitimes.com/news/articleView.html?idxno=218720
-
-구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용
-https://www.aitimes.com/news/articleView.html?idxno=218719
