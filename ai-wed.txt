@@ -1,31 +1,31 @@
-🤖 26년 12월 16일 수요일 AI 뉴스
+🤖 26년 12월 23일 수요일 AI 뉴스
 
-배경훈 부총리 "모두의 AI, 피클과 연동 고민…미팅 요청 중"
-https://www.aitimes.com/news/articleView.html?idxno=218527
+쇼핑 결제도 AI 에이전트가, 광고는 AI 답변 속으로…KT나스미디어, 2027년 전망
+https://www.aitimes.com/news/articleView.html?idxno=218771
 
-구글 '플로우 에이전트', 60초 영상 기획부터 최종 편집까지 자동화
-https://www.aitimes.com/news/articleView.html?idxno=218526
+앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험
+https://www.aitimes.com/news/articleView.html?idxno=218769
 
-오픈AI, 미국·국제 AI 감독기구 신설 제안...정부 개입 요구 수위 높여
-https://www.aitimes.com/news/articleView.html?idxno=218525
+미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지
+https://www.aitimes.com/news/articleView.html?idxno=218768
 
-구글, AI 활용 실태 공개..."과학자 주 8시간 절약·대화 90%는 업무와 무관"
-https://www.aitimes.com/news/articleView.html?idxno=218524
+클로드, 대화로 3D 물체 설계...시뮬레이션부터 실제 제작까지 지원
+https://www.aitimes.com/news/articleView.html?idxno=218766
 
-오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경
-https://www.aitimes.com/news/articleView.html?idxno=218523
+피클, 알토스벤처스 등서 투자 유치…누적 1000억원
+https://www.aitimes.com/news/articleView.html?idxno=218765
 
-플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여
-https://www.aitimes.com/news/articleView.html?idxno=218522
+피클, KT·LGU+와 잇달아 제휴...통신사 협력 확대
+https://www.aitimes.com/news/articleView.html?idxno=218764
 
-딥시크도 'RSI' 개발 선언...중국 AI 자기개선 경쟁 본격화
-https://www.aitimes.com/news/articleView.html?idxno=218521
+리플렉션, 기업에 사전 학습 모델 제공...맞춤형 AI 개발 지원
+https://www.aitimes.com/news/articleView.html?idxno=218763
 
-엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개
-https://www.aitimes.com/news/articleView.html?idxno=218520
+업스테이지도 해킹 피해...고객 정보 유출 "재발 방지 최선"
+https://www.aitimes.com/news/articleView.html?idxno=218762
 
-구글 '안티그래비티', SSD 수명 단축 오류 수정...3시간 반 동안 287GB 기록
-https://www.aitimes.com/news/articleView.html?idxno=218519
+AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포
+https://www.aitimes.com/news/articleView.html?idxno=218761
 
-옴디아 "D램 가격 2028년부터 하락...공급이 수요 추월"
-https://www.aitimes.com/news/articleView.html?idxno=218518
+메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상
+https://www.aitimes.com/news/articleView.html?idxno=218760
