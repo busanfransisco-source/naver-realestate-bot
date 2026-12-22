@@ -1,5 +1,14 @@
 🤖 26년 12월 22일 화요일 AI 뉴스
 
+블랙스톤 투자 퓨트로닉, CES서 휴머노이드용 액추에이터 첫 공개
+https://www.aitimes.com/news/articleView.html?idxno=218737
+
+LGU+, AI 비서 '피클' 연동 및 인프라 지원 추진
+https://www.aitimes.com/news/articleView.html?idxno=218735
+
+노태문 삼성전자 사장, 에이전틱 AI 시대 '신뢰와 선택권' 강조
+https://www.aitimes.com/news/articleView.html?idxno=218733
+
 오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방
 https://www.aitimes.com/news/articleView.html?idxno=218727
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218720
 
 구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용
 https://www.aitimes.com/news/articleView.html?idxno=218719
-
-구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출
-https://www.aitimes.com/news/articleView.html?idxno=218718
-
-정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검
-https://www.aitimes.com/news/articleView.html?idxno=218716
-
-AI 에이전트의 흔한 거짓말은 "완료했습니다"...일상 업무 성공률 최고 52%
-https://www.aitimes.com/news/articleView.html?idxno=218715
