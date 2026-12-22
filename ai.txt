@@ -12,6 +12,9 @@ https://www.aitimes.com/news/articleView.html?idxno=218734
 노태문 삼성전자 사장, 에이전틱 AI 시대 '신뢰와 선택권' 강조
 https://www.aitimes.com/news/articleView.html?idxno=218733
 
+오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분
+https://www.aitimes.com/news/articleView.html?idxno=218731
+
 오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방
 https://www.aitimes.com/news/articleView.html?idxno=218727
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218722
 
 행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성
 https://www.aitimes.com/news/articleView.html?idxno=218721
-
-해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변
-https://www.aitimes.com/news/articleView.html?idxno=218720
