@@ -1,5 +1,8 @@
 🤖 26년 12월 22일 화요일 AI 뉴스
 
+오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방
+https://www.aitimes.com/news/articleView.html?idxno=218727
+
 앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로
 https://www.aitimes.com/news/articleView.html?idxno=218726
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218716
 
 AI 에이전트의 흔한 거짓말은 "완료했습니다"...일상 업무 성공률 최고 52%
 https://www.aitimes.com/news/articleView.html?idxno=218715
-
-브라질 태양광 모듈 수입량 41% 감소…가격은 18% 상승
-https://www.aitimes.com/news/articleView.html?idxno=218714
