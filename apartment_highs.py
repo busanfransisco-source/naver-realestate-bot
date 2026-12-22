@@ -15,7 +15,7 @@ INDEX = Path(__file__).with_name("apartment-highs-200601-202607.json.gz")
 
 
 def group(row):
-    return ("".join((row["region_name"] + row["dong"]).split()),
+    return ("".join((row["region_name"] + row.get("dong", "")).split()),
             "".join(row["building_name"].split()), approximate_pyeong_type(row["area"]))
 
 
@@ -23,8 +23,8 @@ def price_keys(address, name, size, lot, built):
     # Also check the parcel and construction year to catch renamed complexes.
     prefix = "".join(address.split()) + "|" + str(size) + "|"
     yield hashlib.sha256((prefix + "n:" + "".join(name.split())).encode()).hexdigest()[:24]
-    if lot not in ("", "-", "0") and built and built.isdigit():
-        yield hashlib.sha256((prefix + "l:" + lot + "|" + built).encode()).hexdigest()[:24]
+    if lot and lot not in ("-", "0") and built and str(built).isdigit():
+        yield hashlib.sha256((prefix + "l:" + str(lot) + "|" + str(built)).encode()).hexdigest()[:24]
 
 
 def keys(row):
@@ -109,3 +109,49 @@ def classify(rows, highs):
         if prior and r["deal_amount"] > prior:
             r["is_record"] = True
     return result
+
+@lru_cache(maxsize=1)
+def load_index():
+    with gzip.open(INDEX, "rt", encoding="utf8") as f:
+        data = json.load(f)
+    expected = {f"{year}{month:02}" for year in range(2006, 2027) for month in range(1, 13)
+                if (year, month) <= (2026, 7)}
+    if set(data["months"]) != expected or not all(data["months"].values()) or not data["highs"]:
+        raise ValueError("Incomplete nationwide historical baseline")
+    return data["highs"]
+
+
+def next_month(ym):
+    year, month = divmod(int(ym), 100)
+    return f"{year + (month == 12)}{month % 12 + 1:02}"
+
+
+def window_highs(snapshot, rows, first_month, batch):
+    """Rebuild recent maxima from active sales, freezing only months leaving the API window."""
+    closed = snapshot.get("closed", {})
+    start = snapshot.get("first", "202608")
+    if start != first_month:
+        if next_month(start) != first_month or not snapshot.get("oldest"):
+            raise ValueError("Gap in national trade history; archived month required")
+        closed = closed.copy()
+        merge(closed, snapshot["oldest"])
+    prior = load_index().copy()
+    merge(prior, closed)
+    remove = Counter(signature(r) for r in batch if not r.get("is_presale"))
+    oldest = {}
+    for row in rows:
+        if row.get("is_presale"):
+            continue
+        sig = signature(row)
+        is_new = remove[sig] > 0
+        if is_new:
+            remove[sig] -= 1
+        price = row["deal_amount"]
+        for key in keys(row):
+            if sig[4] == first_month and price > oldest.get(key, 0):
+                oldest[key] = price
+            if not is_new and price > prior.get(key, 0):
+                prior[key] = price
+    if any(remove.values()) or not oldest:
+        raise ValueError("Incomplete coverage for today's trade comparison")
+    return prior, dict(first=first_month, closed=closed, oldest=oldest)

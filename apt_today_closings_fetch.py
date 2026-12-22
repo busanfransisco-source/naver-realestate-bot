@@ -224,17 +224,46 @@ def summary_date(summary):
     return datetime.fromisoformat(since).astimezone(KST).date()
 
 
+def direct_group(row):
+    size = (row.get("type") or {}).get("supplyPY") or approximate_pyeong_type(row.get("exclusiveArea"))
+    return (transaction_region_name(row), district_label(row),
+            "".join(row.get("danjiName", "").split()), str(size))
+
+
+def unique_direct(rows):
+    selected = {}
+    for row in rows:
+        key = direct_group(row)
+        if key not in selected or row["amount"] > selected[key]["amount"]:
+            selected[key] = row
+    return list(selected.values())
+
+
 def build_digest(summary):
     target_date = summary_date(summary)
     total = int(summary.get("totalCount") or 0)
     record_count = int(summary.get("allTimeHighCount") or 0)
+    highlights = summary.get("highlightTransactions") or []
+    raw = summary.get("allTimeHighTransactions") or [r for r in highlights if r.get("isPYAllTimeHigh")]
+    record_highs = unique_direct(raw)
+    kept_ids = {id(r) for r in record_highs}
+    removed = []
+    for row in raw:
+        if id(row) in kept_ids:
+            kept_ids.remove(id(row))
+        else:
+            removed.append(row)
+    record_count -= len(removed)
+    club_highs = int(summary.get("oneHundredMillionClubAllTimeHighCount") or 0)
+    club_highs -= sum(1 for r in removed if (r.get("type") or {}).get("supplyPY")
+                      and r["amount"] >= float(r["type"]["supplyPY"]) * 10000)
     presale_count = summary.get("preconstructedSaleCount")
     lines = [
         f"{target_date.month}/{target_date.day}({WEEKDAY_KR_SHORT[target_date.weekday()]}) 신규 등록 실거래가",
         "",
         f"전국 {total:,}건 (🔥{record_count:,})",
         count_line(presale_count),
-        f"🚀 1억클럽 신고가 {int(summary.get('oneHundredMillionClubAllTimeHighCount') or 0):,}건",
+        f"🚀 1억클럽 신고가 {max(0, club_highs):,}건",
         f"💎 1억클럽 {int(summary.get('oneHundredMillionClubCount') or 0):,}건",
         "",
         "[지역별 실거래가]",
@@ -244,7 +273,8 @@ def build_digest(summary):
         name = region.get("sidoShortName") or region.get("sidoName") or "기타"
         if name == "전남광주통합":
             name = "광주·전남"
-        region_stats.append((name, region))
+        cleared = sum(transaction_region_name(row) == name for row in removed)
+        region_stats.append((name, dict(region, allTimeHighCount=int(region.get("allTimeHighCount") or 0) - cleared)))
 
     for name, region in sorted(region_stats, key=lambda item: population_order_key(item[0])):
         lines.append(
@@ -252,12 +282,6 @@ def build_digest(summary):
             f"(🔥{int(region.get('allTimeHighCount') or 0):,})"
         )
 
-    highlights = summary.get("highlightTransactions") or []
-    # 화면용 하이라이트 일부가 아니라, 당일 전국 신고가 전체 목록을 사용한다.
-    # 신고가가 많아도 잘라내지 않고 모두 브리핑 박스에 표시한다.
-    record_highs = summary.get("allTimeHighTransactions") or [
-        row for row in highlights if row.get("isPYAllTimeHigh")
-    ]
     if record_highs:
         lines.extend(["", "[주요 신고가]"])
         current_region = None
@@ -268,11 +292,11 @@ def build_digest(summary):
                 current_region = row_region
             lines.append(format_transaction(row))
 
-    record_ids = {row.get("id") for row in record_highs}
+    record_ids = {direct_group(row) for row in record_highs}
     featured = [
         row
-        for row in highlights
-        if row.get("id") not in record_ids and not row.get("isPYAllTimeHigh")
+        for row in unique_direct(highlights)
+        if direct_group(row) not in record_ids and not row.get("isPYAllTimeHigh")
     ][:7]
     if featured:
         lines.extend(["", "[눈에 띄는 거래]"])

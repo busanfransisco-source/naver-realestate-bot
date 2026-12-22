@@ -116,7 +116,7 @@ def fetch_payload(today):
 
 def refresh(today, directory=Path('.'), fetcher=fetch_rows):
     """Retry only the missing auxiliary part in the existing scheduled job."""
-    from realestate_transactions_fetch import KST, tokenized_rows, classify_records, update_history_max
+    from realestate_transactions_fetch import KST, tokenized_rows
     directory = Path(directory)
     path = directory/'transactions-state.json'
     state = json.loads(path.read_text(encoding='utf-8'))
@@ -158,7 +158,7 @@ def refresh(today, directory=Path('.'), fetcher=fetch_rows):
                       and state.get('presale_baseline_started_date') != today.isoformat())
     if baseline_valid:
         previous = set(state.get('seen_tokens', []))
-        added = classify_records([r for token, r in current.items() if token not in previous], state.get('history_max', {}))
+        added = [dict(r, is_record=False) for token, r in current.items() if token not in previous]
         state['today_new_records'] = list(tokenized_rows([*state.get('today_new_records', []), *added]).values())
         carried = state.get('today_presale_count')
         state['today_presale_count'] = (carried+len(added) if type(carried) is int else
@@ -171,7 +171,6 @@ def refresh(today, directory=Path('.'), fetcher=fetch_rows):
     state['presale_baseline_date'] = today.isoformat()
     state['auxiliary_complete'] = True
     state['seen_tokens'] = sorted(set(state.get('seen_tokens', [])) | set(current))
-    state['history_max'] = update_history_max(state.get('history_max', {}), rows)
     path.write_text(json.dumps(state, ensure_ascii=False, separators=(',', ':'), sort_keys=True)+'\n', encoding='utf-8')
     if state['presale_status'] != 'ok':
         repair_outputs(today, directory)

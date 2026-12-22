@@ -28,6 +28,7 @@ from pathlib import Path
 
 from transaction_region_order import population_order_key, region_heading
 from transaction_area_format import approximate_pyeong_type
+from apartment_highs import classify, unique_winners, window_highs, keys
 
 
 KST = timezone(timedelta(hours=9))
@@ -403,41 +404,11 @@ def tokenized_rows(rows):
 
 
 def complex_area_key(row):
-    area = round(float(row.get("area") or 0), 2)
-    raw = "|".join(
-        [
-            str(row.get("region_name") or ""),
-            str(row.get("dong") or ""),
-            str(row.get("building_name") or ""),
-            f"{area:.2f}",
-        ]
-    )
-    return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:20]
+    return next(keys(row))
 
 
 def classify_records(new_rows, history_max):
-    classified = []
-    for row in new_rows:
-        item = dict(row)
-        prior_max = history_max.get(complex_area_key(row))
-        price = int(row.get("deal_amount") or 0)
-        # 기준일 이전에 본 동일 단지·동일 면적 거래가 있어야만 신고가로 판정한다.
-        item["is_record"] = (
-            not item.get("is_presale")
-            and prior_max is not None
-            and price > int(prior_max)
-        )
-        classified.append(item)
-    return classified
-
-
-def update_history_max(history_max, rows):
-    result = dict(history_max)
-    for row in rows:
-        key = complex_area_key(row)
-        price = int(row.get("deal_amount") or 0)
-        result[key] = max(int(result.get(key, 0)), price)
-    return result
+    return classify(new_rows, history_max)
 
 
 def short_region(row):
@@ -508,9 +479,10 @@ def build_digest(today, records, *, presale_status='ok', presale_count=None):
         presale_count = sum(1 for row in records if row.get("is_presale"))
     records = [row for row in records if not row.get('is_presale')]
     from transaction_presale import count_line
-    record_highs = [row for row in records if row.get("is_record")]
+    displayed = unique_winners(records)
+    record_highs = [row for row in displayed if row.get("is_record")]
     one_eok_club = [
-        row for row in records
+        row for row in displayed
         if int(row.get("price_per_pyeong") or 0) >= ONE_EOK_PER_PYEONG
     ]
     one_eok_record_highs = [row for row in one_eok_club if row.get("is_record")]
@@ -525,6 +497,7 @@ def build_digest(today, records, *, presale_status='ok', presale_count=None):
         f"💎 1억클럽 {len(one_eok_regular):,}건",
         "",
         "※ 평형은 전용면적 기반 통상형 추정치(59㎡≈26평형, 84㎡≈34평형), 평당가는 전용면적 기준",
+        "※ 신고가는 2006년 이후 공개 매매가를 넘긴 단지·추정 평형별 최고 1건",
     ]
     if not records:
         lines.extend(["", "전날 저장본과 비교해 새로 추가된 아파트 거래가 없습니다."
@@ -537,7 +510,7 @@ def build_digest(today, records, *, presale_status='ok', presale_count=None):
     ranked_regions = sorted(by_region.items(), key=lambda item: population_order_key(item[0]))
     lines.extend(["", "[지역별 실거래가]"])
     for region, region_rows in ranked_regions:
-        highs = sum(1 for row in region_rows if row.get("is_record"))
+        highs = sum(1 for row in record_highs if short_region(row) == region)
         lines.append(f"{region} {len(region_rows):,}건 (🔥{highs:,})")
 
     if one_eok_club:
@@ -568,7 +541,7 @@ def build_digest(today, records, *, presale_status='ok', presale_count=None):
 
     featured = sorted(
         (
-            row for row in records
+            row for row in displayed
             if not row.get("is_record")
             and int(row.get("price_per_pyeong") or 0) < ONE_EOK_PER_PYEONG
         ),
@@ -692,7 +665,7 @@ def main(argv=None):
     verified_presale_count = (carried_presale_count + sum(bool(current[token].get('is_presale'))
                                for token in current.keys()-previous_tokens)
                               if type(carried_presale_count) is int else None)
-    history_max = state.get("history_max", {})
+    snapshot = state.get("record_snapshot", {})
     bootstrap_preserve_date = state.get("bootstrap_preserve_date")
 
     preserve_output_date = state.get("preserve_output_date")
@@ -703,25 +676,20 @@ def main(argv=None):
         preserve_output_date = today.isoformat()
         print("공식 실거래 비교 기준을 교체하고 오늘 게시된 요약은 유지합니다")
     elif previous_tokens:
-        newly_seen = [current[token] for token in current.keys() - previous_tokens]
-        classified = classify_records(newly_seen, history_max)
-        if preserve_output_date == today.isoformat():
+        batch = [row for token, row in current.items() if token not in previous_tokens]
+        if state.get("last_output_date") == today.isoformat():
             existing = state.get("today_new_records", [])
-            merged = tokenized_rows([*existing, *classified])
-            today_records = list(merged.values())
-            print("오늘 확인된 요약은 유지하고 새 거래만 내부 기준에 합칩니다")
-        elif bootstrap_preserve_date == today.isoformat():
-            # 첫날 사용자가 확인한 집계를 그날의 추가 실행이 0건으로 덮지 않는다.
-            today_records = []
-            print("첫날 검증 집계를 유지하고 비교 기준만 갱신합니다")
-        elif state.get("last_output_date") == today.isoformat():
-            existing = state.get("today_new_records", [])
-            merged = tokenized_rows([*existing, *classified])
-            today_records = list(merged.values())
-            write_outputs(today, build_digest(today, today_records, presale_status=presale_status,
-                                             presale_count=verified_presale_count))
+            batch = [*existing, *batch]
+        if service_key:
+            prior, snapshot = window_highs(snapshot, current.values(), api_months(today, APT_LOOKBACK_MONTHS)[0], batch)
+            today_records = classify_records(batch, prior)
+        elif state.get("last_output_date") == today.isoformat() and current.keys() <= previous_tokens:
+            today_records = state["today_new_records"]
         else:
-            today_records = classified
+            raise RuntimeError("Nationwide API required to verify five months of active sales")
+        if bootstrap_preserve_date == today.isoformat():
+            today_records = []
+        elif preserve_output_date != today.isoformat():
             write_outputs(today, build_digest(today, today_records, presale_status=presale_status,
                                              presale_count=verified_presale_count))
     else:
@@ -760,7 +728,7 @@ def main(argv=None):
         "seen_tokens": seen_tokens_for_state(
             current, previous_tokens, auxiliary_complete
         ),
-        "history_max": update_history_max(history_max, rows),
+        "record_snapshot": snapshot,
         "last_output_date": today.isoformat(),
         "today_new_records": today_records,
         "bootstrap_preserve_date": bootstrap_preserve_date,
