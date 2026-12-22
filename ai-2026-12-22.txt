@@ -3,6 +3,9 @@
 쇼핑 결제도 AI 에이전트가, 광고는 AI 답변 속으로…KT나스미디어, 2027년 전망
 https://www.aitimes.com/news/articleView.html?idxno=218771
 
+앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험
+https://www.aitimes.com/news/articleView.html?idxno=218769
+
 미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지
 https://www.aitimes.com/news/articleView.html?idxno=218768
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218761
 
 메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상
 https://www.aitimes.com/news/articleView.html?idxno=218760
-
-2027년 기업교육 예산 올해와 비슷...AI 교육 투자는 확대
-https://www.aitimes.com/news/articleView.html?idxno=218759
