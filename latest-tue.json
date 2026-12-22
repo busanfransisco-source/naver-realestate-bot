@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-22 11:47:06",
+  "updated_at_kst": "2026-12-22 11:53:22",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 22일 화요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "[경제정책 2027] 정부 “내년 초 양극화 대책 공개…3.9%+α 성장 추진”",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065759"
+    },
+    {
+      "title": "IPARK현대산업개발, 정비사업 수주 7조 눈앞…역대 최대 실적",
+      "url": "https://n.news.naver.com/mnews/article/014/0005622937"
+    },
     {
       "title": "양주시, 덕정·옥정 민간개발 활성화…공공기여 부담 완화",
       "url": "https://n.news.naver.com/mnews/article/003/0014399277"
@@ -34,14 +42,6 @@
     {
       "title": "한통, 33개 언어 지원 ‘다중언어 AI 전자계약서’ 출시…부동산 거래 언어 장벽 완화",
       "url": "https://n.news.naver.com/mnews/article/032/0003490482"
-    },
-    {
-      "title": "동부건설, 1903억 반도체 테스트 공장 준공…첨단산업시설 경쟁력 강화",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458749"
-    },
-    {
-      "title": "월소득 1299만원 4인 가구도 공공임대 입주…자녀 셋이면 최장 20년(종합)",
-      "url": "https://n.news.naver.com/mnews/article/003/0014399197"
     }
   ]
 }
