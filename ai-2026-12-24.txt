@@ -1,0 +1,31 @@
+🤖 26년 12월 24일 목요일 AI 뉴스
+
+미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력
+https://www.aitimes.com/news/articleView.html?idxno=218820
+
+농진청, 영농형 태양광 기술개발에 380억원 투입…작물별 표준 재배 기술 마련
+https://www.aitimes.com/news/articleView.html?idxno=218819
+
+딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승
+https://www.aitimes.com/news/articleView.html?idxno=218818
+
+크릿벤처스, 올해 AI에 529억원 투자…전체의 72%
+https://www.aitimes.com/news/articleView.html?idxno=218817
+
+문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세
+https://www.aitimes.com/news/articleView.html?idxno=218816
+
+구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로
+https://www.aitimes.com/news/articleView.html?idxno=218813
+
+구글 "제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가"
+https://www.aitimes.com/news/articleView.html?idxno=218812
+
+클로드, 암흑물질 탐지기 설계 개선...예상 비용 절반으로
+https://www.aitimes.com/news/articleView.html?idxno=218811
+
+피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트
+https://www.aitimes.com/news/articleView.html?idxno=218809
+
+한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진
+https://www.aitimes.com/news/articleView.html?idxno=218808

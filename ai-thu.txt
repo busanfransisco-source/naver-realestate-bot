@@ -1,31 +1,31 @@
-🤖 26년 12월 17일 목요일 AI 뉴스
+🤖 26년 12월 24일 목요일 AI 뉴스
 
-미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수
-https://www.aitimes.com/news/articleView.html?idxno=218581
+미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력
+https://www.aitimes.com/news/articleView.html?idxno=218820
 
-미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과
-https://www.aitimes.com/news/articleView.html?idxno=218580
+농진청, 영농형 태양광 기술개발에 380억원 투입…작물별 표준 재배 기술 마련
+https://www.aitimes.com/news/articleView.html?idxno=218819
 
-바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시
-https://www.aitimes.com/news/articleView.html?idxno=218579
+딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승
+https://www.aitimes.com/news/articleView.html?idxno=218818
 
-알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경
-https://www.aitimes.com/news/articleView.html?idxno=218578
+크릿벤처스, 올해 AI에 529억원 투자…전체의 72%
+https://www.aitimes.com/news/articleView.html?idxno=218817
 
-AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개
-https://www.aitimes.com/news/articleView.html?idxno=218577
+문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세
+https://www.aitimes.com/news/articleView.html?idxno=218816
 
-국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다
-https://www.aitimes.com/news/articleView.html?idxno=218576
+구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로
+https://www.aitimes.com/news/articleView.html?idxno=218813
 
-피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치
-https://www.aitimes.com/news/articleView.html?idxno=218575
+구글 "제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가"
+https://www.aitimes.com/news/articleView.html?idxno=218812
 
-티머니모빌리티 "PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어"
-https://www.aitimes.com/news/articleView.html?idxno=218574
+클로드, 암흑물질 탐지기 설계 개선...예상 비용 절반으로
+https://www.aitimes.com/news/articleView.html?idxno=218811
 
-GPT-6.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정
-https://www.aitimes.com/news/articleView.html?idxno=218573
+피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트
+https://www.aitimes.com/news/articleView.html?idxno=218809
 
-[게시판] 일레븐랩스, 자체 에이전트에 메모리·루틴 기능 추가 등 단신
-https://www.aitimes.com/news/articleView.html?idxno=218572
+한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진
+https://www.aitimes.com/news/articleView.html?idxno=218808

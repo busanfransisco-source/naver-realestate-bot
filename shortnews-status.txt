@@ -1,1 +1,1 @@
-{"attemptedAtKst": "2026-12-23T23:53:24.411419+09:00", "status": "ok", "issues": [], "collectionDiagnostics": {"empty_or_rejected_lead": 22}, "budgetExhausted": false}
+{"attemptedAtKst": "2026-12-24T02:52:20.002325+09:00", "status": "failed", "issues": ["quicknews: insufficient news coverage", "quicknews: no valid news articles"], "collectionDiagnostics": {"ConnectTimeout": 7}, "budgetExhausted": false, "preservedSha256": "8edf2cc399d34d6ce0a8d7ce85eb8f37f70ec4a4faba94685729b83b685b7a60"}
