@@ -1,31 +1,31 @@
 🤖 26년 12월 23일 수요일 AI 뉴스
 
-클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
-https://www.aitimes.com/news/articleView.html?idxno=218660
+미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력
+https://www.aitimes.com/news/articleView.html?idxno=218820
 
-구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1
-https://www.aitimes.com/news/articleView.html?idxno=218629
+농진청, 영농형 태양광 기술개발에 380억원 투입…작물별 표준 재배 기술 마련
+https://www.aitimes.com/news/articleView.html?idxno=218819
 
-메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로
-https://www.aitimes.com/news/articleView.html?idxno=218551
+딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승
+https://www.aitimes.com/news/articleView.html?idxno=218818
 
-메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용
-https://www.aitimes.com/news/articleView.html?idxno=218651
+크릿벤처스, 올해 AI에 529억원 투자…전체의 72%
+https://www.aitimes.com/news/articleView.html?idxno=218817
 
-구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려
-https://www.aitimes.com/news/articleView.html?idxno=218632
+문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세
+https://www.aitimes.com/news/articleView.html?idxno=218816
 
-AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견
-https://www.aitimes.com/news/articleView.html?idxno=218636
+구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로
+https://www.aitimes.com/news/articleView.html?idxno=218813
 
-앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발
-https://www.aitimes.com/news/articleView.html?idxno=218649
+구글 "제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가"
+https://www.aitimes.com/news/articleView.html?idxno=218812
 
-AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지
-https://www.aitimes.com/news/articleView.html?idxno=218656
+클로드, 암흑물질 탐지기 설계 개선...예상 비용 절반으로
+https://www.aitimes.com/news/articleView.html?idxno=218811
 
-구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원
-https://www.aitimes.com/news/articleView.html?idxno=218653
+피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트
+https://www.aitimes.com/news/articleView.html?idxno=218809
 
-앤트로픽, AI 코딩 시대 겨냥한 새 프로그래밍 언어 '래틀' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218694
+한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진
+https://www.aitimes.com/news/articleView.html?idxno=218808
