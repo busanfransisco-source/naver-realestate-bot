@@ -152,8 +152,8 @@ class TransactionDigestTests(unittest.TestCase):
                         price_per_pyeong=6612, is_record=True),
         ]
         text = build_digest(date(2026, 9, 30), rows)
-        self.assertIn("59형 약26평형 28억 신고가🚀 1.54억/전용평", text)
-        self.assertIn("84형 약34평형 17억 신고가 6.6천/전용평", text)
+        self.assertIn("59형 약26평형(전용 59.97㎡) 28억 신고가🚀 1.54억/전용평", text)
+        self.assertIn("84형 약34평형(전용 84.99㎡) 17억 신고가 6.6천/전용평", text)
         self.assertIn("🚀 1억클럽 신고가 1건", text)
 
     def test_every_nationwide_record_high_is_listed(self):

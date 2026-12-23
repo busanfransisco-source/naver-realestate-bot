@@ -28,7 +28,7 @@ from pathlib import Path
 
 from transaction_region_order import population_order_key, region_heading
 from transaction_area_format import approximate_pyeong_type
-from apartment_highs import classify, unique_winners, window_highs, keys
+from apartment_highs import classify, unique_winners, window_highs, keys, exact_area
 
 
 KST = timezone(timedelta(hours=9))
@@ -459,7 +459,7 @@ def format_transaction(row):
         record = ""
     return (
         f"{district_name(row):<6}  {row.get('building_name', '')} "
-        f"{area_label} {format_eok(row.get('deal_amount'))}{record} "
+        f"{area_label}(전용 {exact_area(row['area'])}㎡) {format_eok(row.get('deal_amount'))}{record} "
         f"{format_per_pyeong(row.get('price_per_pyeong'))}"
     )
 
@@ -497,7 +497,7 @@ def build_digest(today, records, *, presale_status='ok', presale_count=None):
         f"💎 1억클럽 {len(one_eok_regular):,}건",
         "",
         "※ 평형은 전용면적 기반 통상형 추정치(59㎡≈26평형, 84㎡≈34평형), 평당가는 전용면적 기준",
-        "※ 신고가는 2006년 이후 공개 매매가를 넘긴 단지·추정 평형별 최고 1건",
+        "※ 같은 단지·같은 전용면적에서 2006년 이후 종전 최고가를 넘은 거래 중 최고 1건만 표시합니다.",
     ]
     if not records:
         lines.extend(["", "전날 저장본과 비교해 새로 추가된 아파트 거래가 없습니다."

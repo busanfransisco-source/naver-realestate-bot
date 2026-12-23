@@ -25,7 +25,7 @@ class HistoricalHighTests(TestCase):
             body = build_digest(date(2026, 12, 22), result)
             self.assertIn("전국 4건 (🔥1)", body)
             self.assertIn("울산 4건 (🔥1)", body)
-            self.assertEqual(body.count("평창리비에르2차"), 1)
+            self.assertEqual(body.split("[눈에 띄는 거래]")[0].count("평창리비에르2차"), 1)
             self.assertTrue(complete_today(body, date(2026, 12, 22)))
 
     def test_equal_lower_unknown_and_renamed(self):
@@ -33,6 +33,28 @@ class HistoricalHighTests(TestCase):
         for sale in [row(36000), row(32100), row(33000, building_name="옛이름"),
                      row(50000, dong="다른동"), row(50000, area=59)]:
             self.assertFalse(h.classify([sale], previous)[0]["is_record"])
+
+    def test_distinct_exclusive_areas_in_same_approximate_size(self):
+        a, b = row(45500), row(44000, area=84.5533)
+        prior = {next(h.keys(a)): 45000, next(h.keys(b)): 42000}
+        self.assertEqual(list(h.keys(a)), list(h.keys(row(45000, area="84.55320"))))
+        result = h.classify([a, b, row(43000), row(45500)], prior)
+        self.assertEqual([r["area"] for r in result if r["is_record"]], [84.5532, 84.5533])
+        text = build_digest(date(2026, 12, 23), result)
+        for area in ("84.5532", "84.5533"):
+            self.assertEqual(text.count("전용 " + area + "㎡"), 1)
+        self.assertIn("전국 4건 (🔥2)", text)
+        with self.assertRaises(ValueError):
+            h.window_highs({"first": "202608"}, [a], "202608", [])
+
+    def test_production_cannot_publish_supply_only_summary(self):
+        import ensure_transactions_daily as recovery
+        from tempfile import TemporaryDirectory
+        from unittest.mock import Mock
+        fetch = Mock()
+        with TemporaryDirectory() as folder:
+            self.assertFalse(recovery.recover(date(2026, 12, 23), folder, fetch=fetch, require_exact=True))
+            fetch.assert_not_called()
 
     def test_archive_is_complete(self):
         self.assertGreater(len(h.load_index()), 200000)

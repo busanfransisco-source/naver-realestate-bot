@@ -1,4 +1,4 @@
-"""Apartment trade maxima by complex and displayed approximate size, in 만원."""
+"""Apartment trade maxima by complex and exact exclusive area, in 만원."""
 import calendar
 import csv
 import gzip
@@ -9,19 +9,29 @@ from datetime import date
 from functools import lru_cache
 from pathlib import Path
 
-from transaction_area_format import approximate_pyeong_type
+from decimal import Decimal
 
 INDEX = Path(__file__).with_name("apartment-highs-200601-202607.json.gz")
 
 
+AREA_BASIS = "exclusive-m2-v1"
+
+
+def exact_area(value):
+    area = Decimal(str(value))
+    if not area.is_finite() or area <= 0:
+        raise ValueError("Invalid exclusive area")
+    return format(area.normalize(), "f")
+
+
 def group(row):
     return ("".join((row["region_name"] + row.get("dong", "")).split()),
-            "".join(row["building_name"].split()), approximate_pyeong_type(row["area"]))
+            "".join(row["building_name"].split()), exact_area(row["area"]))
 
 
 def price_keys(address, name, size, lot, built):
     # Also check the parcel and construction year to catch renamed complexes.
-    prefix = "".join(address.split()) + "|" + str(size) + "|"
+    prefix = "".join(address.split()) + "|m2:" + exact_area(size) + "|"
     yield hashlib.sha256((prefix + "n:" + "".join(name.split())).encode()).hexdigest()[:24]
     if lot and lot not in ("-", "0") and built and str(built).isdigit():
         yield hashlib.sha256((prefix + "l:" + str(lot) + "|" + str(built)).encode()).hexdigest()[:24]
@@ -76,7 +86,7 @@ def monthly(path, end, exclude=None):
                 if exclude[sig]:
                     exclude[sig] -= 1
                     continue
-            size = approximate_pyeong_type(row[6])
+            size = exact_area(row[6])
             if not size or price <= 0 or not row[5]:
                 raise ValueError(f"Invalid sale {ym}/{count}")
             for k in price_keys(row[1], row[5], size, row[2], row[14]):
@@ -116,7 +126,7 @@ def load_index():
         data = json.load(f)
     expected = {f"{year}{month:02}" for year in range(2006, 2027) for month in range(1, 13)
                 if (year, month) <= (2026, 7)}
-    if set(data["months"]) != expected or not all(data["months"].values()) or not data["highs"]:
+    if data.get("basis") != AREA_BASIS or set(data["months"]) != expected or not all(data["months"].values()) or not data["highs"]:
         raise ValueError("Incomplete nationwide historical baseline")
     return data["highs"]
 
@@ -128,6 +138,8 @@ def next_month(ym):
 
 def window_highs(snapshot, rows, first_month, batch):
     """Rebuild recent maxima from active sales, freezing only months leaving the API window."""
+    if snapshot and snapshot.get("basis") != AREA_BASIS:
+        raise ValueError("Incompatible historical area basis")
     closed = snapshot.get("closed", {})
     start = snapshot.get("first", "202608")
     if start != first_month:
@@ -154,4 +166,4 @@ def window_highs(snapshot, rows, first_month, batch):
                 prior[key] = price
     if any(remove.values()) or not oldest:
         raise ValueError("Incomplete coverage for today's trade comparison")
-    return prior, dict(first=first_month, closed=closed, oldest=oldest)
+    return prior, dict(basis=AREA_BASIS, first=first_month, closed=closed, oldest=oldest)

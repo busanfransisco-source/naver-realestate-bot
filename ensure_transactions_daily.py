@@ -87,7 +87,7 @@ def restore_snapshot(today, directory):
     return True
 
 
-def recover(today, directory=Path('.'), fetch=fetch_page_html, sleeper=time.sleep):
+def recover(today, directory=Path('.'), fetch=fetch_page_html, sleeper=time.sleep, *, require_exact=False):
     if not production_day(today):
         print('Box 19 not produced on Sunday/Monday KST; no collection or output writes')
         return True
@@ -106,6 +106,11 @@ def recover(today, directory=Path('.'), fetch=fetch_page_html, sleeper=time.slee
             supplement_direct(today, directory, content, fetch)
         print('Transactions already complete for', today, '; no duplicate collection')
         return True
+    if require_exact:
+        # The secondary summary only lists supply-pyeong winners. It cannot
+        # recover missing exclusive-area trades. Hand off to the MOLIT job.
+        print('Waiting for nationwide exclusive-area comparison')
+        return False
     for attempt in range(2):
         try:
             summary = parse_today_summary(fetch())
@@ -135,11 +140,11 @@ def main():
     if not production_day(now.date()):
         print('Box 19 not produced on Sunday/Monday KST')
         return True
-    # apt.today's new daily batch becomes available at 05:00 KST.
+    # Keep the existing publication window.
     if now.hour < 5:
         print('Before 05:00 KST source publication; recovery deferred')
         return True
-    return recover(now.date())
+    return recover(now.date(), require_exact=True)
 
 
 if __name__ == '__main__':
