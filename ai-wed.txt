@@ -3,6 +3,9 @@
 KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서
 https://www.aitimes.com/news/articleView.html?idxno=218779
 
+일레븐랩스, 음성 입력·회의 기록 통합 데스크톱 앱 '일레븐AI' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218777
+
 LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시
 https://www.aitimes.com/news/articleView.html?idxno=218773
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218764
 
 리플렉션, 기업에 사전 학습 모델 제공...맞춤형 AI 개발 지원
 https://www.aitimes.com/news/articleView.html?idxno=218763
-
-업스테이지도 해킹 피해...고객 정보 유출 "재발 방지 최선"
-https://www.aitimes.com/news/articleView.html?idxno=218762
