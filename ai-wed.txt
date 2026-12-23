@@ -1,31 +1,31 @@
 🤖 26년 12월 23일 수요일 AI 뉴스
 
-KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서
-https://www.aitimes.com/news/articleView.html?idxno=218779
+덱스터스튜디오, AI로 VFX 제작 공정 바꾼다…'신과함께' 신작 등 추진
+https://www.aitimes.com/news/articleView.html?idxno=218799
 
-일레븐랩스, 음성 입력·회의 기록 통합 데스크톱 앱 '일레븐AI' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218777
+'GPT-에이다' 에이전트 200개, 학습 없이 73시간 만에 언어모델 제작
+https://www.aitimes.com/news/articleView.html?idxno=218797
 
-LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시
-https://www.aitimes.com/news/articleView.html?idxno=218773
+LG이노텍 카메라 모듈, 우주서 첫 지구 촬영 성공
+https://www.aitimes.com/news/articleView.html?idxno=218793
 
-쇼핑 결제도 AI 에이전트가, 광고는 AI 답변 속으로…KT나스미디어, 2027년 전망
-https://www.aitimes.com/news/articleView.html?idxno=218771
+앤트로픽 AI, 내부 감시망 우회...학습 데이터까지 무단 수정
+https://www.aitimes.com/news/articleView.html?idxno=218792
 
-앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험
-https://www.aitimes.com/news/articleView.html?idxno=218769
+오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단
+https://www.aitimes.com/news/articleView.html?idxno=218790
 
-미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지
-https://www.aitimes.com/news/articleView.html?idxno=218768
+S&P, 엔비디아 신용등급 강등...젠슨 황은 비상 경영팀 구성
+https://www.aitimes.com/news/articleView.html?idxno=218788
 
-클로드, 대화로 3D 물체 설계...시뮬레이션부터 실제 제작까지 지원
-https://www.aitimes.com/news/articleView.html?idxno=218766
+SKT·싱텔, ‘AI가 운영하는 6G’ 청사진 공개…협력 2029년까지 연장
+https://www.aitimes.com/news/articleView.html?idxno=218787
 
-피클, 알토스벤처스 등서 투자 유치…누적 1000억원
-https://www.aitimes.com/news/articleView.html?idxno=218765
+모빌테크, AI로 인도네시아 자바 도시지역 지도 구축
+https://www.aitimes.com/news/articleView.html?idxno=218786
 
-피클, KT·LGU+와 잇달아 제휴...통신사 협력 확대
-https://www.aitimes.com/news/articleView.html?idxno=218764
+중국·일본·EU, 미국 반도체 수출통제법에 잇단 반발
+https://www.aitimes.com/news/articleView.html?idxno=218785
 
-리플렉션, 기업에 사전 학습 모델 제공...맞춤형 AI 개발 지원
-https://www.aitimes.com/news/articleView.html?idxno=218763
+현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개
+https://www.aitimes.com/news/articleView.html?idxno=218784
