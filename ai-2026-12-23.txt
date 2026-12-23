@@ -1,31 +1,31 @@
 🤖 26년 12월 23일 수요일 AI 뉴스
 
-덱스터스튜디오, AI로 VFX 제작 공정 바꾼다…'신과함께' 신작 등 추진
-https://www.aitimes.com/news/articleView.html?idxno=218799
+클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
+https://www.aitimes.com/news/articleView.html?idxno=218660
 
-'GPT-에이다' 에이전트 200개, 학습 없이 73시간 만에 언어모델 제작
-https://www.aitimes.com/news/articleView.html?idxno=218797
+구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1
+https://www.aitimes.com/news/articleView.html?idxno=218629
 
-LG이노텍 카메라 모듈, 우주서 첫 지구 촬영 성공
-https://www.aitimes.com/news/articleView.html?idxno=218793
+메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로
+https://www.aitimes.com/news/articleView.html?idxno=218551
 
-앤트로픽 AI, 내부 감시망 우회...학습 데이터까지 무단 수정
-https://www.aitimes.com/news/articleView.html?idxno=218792
+메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용
+https://www.aitimes.com/news/articleView.html?idxno=218651
 
-오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단
-https://www.aitimes.com/news/articleView.html?idxno=218790
+구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려
+https://www.aitimes.com/news/articleView.html?idxno=218632
 
-S&P, 엔비디아 신용등급 강등...젠슨 황은 비상 경영팀 구성
-https://www.aitimes.com/news/articleView.html?idxno=218788
+AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견
+https://www.aitimes.com/news/articleView.html?idxno=218636
 
-SKT·싱텔, ‘AI가 운영하는 6G’ 청사진 공개…협력 2029년까지 연장
-https://www.aitimes.com/news/articleView.html?idxno=218787
+앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발
+https://www.aitimes.com/news/articleView.html?idxno=218649
 
-모빌테크, AI로 인도네시아 자바 도시지역 지도 구축
-https://www.aitimes.com/news/articleView.html?idxno=218786
+AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지
+https://www.aitimes.com/news/articleView.html?idxno=218656
 
-중국·일본·EU, 미국 반도체 수출통제법에 잇단 반발
-https://www.aitimes.com/news/articleView.html?idxno=218785
+구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원
+https://www.aitimes.com/news/articleView.html?idxno=218653
 
-현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개
-https://www.aitimes.com/news/articleView.html?idxno=218784
+앤트로픽, AI 코딩 시대 겨냥한 새 프로그래밍 언어 '래틀' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218694
