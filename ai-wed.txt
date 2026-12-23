@@ -1,5 +1,11 @@
 🤖 26년 12월 23일 수요일 AI 뉴스
 
+KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서
+https://www.aitimes.com/news/articleView.html?idxno=218779
+
+LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시
+https://www.aitimes.com/news/articleView.html?idxno=218773
+
 쇼핑 결제도 AI 에이전트가, 광고는 AI 답변 속으로…KT나스미디어, 2027년 전망
 https://www.aitimes.com/news/articleView.html?idxno=218771
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218763
 
 업스테이지도 해킹 피해...고객 정보 유출 "재발 방지 최선"
 https://www.aitimes.com/news/articleView.html?idxno=218762
-
-AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포
-https://www.aitimes.com/news/articleView.html?idxno=218761
-
-메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상
-https://www.aitimes.com/news/articleView.html?idxno=218760
