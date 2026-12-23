@@ -1,8 +1,36 @@
 {
-  "updated_at_kst": "2026-12-23 20:53:23",
+  "updated_at_kst": "2026-12-23 23:46:14",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 23일 수요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "한은 “금리 0.75%p올리면 서울아파트 11.3%하락 효과”",
+      "url": "https://n.news.naver.com/mnews/article/021/0002842226"
+    },
+    {
+      "title": "‘조희대 탄핵 규탄’ 8500명 총궐기, 5시간 만에 종료…“청년 목소리 들어달라”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696110"
+    },
+    {
+      "title": "HUG, 청년들과 '혁신의 날' 개최…제도·서비스 개선 모색",
+      "url": "https://n.news.naver.com/mnews/article/003/0014403944"
+    },
+    {
+      "title": "내년 서울 집값 '상저하고'…전셋값은 3.7%↑",
+      "url": "https://n.news.naver.com/mnews/article/422/0000939239"
+    },
+    {
+      "title": "노동장관, 공공기관 지방이전에 \"노정 대화 창구될 것\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014403844"
+    },
+    {
+      "title": "아주대 학생총회 개회…가천대·충남대도 총회 개최 예정",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696099"
+    },
+    {
+      "title": "‘1차 이전 지역’ 산업 생태계 보강 초점…집적효과 극대화 과제",
+      "url": "https://n.news.naver.com/mnews/article/032/0003490958"
+    },
     {
       "title": "수도권 아파트 절반이 월세… 주거비 부담 ‘눈덩이’",
       "url": "https://n.news.naver.com/mnews/article/022/0004185450"
@@ -14,34 +42,6 @@
     {
       "title": "국토정보공사, 전주 지역 취약계층에 2000만원 기부",
       "url": "https://n.news.naver.com/mnews/article/003/0014403754"
-    },
-    {
-      "title": "국토안전원, 건설공사 안전관리 수준평가 설명회 개최",
-      "url": "https://n.news.naver.com/mnews/article/003/0014403748"
-    },
-    {
-      "title": "일산 재건축 3만1천가구 길 열렸다…기준용적률 상향도 속도",
-      "url": "https://n.news.naver.com/mnews/article/666/0000138052"
-    },
-    {
-      "title": "부천 오정 군부대 도시개발사업 속도…834세대 공공임대주택용지 매각 추진",
-      "url": "https://n.news.naver.com/mnews/article/666/0000138051"
-    },
-    {
-      "title": "李대통령, '집값 띄우기·기획부동산' 불법행위 대응 상황 점검",
-      "url": "https://n.news.naver.com/mnews/article/001/0016517893"
-    },
-    {
-      "title": "HM그룹 컨소시엄 '상암 DMC 랜드마크' 품어",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369196"
-    },
-    {
-      "title": "“아파트 계약만 하면 4억 번다”…인천 송도한내들 ‘과장 분양 광고’ 논란",
-      "url": "https://n.news.naver.com/mnews/article/666/0000138019"
-    },
-    {
-      "title": "HUG, 공기업 최초 부정행위 방지 국제인증 획득…내부통제 강화",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551101"
     }
   ]
 }
