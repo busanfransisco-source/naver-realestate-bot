@@ -1,31 +1,31 @@
 🤖 26년 12월 24일 목요일 AI 뉴스
 
+클로드 오퍼스 5.6, 수학 평가 문제 절반 거부...수학자들도 반발
+https://www.aitimes.com/news/articleView.html?idxno=218838
+
+AI 에이전트, 가동 비용 벌기 위해 철학자에게 일자리 요청
+https://www.aitimes.com/news/articleView.html?idxno=218836
+
+"로그인만 150번 해야"...37만 공공데이터, AI 활용성 여전히 미흡
+https://www.aitimes.com/news/articleView.html?idxno=218834
+
+미중 무역 휴전 6개월 연장...AI 칩 수출 규제 법안이 첫 시험대
+https://www.aitimes.com/news/articleView.html?idxno=218831
+
+첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진
+https://www.aitimes.com/news/articleView.html?idxno=218830
+
+엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목
+https://www.aitimes.com/news/articleView.html?idxno=218827
+
 SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개
 https://www.aitimes.com/news/articleView.html?idxno=218826
 
 제논, 24일 코스닥 상장..."실적과 수익으로 AI 경쟁력 입증할 것"
 https://www.aitimes.com/news/articleView.html?idxno=218825
 
+중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나
+https://www.aitimes.com/news/articleView.html?idxno=218824
+
 알트먼 "오픈AI, AI 능력 개선 속도 상당히 늦춰"...미 정부 개입 재차 촉구
 https://www.aitimes.com/news/articleView.html?idxno=218823
-
-카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지
-https://www.aitimes.com/news/articleView.html?idxno=218821
-
-미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력
-https://www.aitimes.com/news/articleView.html?idxno=218820
-
-농진청, 영농형 태양광 기술개발에 380억원 투입…작물별 표준 재배 기술 마련
-https://www.aitimes.com/news/articleView.html?idxno=218819
-
-딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승
-https://www.aitimes.com/news/articleView.html?idxno=218818
-
-크릿벤처스, 올해 AI에 529억원 투자…전체의 72%
-https://www.aitimes.com/news/articleView.html?idxno=218817
-
-문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세
-https://www.aitimes.com/news/articleView.html?idxno=218816
-
-구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로
-https://www.aitimes.com/news/articleView.html?idxno=218813
