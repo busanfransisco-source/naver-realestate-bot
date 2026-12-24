@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "sourceUrl": "https://www.neonet.co.kr/novo-rebank/view/market_price/RegionMarketPrice.neo",
   "mode": "regional_max_latest",
-  "checkedAtKst": "2026-12-24T08:54:43.449696+09:00",
+  "checkedAtKst": "2026-12-24T09:31:10.701644+09:00",
   "providers": [
     {
       "id": "kb",
       "sourceUrl": "https://data-api.kbland.kr/bfmstat/weekMnthlyHuseTrnd/prcIndxInxrdcRt",
       "sourcePage": "https://data.kbland.kr/kbstats/wmh?tIdx=HT02&tsIdx=weekAptSalePriceInxInc",
-      "checkedAtKst": "2026-12-24T08:54:43.449696+09:00",
+      "checkedAtKst": "2026-12-24T09:31:10.701644+09:00",
       "sourceDate": "2026-12-14",
       "previousDate": "2026-12-07",
       "data": {
@@ -202,7 +202,9 @@
       }
     }
   ],
-  "failedProviders": [],
+  "failedProviders": [
+    "neonet"
+  ],
   "data": {
     "national": {
       "sale": "0.02",
