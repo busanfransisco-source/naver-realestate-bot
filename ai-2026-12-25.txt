@@ -1,0 +1,31 @@
+🤖 26년 12월 25일 금요일 AI 뉴스
+
+[기고] AI시대, 5극 3특 체제가 성공하기 위한 조건
+https://www.aitimes.com/news/articleView.html?idxno=218852
+
+월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세
+https://www.aitimes.com/news/articleView.html?idxno=218851
+
+앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정
+https://www.aitimes.com/news/articleView.html?idxno=218850
+
+클라우드플레어 "AI 해킹 급증에 12월 사고 대응 요청 3000% 증가"
+https://www.aitimes.com/news/articleView.html?idxno=218849
+
+GPT-에이다, '편집 가능' 애니메이션·게임 공개..."제작 방식 바뀔 것"
+https://www.aitimes.com/news/articleView.html?idxno=218848
+
+테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원
+https://www.aitimes.com/news/articleView.html?idxno=218846
+
+오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화
+https://www.aitimes.com/news/articleView.html?idxno=218843
+
+클로드 코드팀, 장기 로드맵 포기..."무엇을 만들지가 중요"
+https://www.aitimes.com/news/articleView.html?idxno=218841
+
+셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로
+https://www.aitimes.com/news/articleView.html?idxno=218840
+
+GPT-6.3 아스트라, 펜 소리만으로 필기 내용 추정...20개 중 11개 맞혀
+https://www.aitimes.com/news/articleView.html?idxno=218839

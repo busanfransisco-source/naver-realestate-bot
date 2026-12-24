@@ -1,31 +1,31 @@
-🤖 26년 12월 18일 금요일 AI 뉴스
+🤖 26년 12월 25일 금요일 AI 뉴스
 
-싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218626
+[기고] AI시대, 5극 3특 체제가 성공하기 위한 조건
+https://www.aitimes.com/news/articleView.html?idxno=218852
 
-과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진
-https://www.aitimes.com/news/articleView.html?idxno=218625
+월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세
+https://www.aitimes.com/news/articleView.html?idxno=218851
 
-앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 부호 1위...재산 43조원
-https://www.aitimes.com/news/articleView.html?idxno=218624
+앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정
+https://www.aitimes.com/news/articleView.html?idxno=218850
 
-캐릭터닷AI, 200억 더 제시한 중국계 업체에 매각 거부...개인정보 유출 차단
-https://www.aitimes.com/news/articleView.html?idxno=218623
+클라우드플레어 "AI 해킹 급증에 12월 사고 대응 요청 3000% 증가"
+https://www.aitimes.com/news/articleView.html?idxno=218849
 
-'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원
-https://www.aitimes.com/news/articleView.html?idxno=218621
+GPT-에이다, '편집 가능' 애니메이션·게임 공개..."제작 방식 바뀔 것"
+https://www.aitimes.com/news/articleView.html?idxno=218848
 
-엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보
-https://www.aitimes.com/news/articleView.html?idxno=218620
+테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원
+https://www.aitimes.com/news/articleView.html?idxno=218846
 
-'그록' 이용자 사망으로 머스크 피소...도박 중독·안전장치 쟁점
-https://www.aitimes.com/news/articleView.html?idxno=218616
+오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화
+https://www.aitimes.com/news/articleView.html?idxno=218843
 
-대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개
-https://www.aitimes.com/news/articleView.html?idxno=218615
+클로드 코드팀, 장기 로드맵 포기..."무엇을 만들지가 중요"
+https://www.aitimes.com/news/articleView.html?idxno=218841
 
-오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진
-https://www.aitimes.com/news/articleView.html?idxno=218614
+셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로
+https://www.aitimes.com/news/articleView.html?idxno=218840
 
-MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화
-https://www.aitimes.com/news/articleView.html?idxno=218613
+GPT-6.3 아스트라, 펜 소리만으로 필기 내용 추정...20개 중 11개 맞혀
+https://www.aitimes.com/news/articleView.html?idxno=218839
