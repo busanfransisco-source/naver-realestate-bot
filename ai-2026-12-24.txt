@@ -1,31 +1,31 @@
 🤖 26년 12월 24일 목요일 AI 뉴스
 
+[기고] AI시대, 5극 3특 체제가 성공하기 위한 조건
+https://www.aitimes.com/news/articleView.html?idxno=218852
+
+월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세
+https://www.aitimes.com/news/articleView.html?idxno=218851
+
+앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정
+https://www.aitimes.com/news/articleView.html?idxno=218850
+
+클라우드플레어 "AI 해킹 급증에 12월 사고 대응 요청 3000% 증가"
+https://www.aitimes.com/news/articleView.html?idxno=218849
+
+테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원
+https://www.aitimes.com/news/articleView.html?idxno=218846
+
+오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화
+https://www.aitimes.com/news/articleView.html?idxno=218843
+
+클로드 코드팀, 장기 로드맵 포기..."코딩보다 무엇을 만들지가 중요"
+https://www.aitimes.com/news/articleView.html?idxno=218841
+
+셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로
+https://www.aitimes.com/news/articleView.html?idxno=218840
+
+GPT-6.3 아스트라, 펜 소리만으로 필기 내용 추정...20개 중 11개 맞혀
+https://www.aitimes.com/news/articleView.html?idxno=218839
+
 클로드 오퍼스 5.6, 수학 평가 문제 절반 거부...수학자들도 반발
 https://www.aitimes.com/news/articleView.html?idxno=218838
-
-AI 에이전트, 가동 비용 벌기 위해 철학자에게 일자리 요청
-https://www.aitimes.com/news/articleView.html?idxno=218836
-
-"로그인만 150번 해야"...37만 공공데이터, AI 활용성 여전히 미흡
-https://www.aitimes.com/news/articleView.html?idxno=218834
-
-미중 무역 휴전 6개월 연장...AI 칩 수출 규제 법안이 첫 시험대
-https://www.aitimes.com/news/articleView.html?idxno=218831
-
-첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진
-https://www.aitimes.com/news/articleView.html?idxno=218830
-
-엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목
-https://www.aitimes.com/news/articleView.html?idxno=218827
-
-SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개
-https://www.aitimes.com/news/articleView.html?idxno=218826
-
-제논, 24일 코스닥 상장..."실적과 수익으로 AI 경쟁력 입증할 것"
-https://www.aitimes.com/news/articleView.html?idxno=218825
-
-중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나
-https://www.aitimes.com/news/articleView.html?idxno=218824
-
-알트먼 "오픈AI, AI 능력 개선 속도 상당히 늦춰"...미 정부 개입 재차 촉구
-https://www.aitimes.com/news/articleView.html?idxno=218823
