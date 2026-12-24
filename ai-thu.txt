@@ -6,6 +6,9 @@ https://www.aitimes.com/news/articleView.html?idxno=218826
 제논, 24일 코스닥 상장..."실적과 수익으로 AI 경쟁력 입증할 것"
 https://www.aitimes.com/news/articleView.html?idxno=218825
 
+알트먼 "오픈AI, AI 능력 개선 속도 상당히 늦춰"...미 정부 개입 재차 촉구
+https://www.aitimes.com/news/articleView.html?idxno=218823
+
 카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지
 https://www.aitimes.com/news/articleView.html?idxno=218821
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218816
 
 구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로
 https://www.aitimes.com/news/articleView.html?idxno=218813
-
-구글 "제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가"
-https://www.aitimes.com/news/articleView.html?idxno=218812
