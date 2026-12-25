@@ -1,5 +1,8 @@
 🤖 26년 12월 25일 금요일 AI 뉴스
 
+오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁
+https://www.aitimes.com/news/articleView.html?idxno=218861
+
 오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지
 https://www.aitimes.com/news/articleView.html?idxno=218857
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218848
 
 테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원
 https://www.aitimes.com/news/articleView.html?idxno=218846
-
-오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화
-https://www.aitimes.com/news/articleView.html?idxno=218843

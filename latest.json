@@ -1,11 +1,15 @@
 {
-  "updated_at_kst": "2026-12-25 09:55:50",
+  "updated_at_kst": "2026-12-25 09:58:42",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 25일 금요일 부동산 주요뉴스",
   "articles": [
     {
       "title": "월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은",
       "url": "https://n.news.naver.com/mnews/article/018/0006430869"
+    },
+    {
+      "title": "‘어나드범어’, 입주민과 함께하는 특별한 ‘연말의 밤’ 마련",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066228"
     },
     {
       "title": "서울 아파트 매매수급지수 100.8…15개월 만에 최저",
@@ -38,10 +42,6 @@
     {
       "title": "코레일이 보증…기차로 떠나기 좋은 겨울 여행지 베스트3",
       "url": "https://n.news.naver.com/mnews/article/003/0014406400"
-    },
-    {
-      "title": "[르포]\"열었는데 못 본다고?\"…미리 가본 '디에이치 반포124'",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053794"
     }
   ]
 }
