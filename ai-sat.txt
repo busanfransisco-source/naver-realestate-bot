@@ -1,5 +1,14 @@
 🤖 26년 12월 26일 토요일 AI 뉴스
 
+구글, '안티그래비티' 기능 대폭 강화...한국어 지원에 무료 이용 확대
+https://www.aitimes.com/news/articleView.html?idxno=218876
+
+교황·찰스 국왕, 성탄절 메시지서 AI 경고..."인간이 기술 발전의 기준"
+https://www.aitimes.com/news/articleView.html?idxno=218875
+
+관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출
+https://www.aitimes.com/news/articleView.html?idxno=218874
+
 아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의
 https://www.aitimes.com/news/articleView.html?idxno=218873
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218867
 
 뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지
 https://www.aitimes.com/news/articleView.html?idxno=218866
-
-구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위
-https://www.aitimes.com/news/articleView.html?idxno=218865
-
-오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
-https://www.aitimes.com/news/articleView.html?idxno=218864
-
-코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리
-https://www.aitimes.com/news/articleView.html?idxno=218862
