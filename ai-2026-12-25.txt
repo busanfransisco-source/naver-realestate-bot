@@ -3,6 +3,9 @@
 EU AI 과학자문단 "AI의 재귀적 자기개선 막을 국제 협약 필요"
 https://www.aitimes.com/news/articleView.html?idxno=218867
 
+구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위
+https://www.aitimes.com/news/articleView.html?idxno=218865
+
 오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
 https://www.aitimes.com/news/articleView.html?idxno=218864
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218855
 
 [기고] AI시대, 5극 3특 체제가 성공하기 위한 조건
 https://www.aitimes.com/news/articleView.html?idxno=218852
-
-월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세
-https://www.aitimes.com/news/articleView.html?idxno=218851
