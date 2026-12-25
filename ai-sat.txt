@@ -1,31 +1,31 @@
-🤖 26년 12월 19일 토요일 AI 뉴스
+🤖 26년 12월 26일 토요일 AI 뉴스
 
-오픈AI·앤트로픽 전 연구원들 "안전성 검증은 모델 출시를 위한 절차에 불과"
-https://www.aitimes.com/news/articleView.html?idxno=218648
+아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의
+https://www.aitimes.com/news/articleView.html?idxno=218873
 
-머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시
-https://www.aitimes.com/news/articleView.html?idxno=218647
+"JEPA 해결했다"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어
+https://www.aitimes.com/news/articleView.html?idxno=218872
 
-MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축
-https://www.aitimes.com/news/articleView.html?idxno=218646
+오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용
+https://www.aitimes.com/news/articleView.html?idxno=218871
 
-엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재
-https://www.aitimes.com/news/articleView.html?idxno=218645
+MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러
+https://www.aitimes.com/news/articleView.html?idxno=218870
 
-GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원
-https://www.aitimes.com/news/articleView.html?idxno=218644
+애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지
+https://www.aitimes.com/news/articleView.html?idxno=218868
 
-오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화
-https://www.aitimes.com/news/articleView.html?idxno=218643
+EU AI 과학자문단 "AI의 재귀적 자기개선 막을 국제 협약 필요"
+https://www.aitimes.com/news/articleView.html?idxno=218867
 
-FT, 앤트로픽 창업자 아모데이 남매 '올해의 인물' 선정
-https://www.aitimes.com/news/articleView.html?idxno=218641
+뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지
+https://www.aitimes.com/news/articleView.html?idxno=218866
 
-엔비디아 이사회 "젠슨 황 복귀, 회사와 주주 위한 결정"...트럼프 개입엔 침묵
-https://www.aitimes.com/news/articleView.html?idxno=218640
+구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위
+https://www.aitimes.com/news/articleView.html?idxno=218865
 
-앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로
-https://www.aitimes.com/news/articleView.html?idxno=218639
+오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
+https://www.aitimes.com/news/articleView.html?idxno=218864
 
-메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어
-https://www.aitimes.com/news/articleView.html?idxno=218638
+코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리
+https://www.aitimes.com/news/articleView.html?idxno=218862
