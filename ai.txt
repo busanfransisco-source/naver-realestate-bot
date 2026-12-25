@@ -3,6 +3,9 @@
 EU AI 과학자문단 "AI의 재귀적 자기개선 막을 국제 협약 필요"
 https://www.aitimes.com/news/articleView.html?idxno=218867
 
+뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지
+https://www.aitimes.com/news/articleView.html?idxno=218866
+
 구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위
 https://www.aitimes.com/news/articleView.html?idxno=218865
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218856
 
 트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행
 https://www.aitimes.com/news/articleView.html?idxno=218855
-
-[기고] AI시대, 5극 3특 체제가 성공하기 위한 조건
-https://www.aitimes.com/news/articleView.html?idxno=218852
