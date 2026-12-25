@@ -6,6 +6,9 @@ https://www.aitimes.com/news/articleView.html?idxno=218864
 오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁
 https://www.aitimes.com/news/articleView.html?idxno=218861
 
+미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상
+https://www.aitimes.com/news/articleView.html?idxno=218859
+
 오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지
 https://www.aitimes.com/news/articleView.html?idxno=218857
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218850
 
 클라우드플레어 "AI 해킹 급증에 12월 사고 대응 요청 3000% 증가"
 https://www.aitimes.com/news/articleView.html?idxno=218849
-
-GPT-에이다, '편집 가능' 애니메이션·게임 공개..."제작 방식 바뀔 것"
-https://www.aitimes.com/news/articleView.html?idxno=218848
