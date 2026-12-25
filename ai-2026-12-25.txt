@@ -1,5 +1,14 @@
 🤖 26년 12월 25일 금요일 AI 뉴스
 
+아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의
+https://www.aitimes.com/news/articleView.html?idxno=218873
+
+"JEPA 해결했다"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어
+https://www.aitimes.com/news/articleView.html?idxno=218872
+
+오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용
+https://www.aitimes.com/news/articleView.html?idxno=218871
+
 MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러
 https://www.aitimes.com/news/articleView.html?idxno=218870
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218864
 
 코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리
 https://www.aitimes.com/news/articleView.html?idxno=218862
-
-오픈AI, 내부 모델 7종 성능 공개...드러나는 '내부 AI' 경쟁
-https://www.aitimes.com/news/articleView.html?idxno=218861
-
-클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능
-https://www.aitimes.com/news/articleView.html?idxno=218860
-
-미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상
-https://www.aitimes.com/news/articleView.html?idxno=218859
