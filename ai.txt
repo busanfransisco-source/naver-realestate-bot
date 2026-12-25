@@ -1,7 +1,13 @@
 🤖 26년 12월 25일 금요일 AI 뉴스
 
+EU AI 과학자문단 "AI의 재귀적 자기개선 막을 국제 협약 필요"
+https://www.aitimes.com/news/articleView.html?idxno=218867
+
 오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
 https://www.aitimes.com/news/articleView.html?idxno=218864
+
+코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리
+https://www.aitimes.com/news/articleView.html?idxno=218862
 
 오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁
 https://www.aitimes.com/news/articleView.html?idxno=218861
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218852
 
 월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세
 https://www.aitimes.com/news/articleView.html?idxno=218851
-
-앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정
-https://www.aitimes.com/news/articleView.html?idxno=218850
-
-클라우드플레어 "AI 해킹 급증에 12월 사고 대응 요청 3000% 증가"
-https://www.aitimes.com/news/articleView.html?idxno=218849
