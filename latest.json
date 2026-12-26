@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-26 23:53:21",
+  "updated_at_kst": "2026-12-27 01:49:36",
   "source": "https://news.naver.com/breakingnews/section/101/260",
-  "headline": "26년 12월 26일 토요일 부동산 주요뉴스",
+  "headline": "26년 12월 27일 일요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "\"연예인 빌딩도 손절 못 피했다\"…MC몽·신혜성 등 투자 실패 사례",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407704"
+    },
+    {
+      "title": "배두나, 대출 껴서 9억에 샀는데 10년 만에…47평 빌라 몸값은",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407700"
+    },
     {
       "title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
       "url": "https://n.news.naver.com/mnews/article/003/0014407512"
@@ -34,14 +42,6 @@
     {
       "title": "“짐 다 뺐다더니 열쇠는 안 줬다”…가게 돌려받은 걸까? [DD집톡]",
       "url": "https://n.news.naver.com/mnews/article/138/0002253374"
-    },
-    {
-      "title": "직장은 세종, 아이 학교는 서울…맞벌이 부부 눈 돌린 동네",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369973"
-    },
-    {
-      "title": "서울 집값 4주째 하락인데…집주인 절반은 “내년 오를 것”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696692"
     }
   ]
 }
