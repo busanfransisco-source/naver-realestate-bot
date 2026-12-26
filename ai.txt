@@ -1,5 +1,8 @@
 🤖 26년 12월 26일 토요일 AI 뉴스
 
+텍사스, AI 결혼·재산 소유 금지 추진..."인간 아닌 제품"
+https://www.aitimes.com/news/articleView.html?idxno=218891
+
 젠슨 황 "네모트론으로 특화 AI 공략...범용 모델과 차별화"
 https://www.aitimes.com/news/articleView.html?idxno=218890
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218883
 
 클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격
 https://www.aitimes.com/news/articleView.html?idxno=218882
-
-미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료
-https://www.aitimes.com/news/articleView.html?idxno=218881
