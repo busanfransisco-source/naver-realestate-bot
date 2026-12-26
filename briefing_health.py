@@ -62,8 +62,22 @@ def inspect(page, now=None):
         if not card or str(card.get('data-slot')) != str(slot):
             issues.append('missing/duplicate/wrong slot')
         if key == 'transactions':
-            from transaction_schedule import production_day, verify_body
-            if not verify_body(text, today):
+            from transaction_schedule import production_day, verify_body, low_volume
+            if card and card.has_attr('data-low-highs-date'):
+                from morning_source_publication import verify_source_card
+                try:
+                    source = Path(f'transactions-{today.isoformat()}.txt').read_text(encoding='utf8').strip()
+                    verify_source_card(soup, key, slot, '')
+                    if (card['data-low-highs-date'] != today.isoformat() or not low_volume(source, today)
+                            or not card.select_one('button.copy-btn[disabled]')):
+                        raise ValueError('unexpected transaction suppression')
+                except (OSError, ValueError):
+                    issues.append('invalid transaction suppression')
+                results.append(dict(slot=slot, key=key, status='failed' if issues else 'skipped',
+                                    sourceDelayed=False, issues=issues,
+                                    sha256=hashlib.sha256(text.encode()).hexdigest()))
+                continue
+            if not verify_body(text, today) or low_volume(text, today):
                 issues.append('transaction date, regional totals or record-high list mismatch')
             if not production_day(today):
                 results.append(dict(slot=slot, key=key, status='failed' if issues else 'skipped',

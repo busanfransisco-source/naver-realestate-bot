@@ -38,5 +38,16 @@ def complete_today(text: str, today: date) -> bool:
             and (total > 0 or '[지역별 실거래가]' in text or '새로 추가된' in text))
 
 
+MIN_PUBLIC_HIGHS = 31
+
+
+def low_volume(text: str, today: date) -> bool:
+    """Do not treat missing or inconsistent collections as zero highs."""
+    if not production_day(today) or not complete_today(text, today):
+        return False
+    count = re.search(r'^전국 [\d,]+건 \(🔥([\d,]+)\)$', text, re.MULTILINE)
+    return bool(count and int(count[1].replace(',', '')) < MIN_PUBLIC_HIGHS)
+
+
 def verify_body(text: str, today: date) -> bool:
     return complete_today(text, today) if production_day(today) else text == off_day_notice(today)

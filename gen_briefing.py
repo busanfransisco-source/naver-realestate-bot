@@ -361,10 +361,15 @@ def build_html(*, new_data_contents=None):
     for key, label, content in ordered:
         number = SLOT_BY_KEY[key]
         unavailable = ''
+        expiry_attribute = ''
         if key == 'transactions':
-            from transaction_schedule import production_day, complete_today
+            from transaction_schedule import production_day, complete_today, low_volume
             if not production_day(now.date()):
                 unavailable = '휴재'
+            elif low_volume(content, now.date()):
+                content = ''
+                unavailable = '휴재'
+                expiry_attribute = f' data-low-highs-date="{now.date().isoformat()}"'
             elif not complete_today(content, now.date()):
                 unavailable = '집계 대기'
         if key == 'seoulcommerce' and '(오늘 임시 배포 · KST)' in content:
@@ -377,7 +382,6 @@ def build_html(*, new_data_contents=None):
             preview_markup = (f'<div id="preview-shortnews" class="preview quicknews-preview" role="region" aria-label="오늘의 퀵뉴스 본문">{render_preview(content)}</div>'
                               f'<textarea id="ta-shortnews" class="copy-source" aria-hidden="true" tabindex="-1" readonly>{content_escaped}</textarea>')
         source_credit = ('<p style="font-size:12px;color:#666">출처: <a href="https://data.seoul.go.kr/dataList/OA-22385/A/1/datasetView.do">서울 열린데이터광장</a> · 신한카드</p>' if key == 'seoulcommerce' else '')
-        expiry_attribute = ''
         if key in {item[0] for item in NEW_DATA_SECTIONS}:
             from production_data_cards import card_metadata, stored_wiki_snapshot
             metadata = card_metadata(key, content)

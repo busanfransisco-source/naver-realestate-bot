@@ -60,7 +60,8 @@ class PresaleTests(TestCase):
         from datetime import datetime
         from html import escape
         from briefing_health import inspect, KST
-        body=build_digest(TODAY,[APT],presale_status='timeout')
+        rows = [dict(APT, building_name=f'검증아파트{i}') for i in range(31)]
+        body=build_digest(TODAY,rows,presale_status='timeout')
         page='<section class="card" data-slot="19"><textarea id="ta-transactions">'+escape(body)+'</textarea></section>'
         row=next(r for r in inspect(page,datetime(2026,11,27,10,tzinfo=KST)) if r['key']=='transactions')
         self.assertEqual(row['status'],'partial')
