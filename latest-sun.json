@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-27 07:30:51",
+  "updated_at_kst": "2026-12-27 07:52:31",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 27일 일요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "서울 4억 이하 전세, 4건 중 1건만…버팀목 기준 1억 높여도",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370037"
+    },
+    {
+      "title": "지방 아파트 절반 이상 20년 초과…대형 브랜드 아파트 존재감 '쑥'",
+      "url": "https://n.news.naver.com/mnews/article/119/0003170859"
+    },
     {
       "title": "부동산 34억원 있어야 상위 1%...상위 5% 기준선 15억1천만원",
       "url": "https://n.news.naver.com/mnews/article/374/0000551433"
@@ -34,14 +42,6 @@
     {
       "title": "‘성남시장 초심’ 소환한 李대통령…“마지막 한순간까지 일을 하고 싶다”",
       "url": "https://n.news.naver.com/mnews/article/011/0004696748"
-    },
-    {
-      "title": "李 “전월세 늘었다”…따져보니 증가분 98%가 10곳에 쏠렸다",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575343"
-    },
-    {
-      "title": "전세 난민 시름, 1주택자 세금도 한숨…다사다난 부동산",
-      "url": "https://n.news.naver.com/mnews/article/417/0001169259"
     }
   ]
 }
