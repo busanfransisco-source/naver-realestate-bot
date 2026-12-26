@@ -8,13 +8,14 @@ LIBRARY_PATH = Path(__file__).with_name('daily-content-library.json')
 CONTENT_DIR = Path(__file__).with_name('daily-content')
 
 
-def validate_entry(entry):
+def validate_entry(entry, *, compact=False):
     if len(entry) != 4 or any(not isinstance(part, str) or not part.strip() for part in entry):
         raise ValueError('Incomplete daily content')
     # Exclude the individual title as well as the box label and date.
     body_length = len('\n\n'.join(entry[1:]))
-    if not 300 <= body_length <= 700:
-        raise ValueError(f'Daily content body must be 300-700 characters: {entry[0]} ({body_length})')
+    lower, upper = (90, 240) if compact else (300, 700)
+    if not lower <= body_length <= upper:
+        raise ValueError(f'Daily content body must be {lower}-{upper} characters: {entry[0]} ({body_length})')
     return body_length
 
 
@@ -66,7 +67,7 @@ def validate_packet(packet, today):
         if topic.get('key') != expected['key'] or topic.get('label') != expected['label']:
             raise ValueError('Daily manuscript topic/slot mismatch')
         entry = topic['entry']
-        validate_entry(entry)
+        validate_entry(entry, compact=packet.get("format") == "compact-v1")
         if not topic.get('editorialAngle') or not isinstance(topic.get('sources'), list):
             raise ValueError('Editorial angle and source notes required')
         if normalized(topic['editorialAngle']) in prior_angles[topic['key']]:

@@ -9,6 +9,17 @@ import gen_briefing
 
 
 class DailyRotationTests(unittest.TestCase):
+    def test_compact_limits_are_opt_in(self):
+        for size in (89, 90, 240, 241):
+            entry = ["제목", "가" * (size - 6), "나", "다"]
+            with self.assertRaises(ValueError):
+                rotation.validate_entry(entry)
+            if size in (90, 240):
+                self.assertEqual(rotation.validate_entry(entry, compact=True), size)
+            else:
+                with self.assertRaises(ValueError):
+                    rotation.validate_entry(entry, compact=True)
+
     def test_every_sentence_has_a_blank_line(self):
         library = json.loads(rotation.LIBRARY_PATH.read_text(encoding='utf-8'))
         for topic in library['topics']:
