@@ -1,5 +1,11 @@
 🤖 26년 12월 27일 일요일 AI 뉴스
 
+클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공
+https://www.aitimes.com/news/articleView.html?idxno=218905
+
+가와사키 CEO "공장 양산용 휴머노이드 경쟁은 거의 무의미"
+https://www.aitimes.com/news/articleView.html?idxno=218904
+
 EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전
 https://www.aitimes.com/news/articleView.html?idxno=218903
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218897
 
 싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라
 https://www.aitimes.com/news/articleView.html?idxno=218896
-
-AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐
-https://www.aitimes.com/news/articleView.html?idxno=218895
-
-엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개
-https://www.aitimes.com/news/articleView.html?idxno=218894
