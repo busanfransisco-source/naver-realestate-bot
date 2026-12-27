@@ -1,5 +1,14 @@
 🤖 26년 12월 27일 일요일 AI 뉴스
 
+EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전
+https://www.aitimes.com/news/articleView.html?idxno=218903
+
+SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응
+https://www.aitimes.com/news/articleView.html?idxno=218902
+
+[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종
+https://www.aitimes.com/news/articleView.html?idxno=218901
+
 테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작
 https://www.aitimes.com/news/articleView.html?idxno=218900
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218895
 
 엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개
 https://www.aitimes.com/news/articleView.html?idxno=218894
-
-머스크 "차세대 그록 학습 20일로 단축...그록 4.8 곧 공개"
-https://www.aitimes.com/news/articleView.html?idxno=218893
-
-AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변
-https://www.aitimes.com/news/articleView.html?idxno=218892
-
-텍사스, AI 결혼·재산 소유 금지 추진..."인간 아닌 제품"
-https://www.aitimes.com/news/articleView.html?idxno=218891
