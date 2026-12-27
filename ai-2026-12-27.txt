@@ -1,5 +1,11 @@
 🤖 26년 12월 27일 일요일 AI 뉴스
 
+수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원
+https://www.aitimes.com/news/articleView.html?idxno=218899
+
+싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라
+https://www.aitimes.com/news/articleView.html?idxno=218896
+
 머스크 "차세대 그록 학습 20일로 단축...그록 4.8 곧 공개"
 https://www.aitimes.com/news/articleView.html?idxno=218893
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218886
 
 클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축
 https://www.aitimes.com/news/articleView.html?idxno=218885
-
-앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상
-https://www.aitimes.com/news/articleView.html?idxno=218884
-
-일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배
-https://www.aitimes.com/news/articleView.html?idxno=218883
