@@ -1,31 +1,31 @@
 🤖 26년 12월 27일 일요일 AI 뉴스
 
+테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작
+https://www.aitimes.com/news/articleView.html?idxno=218900
+
 수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원
 https://www.aitimes.com/news/articleView.html?idxno=218899
+
+하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판..."시간 낭비"
+https://www.aitimes.com/news/articleView.html?idxno=218898
+
+중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화
+https://www.aitimes.com/news/articleView.html?idxno=218897
 
 싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라
 https://www.aitimes.com/news/articleView.html?idxno=218896
 
+AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐
+https://www.aitimes.com/news/articleView.html?idxno=218895
+
+엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개
+https://www.aitimes.com/news/articleView.html?idxno=218894
+
 머스크 "차세대 그록 학습 20일로 단축...그록 4.8 곧 공개"
 https://www.aitimes.com/news/articleView.html?idxno=218893
 
+AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변
+https://www.aitimes.com/news/articleView.html?idxno=218892
+
 텍사스, AI 결혼·재산 소유 금지 추진..."인간 아닌 제품"
 https://www.aitimes.com/news/articleView.html?idxno=218891
-
-젠슨 황 "네모트론으로 특화 AI 공략...범용 모델과 차별화"
-https://www.aitimes.com/news/articleView.html?idxno=218890
-
-4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용
-https://www.aitimes.com/news/articleView.html?idxno=218889
-
-아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다
-https://www.aitimes.com/news/articleView.html?idxno=218888
-
-'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져
-https://www.aitimes.com/news/articleView.html?idxno=218887
-
-클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외
-https://www.aitimes.com/news/articleView.html?idxno=218886
-
-클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축
-https://www.aitimes.com/news/articleView.html?idxno=218885
