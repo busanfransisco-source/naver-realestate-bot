@@ -1,31 +1,31 @@
-🤖 26년 12월 22일 화요일 AI 뉴스
+🤖 26년 12월 29일 화요일 AI 뉴스
 
-쇼핑 결제도 AI 에이전트가, 광고는 AI 답변 속으로…KT나스미디어, 2027년 전망
-https://www.aitimes.com/news/articleView.html?idxno=218771
+싱가포르, 메가스피드 첫 형사기소...엔비디아 서버 576대 불법 이전 혐의
+https://www.aitimes.com/news/articleView.html?idxno=218941
 
-앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험
-https://www.aitimes.com/news/articleView.html?idxno=218769
+중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합
+https://www.aitimes.com/news/articleView.html?idxno=218940
 
-미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지
-https://www.aitimes.com/news/articleView.html?idxno=218768
+오픈 모델, 재학습 없이 PC 실시간 조작...'스카이다이브'보다 빠른 반응
+https://www.aitimes.com/news/articleView.html?idxno=218939
 
-클로드, 대화로 3D 물체 설계...시뮬레이션부터 실제 제작까지 지원
-https://www.aitimes.com/news/articleView.html?idxno=218766
+이해민 AI수석, "모두의 AI, 해외 서비스 대체용 아냐…핵심은 접근성"
+https://www.aitimes.com/news/articleView.html?idxno=218938
 
-피클, 알토스벤처스 등서 투자 유치…누적 1000억원
-https://www.aitimes.com/news/articleView.html?idxno=218765
+노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월
+https://www.aitimes.com/news/articleView.html?idxno=218937
 
-피클, KT·LGU+와 잇달아 제휴...통신사 협력 확대
-https://www.aitimes.com/news/articleView.html?idxno=218764
+앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원
+https://www.aitimes.com/news/articleView.html?idxno=218936
 
-리플렉션, 기업에 사전 학습 모델 제공...맞춤형 AI 개발 지원
-https://www.aitimes.com/news/articleView.html?idxno=218763
+로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입
+https://www.aitimes.com/news/articleView.html?idxno=218934
 
-업스테이지도 해킹 피해...고객 정보 유출 "재발 방지 최선"
-https://www.aitimes.com/news/articleView.html?idxno=218762
+메멘토AI, ‘클릭AI’로 새출발…중단 AI 에이전트 내달 4일 서비스 재개
+https://www.aitimes.com/news/articleView.html?idxno=218933
 
-AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포
-https://www.aitimes.com/news/articleView.html?idxno=218761
+'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발
+https://www.aitimes.com/news/articleView.html?idxno=218932
 
-메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상
-https://www.aitimes.com/news/articleView.html?idxno=218760
+'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생
+https://www.aitimes.com/news/articleView.html?idxno=218931

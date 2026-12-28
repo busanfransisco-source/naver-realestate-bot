@@ -1,0 +1,31 @@
+🤖 26년 12월 29일 화요일 AI 뉴스
+
+싱가포르, 메가스피드 첫 형사기소...엔비디아 서버 576대 불법 이전 혐의
+https://www.aitimes.com/news/articleView.html?idxno=218941
+
+중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합
+https://www.aitimes.com/news/articleView.html?idxno=218940
+
+오픈 모델, 재학습 없이 PC 실시간 조작...'스카이다이브'보다 빠른 반응
+https://www.aitimes.com/news/articleView.html?idxno=218939
+
+이해민 AI수석, "모두의 AI, 해외 서비스 대체용 아냐…핵심은 접근성"
+https://www.aitimes.com/news/articleView.html?idxno=218938
+
+노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월
+https://www.aitimes.com/news/articleView.html?idxno=218937
+
+앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원
+https://www.aitimes.com/news/articleView.html?idxno=218936
+
+로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입
+https://www.aitimes.com/news/articleView.html?idxno=218934
+
+메멘토AI, ‘클릭AI’로 새출발…중단 AI 에이전트 내달 4일 서비스 재개
+https://www.aitimes.com/news/articleView.html?idxno=218933
+
+'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발
+https://www.aitimes.com/news/articleView.html?idxno=218932
+
+'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생
+https://www.aitimes.com/news/articleView.html?idxno=218931
