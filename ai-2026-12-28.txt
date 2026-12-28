@@ -1,31 +1,31 @@
 🤖 26년 12월 28일 월요일 AI 뉴스
 
+중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합
+https://www.aitimes.com/news/articleView.html?idxno=218940
+
+앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원
+https://www.aitimes.com/news/articleView.html?idxno=218936
+
+오픈AI, 차세대 '솔' 모델 테스트설...기존 가격 유지 가능성
+https://www.aitimes.com/news/articleView.html?idxno=218928
+
+미스트랄, AI 코딩 도구 '바이브' 해킹 피해...약 50일 뒤 이용자 통보
+https://www.aitimes.com/news/articleView.html?idxno=218927
+
 구글, '제미나이 네온 2' 테스트 정황 잇따라...고속 모델도 포착
 https://www.aitimes.com/news/articleView.html?idxno=218925
 
-정부, 내년 GPU 6000장 빌려 산·학·연 R&D 지원…3870억원 투입
-https://www.aitimes.com/news/articleView.html?idxno=218924
+코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과
+https://www.aitimes.com/news/articleView.html?idxno=218910
 
-프렌들리AI도 해킹 피해...고객 정보 유출, 긴급 차단 조치
-https://www.aitimes.com/news/articleView.html?idxno=218923
+트럼프, AI 칩 수출통제법에 강력 반발..."3차 세계대전 초래할 수도"
+https://www.aitimes.com/news/articleView.html?idxno=218908
 
-"AI 비서 전화 AI가 받는다"...캠프하이브 '콜메이트' 출시
-https://www.aitimes.com/news/articleView.html?idxno=218921
+구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응
+https://www.aitimes.com/news/articleView.html?idxno=218907
 
-메타 AI '뮤즈', 암호화 메시지 무단 열람 의혹...집단소송 제기
-https://www.aitimes.com/news/articleView.html?idxno=218920
+가와사키 CEO "공장 양산용 휴머노이드 경쟁은 거의 무의미"
+https://www.aitimes.com/news/articleView.html?idxno=218904
 
-카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다
-https://www.aitimes.com/news/articleView.html?idxno=218919
-
-최고난도 AI 추론 평가도 9개월 만에 정복...벤치마크 수명 급격히 단축
-https://www.aitimes.com/news/articleView.html?idxno=218917
-
-AI 해커들, 중국 결제업체 50여곳 공격...아시아 금융권 비상
-https://www.aitimes.com/news/articleView.html?idxno=218916
-
-박민우 포티투닷 대표, "테슬라에 뒤처졌다" 비판 속 '자율주행 속도전' 강조
-https://www.aitimes.com/news/articleView.html?idxno=218915
-
-마스오토, 미국 사업 힘입어 자율주행 화물운송 매출 ‘가속’
-https://www.aitimes.com/news/articleView.html?idxno=218914
+EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전
+https://www.aitimes.com/news/articleView.html?idxno=218903
