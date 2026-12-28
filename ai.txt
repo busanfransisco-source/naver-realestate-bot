@@ -1,5 +1,11 @@
 🤖 26년 12월 28일 월요일 AI 뉴스
 
+코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과
+https://www.aitimes.com/news/articleView.html?idxno=218910
+
+구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응
+https://www.aitimes.com/news/articleView.html?idxno=218907
+
 머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충
 https://www.aitimes.com/news/articleView.html?idxno=218906
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218900
 
 수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원
 https://www.aitimes.com/news/articleView.html?idxno=218899
-
-하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판..."시간 낭비"
-https://www.aitimes.com/news/articleView.html?idxno=218898
-
-중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화
-https://www.aitimes.com/news/articleView.html?idxno=218897
