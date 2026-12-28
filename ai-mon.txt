@@ -1,31 +1,31 @@
 🤖 26년 12월 28일 월요일 AI 뉴스
 
+싱가포르, 메가스피드 첫 형사기소...엔비디아 서버 576대 불법 이전 혐의
+https://www.aitimes.com/news/articleView.html?idxno=218941
+
 중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합
 https://www.aitimes.com/news/articleView.html?idxno=218940
+
+오픈 모델, 재학습 없이 PC 실시간 조작...'스카이다이브'보다 빠른 반응
+https://www.aitimes.com/news/articleView.html?idxno=218939
+
+이해민 AI수석, "모두의 AI, 해외 서비스 대체용 아냐…핵심은 접근성"
+https://www.aitimes.com/news/articleView.html?idxno=218938
+
+노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월
+https://www.aitimes.com/news/articleView.html?idxno=218937
 
 앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원
 https://www.aitimes.com/news/articleView.html?idxno=218936
 
-오픈AI, 차세대 '솔' 모델 테스트설...기존 가격 유지 가능성
-https://www.aitimes.com/news/articleView.html?idxno=218928
+로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입
+https://www.aitimes.com/news/articleView.html?idxno=218934
 
-미스트랄, AI 코딩 도구 '바이브' 해킹 피해...약 50일 뒤 이용자 통보
-https://www.aitimes.com/news/articleView.html?idxno=218927
+메멘토AI, ‘클릭AI’로 새출발…중단 AI 에이전트 내달 4일 서비스 재개
+https://www.aitimes.com/news/articleView.html?idxno=218933
 
-구글, '제미나이 네온 2' 테스트 정황 잇따라...고속 모델도 포착
-https://www.aitimes.com/news/articleView.html?idxno=218925
+'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발
+https://www.aitimes.com/news/articleView.html?idxno=218932
 
-코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과
-https://www.aitimes.com/news/articleView.html?idxno=218910
-
-트럼프, AI 칩 수출통제법에 강력 반발..."3차 세계대전 초래할 수도"
-https://www.aitimes.com/news/articleView.html?idxno=218908
-
-구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응
-https://www.aitimes.com/news/articleView.html?idxno=218907
-
-가와사키 CEO "공장 양산용 휴머노이드 경쟁은 거의 무의미"
-https://www.aitimes.com/news/articleView.html?idxno=218904
-
-EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전
-https://www.aitimes.com/news/articleView.html?idxno=218903
+'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생
+https://www.aitimes.com/news/articleView.html?idxno=218931
