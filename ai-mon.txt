@@ -1,31 +1,31 @@
 🤖 26년 12월 28일 월요일 AI 뉴스
 
-코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과
-https://www.aitimes.com/news/articleView.html?idxno=218910
+구글, '제미나이 네온 2' 테스트 정황 잇따라...고속 모델도 포착
+https://www.aitimes.com/news/articleView.html?idxno=218925
 
-구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응
-https://www.aitimes.com/news/articleView.html?idxno=218907
+정부, 내년 GPU 6000장 빌려 산·학·연 R&D 지원…3870억원 투입
+https://www.aitimes.com/news/articleView.html?idxno=218924
 
-머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충
-https://www.aitimes.com/news/articleView.html?idxno=218906
+프렌들리AI도 해킹 피해...고객 정보 유출, 긴급 차단 조치
+https://www.aitimes.com/news/articleView.html?idxno=218923
 
-클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공
-https://www.aitimes.com/news/articleView.html?idxno=218905
+"AI 비서 전화 AI가 받는다"...캠프하이브 '콜메이트' 출시
+https://www.aitimes.com/news/articleView.html?idxno=218921
 
-가와사키 CEO "공장 양산용 휴머노이드 경쟁은 거의 무의미"
-https://www.aitimes.com/news/articleView.html?idxno=218904
+메타 AI '뮤즈', 암호화 메시지 무단 열람 의혹...집단소송 제기
+https://www.aitimes.com/news/articleView.html?idxno=218920
 
-EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전
-https://www.aitimes.com/news/articleView.html?idxno=218903
+카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다
+https://www.aitimes.com/news/articleView.html?idxno=218919
 
-SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응
-https://www.aitimes.com/news/articleView.html?idxno=218902
+최고난도 AI 추론 평가도 9개월 만에 정복...벤치마크 수명 급격히 단축
+https://www.aitimes.com/news/articleView.html?idxno=218917
 
-[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종
-https://www.aitimes.com/news/articleView.html?idxno=218901
+AI 해커들, 중국 결제업체 50여곳 공격...아시아 금융권 비상
+https://www.aitimes.com/news/articleView.html?idxno=218916
 
-테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작
-https://www.aitimes.com/news/articleView.html?idxno=218900
+박민우 포티투닷 대표, "테슬라에 뒤처졌다" 비판 속 '자율주행 속도전' 강조
+https://www.aitimes.com/news/articleView.html?idxno=218915
 
-수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원
-https://www.aitimes.com/news/articleView.html?idxno=218899
+마스오토, 미국 사업 힘입어 자율주행 화물운송 매출 ‘가속’
+https://www.aitimes.com/news/articleView.html?idxno=218914
