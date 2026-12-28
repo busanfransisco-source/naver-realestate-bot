@@ -1,14 +1,26 @@
 {
-  "updated_at_kst": "2026-12-28 09:02:04",
+  "updated_at_kst": "2026-12-28 09:21:41",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 28일 월요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "고령 택시기사 차에 '페달 오조작 방지장치'…급가속 33.8% 줄었다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005625191"
+    },
+    {
+      "title": "새해 첫달 전국 1만6천가구 분양 대기…수도권 73% 달해",
+      "url": "https://n.news.naver.com/mnews/article/001/0016522490"
+    },
+    {
+      "title": "1월 전국 아파트 1만5878가구 분양... 과천 4000가구 등 경기 60% 차지",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017861"
+    },
     {
       "title": "김포공항 주변 건물 높아질까…서울시, 고도제한 완화 방안 모색",
       "url": "https://n.news.naver.com/mnews/article/119/0003171047"
     },
     {
-      "title": "작아지는 신생아···4㎏ 이상 출생아 30여년 새 4분의 1로",
+      "title": "작아지는 신생아···‘4㎏ 이상 출생아’ 30여년 새 4분의 1로, 왜?",
       "url": "https://n.news.naver.com/mnews/article/032/0003491578"
     },
     {
@@ -30,18 +42,6 @@
     {
       "title": "1월 전국 아파트 1만5878가구 분양…수도권 73% 집중",
       "url": "https://n.news.naver.com/mnews/article/277/0005861326"
-    },
-    {
-      "title": "새해 첫 달 분양 1.5만가구 큰장 선다…4분의 1이 과천에 몰려",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370283"
-    },
-    {
-      "title": "[박순원의 정비록] 정비사업 ‘90조 시대’… 집값 약세에 분양 ‘시험대’",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066474"
-    },
-    {
-      "title": "한남뉴타운, 암초 만났다...신분당선 신설역사 사라지나",
-      "url": "https://n.news.naver.com/mnews/article/014/0005625156"
     }
   ]
 }
