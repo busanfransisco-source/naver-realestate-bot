@@ -1,5 +1,8 @@
 🤖 26년 12월 29일 화요일 AI 뉴스
 
+힌튼, 고성능 오픈 모델 금지 촉구..."내년 AI판 체르노빌 위험"
+https://www.aitimes.com/news/articleView.html?idxno=218961
+
 하이퍼엑셀, 삼성 4나노 AI 추론칩 내년 3분기 본격 양산
 https://www.aitimes.com/news/articleView.html?idxno=218954
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218937
 
 앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원
 https://www.aitimes.com/news/articleView.html?idxno=218936
-
-개인정보위, AI 비서 개인정보 책임·수집 범위 가이드라인 제시
-https://www.aitimes.com/news/articleView.html?idxno=218935

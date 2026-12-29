@@ -1,8 +1,20 @@
 {
-  "updated_at_kst": "2026-12-29 11:41:54",
+  "updated_at_kst": "2026-12-29 11:53:44",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 29일 화요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "李대통령 \"부동산담보대출·기업대출 별 차이없어…조정해야\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016525322"
+    },
+    {
+      "title": "\"대흥란 이식 관련 자료 공개하라\"…환경단체, 거제시청서 농성",
+      "url": "https://n.news.naver.com/mnews/article/001/0016525316"
+    },
+    {
+      "title": "이 대통령 \"부동산 투기 핵심은 금융\"…부동산·중소기업 대출 차등화 검토 지시",
+      "url": "https://n.news.naver.com/mnews/article/003/0014411943"
+    },
     {
       "title": "계양~강화 고속도로 토지보상 내년부터 본격화",
       "url": "https://n.news.naver.com/mnews/article/666/0000138604"
@@ -30,18 +42,6 @@
     {
       "title": "5차 국가철도망 계획 확정…투자비 230조, 사상 최대",
       "url": "https://n.news.naver.com/mnews/article/003/0014411906"
-    },
-    {
-      "title": "DL, 디타워·글래드 호텔 등 활용 브랜드 홍보",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742785"
-    },
-    {
-      "title": "서울 아파트 12% 뛰는데 강남만 하락…강남불패 깨지나",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742784"
-    },
-    {
-      "title": "아파트 공공보행로 못 막는다...정부, 이날부터 개방 의무화",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742782"
     }
   ]
 }
