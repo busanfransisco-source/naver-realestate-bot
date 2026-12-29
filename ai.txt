@@ -1,31 +1,31 @@
 🤖 26년 12월 29일 화요일 AI 뉴스
 
-원익로보틱스, CES서 5지 로봇손 장착 자율이동형 로봇 공개
-https://www.aitimes.com/news/articleView.html?idxno=218972
+소니, 플레이스테이션 개인정보 AI 학습에 활용 명시...별도 거부 설정 없어
+https://www.aitimes.com/news/articleView.html?idxno=218987
 
-드래프타입, AI 옥외광고 솔루션으로 30억 투자 유치
-https://www.aitimes.com/news/articleView.html?idxno=218971
+미국·유럽 시민들 AI 기업 불신...과반 "개발 속도 늦춰야"
+https://www.aitimes.com/news/articleView.html?idxno=218986
 
-인삼밭에서 전기도 생산…경북, 인삼 맞춤형 영농형 태양광 개발한다
-https://www.aitimes.com/news/articleView.html?idxno=218970
+나델라 "AI가 정말 사람들의 삶을 개선할지 의문"...1년째 실질적 성과 강조
+https://www.aitimes.com/news/articleView.html?idxno=218985
 
-작물 생육환경 제어하는 영농형 태양광…EU, 기술개발에 250만유로 지원
-https://www.aitimes.com/news/articleView.html?idxno=218967
+미 법원, 오픈AI에 애플 영업비밀 소송 관련 문서 제출 명령
+https://www.aitimes.com/news/articleView.html?idxno=218983
 
-중국 AI 하루 토큰 사용량 1200조개 돌파...반년 만에 2.4배
-https://www.aitimes.com/news/articleView.html?idxno=218962
+고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다
+https://www.aitimes.com/news/articleView.html?idxno=218982
 
-힌튼, 고성능 오픈 모델 금지 촉구..."내년 AI판 체르노빌 위험"
-https://www.aitimes.com/news/articleView.html?idxno=218961
+오픈AI, 챗GPT 대화창서 음악 전체 재생 추진...스포티파이 연동 확대
+https://www.aitimes.com/news/articleView.html?idxno=218981
 
-국민성장펀드, DPU·감속기·천안 AIDC 등 1.25조 승인…올해 34.7조 공급
-https://www.aitimes.com/news/articleView.html?idxno=218959
+이 대통령 "찾아가서 AI 가르치면 어떨까"...'모두의 AI' 방문교육 제안
+https://www.aitimes.com/news/articleView.html?idxno=218980
 
-미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외
-https://www.aitimes.com/news/articleView.html?idxno=218958
+샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개
+https://www.aitimes.com/news/articleView.html?idxno=218979
 
-하이퍼엑셀, 삼성 4나노 AI 추론칩 내년 3분기 본격 양산
-https://www.aitimes.com/news/articleView.html?idxno=218954
+AI 해킹에 글로벌 은행들 비상...보안 예산 '무제한' 지원까지
+https://www.aitimes.com/news/articleView.html?idxno=218978
 
-오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망
-https://www.aitimes.com/news/articleView.html?idxno=218952
+아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발
+https://www.aitimes.com/news/articleView.html?idxno=218977
