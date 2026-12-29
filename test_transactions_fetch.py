@@ -27,7 +27,9 @@ class TransactionDigestTests(unittest.TestCase):
     def test_summary_blank_lines_match_approved_format(self):
         digest = build_digest(date(2026, 10, 6), [])
         self.assertIn('전국 0건 (🔥0)\n\n분양권/입주권 0건', digest)
-        self.assertIn('💎 1억클럽 0건\n\n※ 평형', digest)
+        self.assertIn('💎 1억클럽 0건\n\n전날 저장본', digest)
+        self.assertNotIn('※ 평형은', digest)
+        self.assertNotIn('※ 같은 단지', digest)
 
     def test_normal_empty_new_records_display_zero_not_pending(self):
         digest = build_digest(date(2026, 10, 6), [])

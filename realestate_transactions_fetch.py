@@ -495,9 +495,6 @@ def build_digest(today, records, *, presale_status='ok', presale_count=None):
         count_line(presale_count, presale_status),
         f"🚀 1억클럽 신고가 {len(one_eok_record_highs):,}건",
         f"💎 1억클럽 {len(one_eok_regular):,}건",
-        "",
-        "※ 평형은 전용면적 기반 통상형 추정치(59㎡≈26평형, 84㎡≈34평형), 평당가는 전용면적 기준",
-        "※ 같은 단지·같은 전용면적에서 2006년 이후 종전 최고가를 넘은 거래 중 최고 1건만 표시합니다.",
     ]
     if not records:
         lines.extend(["", "전날 저장본과 비교해 새로 추가된 아파트 거래가 없습니다."
