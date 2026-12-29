@@ -3,6 +3,12 @@
 힌튼, 고성능 오픈 모델 금지 촉구..."내년 AI판 체르노빌 위험"
 https://www.aitimes.com/news/articleView.html?idxno=218961
 
+국민성장펀드, DPU·감속기·천안 AIDC 등 1.25조 승인…올해 34.7조 공급
+https://www.aitimes.com/news/articleView.html?idxno=218959
+
+미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외
+https://www.aitimes.com/news/articleView.html?idxno=218958
+
 하이퍼엑셀, 삼성 4나노 AI 추론칩 내년 3분기 본격 양산
 https://www.aitimes.com/news/articleView.html?idxno=218954
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218939
 
 이해민 AI수석, "모두의 AI, 해외 서비스 대체용 아냐…핵심은 접근성"
 https://www.aitimes.com/news/articleView.html?idxno=218938
-
-노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월
-https://www.aitimes.com/news/articleView.html?idxno=218937
-
-앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원
-https://www.aitimes.com/news/articleView.html?idxno=218936
