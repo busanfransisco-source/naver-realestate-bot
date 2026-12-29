@@ -1,5 +1,11 @@
 🤖 26년 12월 29일 화요일 AI 뉴스
 
+하이퍼엑셀, 삼성 4나노 AI 추론칩 내년 3분기 본격 양산
+https://www.aitimes.com/news/articleView.html?idxno=218954
+
+오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망
+https://www.aitimes.com/news/articleView.html?idxno=218952
+
 함저협, AI 활용 음악 등록 기준 마련…“AI 기업도 학습에 사용한 음악 밝혀야”
 https://www.aitimes.com/news/articleView.html?idxno=218942
 
@@ -21,11 +27,5 @@ https://www.aitimes.com/news/articleView.html?idxno=218937
 앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원
 https://www.aitimes.com/news/articleView.html?idxno=218936
 
-로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입
-https://www.aitimes.com/news/articleView.html?idxno=218934
-
-메멘토AI, ‘클릭AI’로 새출발…중단 AI 에이전트 내달 4일 서비스 재개
-https://www.aitimes.com/news/articleView.html?idxno=218933
-
-'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발
-https://www.aitimes.com/news/articleView.html?idxno=218932
+개인정보위, AI 비서 개인정보 책임·수집 범위 가이드라인 제시
+https://www.aitimes.com/news/articleView.html?idxno=218935
