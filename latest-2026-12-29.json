@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2026-12-29 13:18:05",
+  "updated_at_kst": "2026-12-29 13:27:33",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 29일 화요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "아파트 살 돈 없고 빌라는 싫다면?…‘8층 중간주택’ 띄운 국건위",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432233"
+    },
+    {
+      "title": "‘한양 수도성곽’ 세계유산 등재에 정비사업 15곳 비상…서울시 “철회도 검토”",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066801"
+    },
     {
       "title": "대구 오피스텔 전세가율 90% 육박…깡통전세 우려 ↑",
       "url": "https://n.news.naver.com/mnews/article/088/0001048359"
@@ -34,14 +42,6 @@
     {
       "title": "5년간 공항개발에 16.4조원 투입…인천공항 제3터미널 확장 시기 검토",
       "url": "https://n.news.naver.com/mnews/article/277/0005862002"
-    },
-    {
-      "title": "\"5억 들여 고쳤는데 철거하라니\"…효창공원앞역 개발 갈등[르포]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014412078"
-    },
-    {
-      "title": "‘K-AI 시티’ 띄우는데…예산은 5년 새 ‘반토막’",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742837"
     }
   ]
 }
