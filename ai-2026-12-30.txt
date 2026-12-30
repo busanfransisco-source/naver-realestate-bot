@@ -1,5 +1,8 @@
 🤖 26년 12월 30일 수요일 AI 뉴스
 
+구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개
+https://www.aitimes.com/news/articleView.html?idxno=218989
+
 트럼프 전 AI 고문 "앤트로픽은 가장 위험한 AI 기업"...견제 촉구
 https://www.aitimes.com/news/articleView.html?idxno=218988
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=218981
 
 이 대통령 "찾아가서 AI 가르치면 어떨까"...'모두의 AI' 방문교육 제안
 https://www.aitimes.com/news/articleView.html?idxno=218980
-
-샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개
-https://www.aitimes.com/news/articleView.html?idxno=218979
