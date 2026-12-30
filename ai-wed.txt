@@ -1,31 +1,31 @@
 🤖 26년 12월 30일 수요일 AI 뉴스
 
+샤오펑 CEO "3~4년 내 휴머노이드 이익 자동차 추월할 것"
+https://www.aitimes.com/news/articleView.html?idxno=219012
+
+수학 '대통일 이론' 핵심 난제 증명 주장...MIT 수학자 검증 착수
+https://www.aitimes.com/news/articleView.html?idxno=219008
+
+메타 AI 책임자 "인간은 너무 어리석어...AI가 사업도 더 잘할 것" 파문
+https://www.aitimes.com/news/articleView.html?idxno=219006
+
+미니맥스, AI 모의 공격에 내부망 뚫려...보안 체계 전면 개편
+https://www.aitimes.com/news/articleView.html?idxno=219004
+
+AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인
+https://www.aitimes.com/news/articleView.html?idxno=219001
+
+엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축
+https://www.aitimes.com/news/articleView.html?idxno=218997
+
+중국 무어스레드, GPU 10만개 연결 추진...10조 매개변수 AI 겨냥
+https://www.aitimes.com/news/articleView.html?idxno=218996
+
 엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화
 https://www.aitimes.com/news/articleView.html?idxno=218995
 
-구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개
-https://www.aitimes.com/news/articleView.html?idxno=218989
+미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동
+https://www.aitimes.com/news/articleView.html?idxno=218992
 
-트럼프 전 AI 고문 "앤트로픽은 가장 위험한 AI 기업"...견제 촉구
-https://www.aitimes.com/news/articleView.html?idxno=218988
-
-소니, 플레이스테이션 개인정보 AI 학습에 활용 명시...별도 거부 설정 없어
-https://www.aitimes.com/news/articleView.html?idxno=218987
-
-미국·유럽 시민들 AI 기업 불신...과반 "개발 속도 늦춰야"
-https://www.aitimes.com/news/articleView.html?idxno=218986
-
-나델라 "AI가 정말 사람들의 삶을 개선할지 의문"...1년째 실질적 성과 강조
-https://www.aitimes.com/news/articleView.html?idxno=218985
-
-리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%
-https://www.aitimes.com/news/articleView.html?idxno=218984
-
-미 법원, 오픈AI에 애플 영업비밀 소송 관련 문서 제출 명령
-https://www.aitimes.com/news/articleView.html?idxno=218983
-
-고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다
-https://www.aitimes.com/news/articleView.html?idxno=218982
-
-오픈AI, 챗GPT 대화창서 음악 전체 재생 추진...스포티파이 연동 확대
-https://www.aitimes.com/news/articleView.html?idxno=218981
+래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개
+https://www.aitimes.com/news/articleView.html?idxno=218991
