@@ -1,7 +1,16 @@
 🤖 26년 12월 30일 수요일 AI 뉴스
 
+엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화
+https://www.aitimes.com/news/articleView.html?idxno=218995
+
+구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개
+https://www.aitimes.com/news/articleView.html?idxno=218989
+
 트럼프 전 AI 고문 "앤트로픽은 가장 위험한 AI 기업"...견제 촉구
 https://www.aitimes.com/news/articleView.html?idxno=218988
+
+소니, 플레이스테이션 개인정보 AI 학습에 활용 명시...별도 거부 설정 없어
+https://www.aitimes.com/news/articleView.html?idxno=218987
 
 미국·유럽 시민들 AI 기업 불신...과반 "개발 속도 늦춰야"
 https://www.aitimes.com/news/articleView.html?idxno=218986
@@ -12,20 +21,11 @@ https://www.aitimes.com/news/articleView.html?idxno=218985
 리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%
 https://www.aitimes.com/news/articleView.html?idxno=218984
 
+미 법원, 오픈AI에 애플 영업비밀 소송 관련 문서 제출 명령
+https://www.aitimes.com/news/articleView.html?idxno=218983
+
 고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다
 https://www.aitimes.com/news/articleView.html?idxno=218982
 
 오픈AI, 챗GPT 대화창서 음악 전체 재생 추진...스포티파이 연동 확대
 https://www.aitimes.com/news/articleView.html?idxno=218981
-
-AI 해킹에 글로벌 은행들 비상...보안 예산 '무제한' 지원까지
-https://www.aitimes.com/news/articleView.html?idxno=218978
-
-아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발
-https://www.aitimes.com/news/articleView.html?idxno=218977
-
-GPU 메모리당 문서 저장 3배↑...노타, ICLR 논문 채택
-https://www.aitimes.com/news/articleView.html?idxno=218975
-
-원익로보틱스, CES서 5지 로봇손 장착 자율이동형 로봇 공개
-https://www.aitimes.com/news/articleView.html?idxno=218972
