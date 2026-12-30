@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "sourceUrl": "https://www.neonet.co.kr/novo-rebank/view/market_price/RegionMarketPrice.neo",
   "mode": "regional_max_latest",
-  "checkedAtKst": "2026-12-30T23:59:14.265839+09:00",
+  "checkedAtKst": "2026-12-31T03:23:15.741061+09:00",
   "providers": [
     {
       "id": "kb",
       "sourceUrl": "https://data-api.kbland.kr/bfmstat/weekMnthlyHuseTrnd/prcIndxInxrdcRt",
       "sourcePage": "https://data.kbland.kr/kbstats/wmh?tIdx=HT02&tsIdx=weekAptSalePriceInxInc",
-      "checkedAtKst": "2026-12-30T23:59:14.265839+09:00",
+      "checkedAtKst": "2026-12-31T03:23:15.741061+09:00",
       "sourceDate": "2026-12-21",
       "previousDate": "2026-12-14",
       "data": {
@@ -104,99 +104,99 @@
       "id": "neonet",
       "sourceUrl": "https://www.neonet.co.kr/novo-rebank/view/market_price/RegionMarketPrice.neo",
       "sourceDate": null,
-      "checkedAtKst": "2026-12-30T23:59:14.265839+09:00",
+      "checkedAtKst": "2026-12-31T03:23:15.741061+09:00",
       "data": {
         "national": {
-          "sale": "0.02",
-          "salePrice": 1911,
-          "jeonse": "0.14",
-          "jeonsePrice": 1073
+          "sale": "-0.02",
+          "salePrice": 1910,
+          "jeonse": "0.08",
+          "jeonsePrice": 1074
         },
         "regions": [
           {
             "region": "서울특별시",
-            "sale": "-0.09",
-            "jeonse": "0.25"
-          },
-          {
-            "region": "신도시",
-            "sale": "0.25",
+            "sale": "-0.06",
             "jeonse": "0.07"
           },
           {
-            "region": "경기도",
-            "sale": "0.22",
+            "region": "신도시",
+            "sale": "0.12",
             "jeonse": "0.18"
           },
           {
+            "region": "경기도",
+            "sale": "0.08",
+            "jeonse": "0.13"
+          },
+          {
             "region": "인천광역시",
-            "sale": "0.02",
-            "jeonse": "0.05"
+            "sale": "-0.04",
+            "jeonse": "0.06"
           },
           {
             "region": "부산광역시",
-            "sale": "0.06",
-            "jeonse": "-0.04"
+            "sale": "-0.03",
+            "jeonse": "0.13"
           },
           {
             "region": "대구광역시",
-            "sale": "-0.15",
-            "jeonse": "0.02"
+            "sale": "0.08",
+            "jeonse": "0.15"
           },
           {
             "region": "전남광주통합특별시",
-            "sale": "-0.08",
-            "jeonse": "-0.07"
+            "sale": "-0.01",
+            "jeonse": "0.06"
           },
           {
             "region": "대전광역시",
-            "sale": "0.04",
-            "jeonse": "0.36"
+            "sale": "-0.04",
+            "jeonse": "-0.18"
           },
           {
             "region": "울산광역시",
-            "sale": "0.02",
-            "jeonse": "0.01"
+            "sale": "0.03",
+            "jeonse": "0.08"
           },
           {
             "region": "세종특별자치시",
-            "sale": "-0.03",
-            "jeonse": "-0.01"
+            "sale": "0.05",
+            "jeonse": "0.07"
           },
           {
             "region": "경상남도",
-            "sale": "0.02",
-            "jeonse": "0.01"
+            "sale": "0.01",
+            "jeonse": "0.03"
           },
           {
             "region": "경상북도",
-            "sale": "0.31",
-            "jeonse": "0.21"
+            "sale": "0.01",
+            "jeonse": "0.20"
           },
           {
             "region": "전북도",
-            "sale": null,
-            "jeonse": null
+            "sale": "0.01",
+            "jeonse": "0.01"
           },
           {
             "region": "충청남도",
-            "sale": "0.08",
-            "jeonse": "-0.01"
+            "sale": "0.13",
+            "jeonse": "0.07"
           },
           {
             "region": "충청북도",
-            "sale": "0.05",
-            "jeonse": "0.21"
+            "sale": "0.07",
+            "jeonse": "-0.03"
           },
           {
             "region": "강원도",
-            "sale": "0.19",
-            "jeonse": "0.30"
+            "sale": "-0.04",
+            "jeonse": "-0.03"
           },
           {
             "region": "제주특별자치도",
-            "sale": "-0.42",
-            "jeonse": "-0.21"
+            "sale": null,
+            "jeonse": null
           }
         ]
       }
@@ -205,24 +205,24 @@
   "failedProviders": [],
   "data": {
     "national": {
-      "sale": "0.02",
+      "sale": "0.0072381553534367",
       "saleSelection": {
-        "value": "0.02",
+        "value": "0.0072381553534367",
         "providers": [
-          "neonet"
+          "kb"
         ],
         "comparison": "compared"
       },
-      "jeonse": "0.14",
+      "jeonse": "0.08",
       "jeonseSelection": {
-        "value": "0.14",
+        "value": "0.08",
         "providers": [
           "neonet"
         ],
         "comparison": "compared"
       },
-      "salePrice": 1911,
-      "jeonsePrice": 1073
+      "salePrice": 1910,
+      "jeonsePrice": 1074
     },
     "regions": [
       {
@@ -235,28 +235,28 @@
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.25",
+        "jeonse": "0.1079530397353378",
         "jeonseSelection": {
-          "value": "0.25",
+          "value": "0.1079530397353378",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "신도시",
-        "sale": "0.25",
+        "sale": "0.12",
         "saleSelection": {
-          "value": "0.25",
+          "value": "0.12",
           "providers": [
             "neonet"
           ],
           "comparison": "single_source"
         },
-        "jeonse": "0.07",
+        "jeonse": "0.18",
         "jeonseSelection": {
-          "value": "0.07",
+          "value": "0.18",
           "providers": [
             "neonet"
           ],
@@ -265,17 +265,17 @@
       },
       {
         "region": "경기도",
-        "sale": "0.22",
+        "sale": "0.08",
         "saleSelection": {
-          "value": "0.22",
+          "value": "0.08",
           "providers": [
             "neonet"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.18",
+        "jeonse": "0.13",
         "jeonseSelection": {
-          "value": "0.18",
+          "value": "0.13",
           "providers": [
             "neonet"
           ],
@@ -284,11 +284,11 @@
       },
       {
         "region": "인천광역시",
-        "sale": "0.02",
+        "sale": "-0.0085151200407222",
         "saleSelection": {
-          "value": "0.02",
+          "value": "-0.0085151200407222",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         },
@@ -303,106 +303,106 @@
       },
       {
         "region": "부산광역시",
-        "sale": "0.06",
+        "sale": "-0.0225068041726049",
         "saleSelection": {
-          "value": "0.06",
+          "value": "-0.0225068041726049",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.062046050231416",
+        "jeonse": "0.13",
         "jeonseSelection": {
-          "value": "0.062046050231416",
+          "value": "0.13",
           "providers": [
-            "kb"
+            "neonet"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "대구광역시",
-        "sale": "-0.0386356121577979",
+        "sale": "0.08",
         "saleSelection": {
-          "value": "-0.0386356121577979",
+          "value": "0.08",
           "providers": [
-            "kb"
+            "neonet"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.0436870172929871",
+        "jeonse": "0.15",
         "jeonseSelection": {
-          "value": "0.0436870172929871",
+          "value": "0.15",
           "providers": [
-            "kb"
+            "neonet"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "전남광주통합특별시",
-        "sale": "-0.0224558012339055",
+        "sale": "-0.01",
         "saleSelection": {
-          "value": "-0.0224558012339055",
+          "value": "-0.01",
           "providers": [
-            "kb"
+            "neonet"
           ],
           "comparison": "compared"
         },
-        "jeonse": "-0.0033130228985895",
+        "jeonse": "0.06",
         "jeonseSelection": {
-          "value": "-0.0033130228985895",
+          "value": "0.06",
           "providers": [
-            "kb"
+            "neonet"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "대전광역시",
-        "sale": "0.04",
+        "sale": "0.0293287275925707",
         "saleSelection": {
-          "value": "0.04",
+          "value": "0.0293287275925707",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.36",
+        "jeonse": "0.0729081198493832",
         "jeonseSelection": {
-          "value": "0.36",
+          "value": "0.0729081198493832",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "울산광역시",
-        "sale": "0.02",
+        "sale": "0.03",
         "saleSelection": {
-          "value": "0.02",
+          "value": "0.03",
           "providers": [
             "neonet"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.0315474944467651",
+        "jeonse": "0.08",
         "jeonseSelection": {
-          "value": "0.0315474944467651",
+          "value": "0.08",
           "providers": [
-            "kb"
+            "neonet"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "세종특별자치시",
-        "sale": "0.0178687080913845",
+        "sale": "0.05",
         "saleSelection": {
-          "value": "0.0178687080913845",
+          "value": "0.05",
           "providers": [
-            "kb"
+            "neonet"
           ],
           "comparison": "compared"
         },
@@ -417,9 +417,9 @@
       },
       {
         "region": "경상남도",
-        "sale": "0.02",
+        "sale": "0.01",
         "saleSelection": {
-          "value": "0.02",
+          "value": "0.01",
           "providers": [
             "neonet"
           ],
@@ -436,17 +436,17 @@
       },
       {
         "region": "경상북도",
-        "sale": "0.31",
+        "sale": "0.01",
         "saleSelection": {
-          "value": "0.31",
+          "value": "0.01",
           "providers": [
             "neonet"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.21",
+        "jeonse": "0.20",
         "jeonseSelection": {
-          "value": "0.21",
+          "value": "0.20",
           "providers": [
             "neonet"
           ],
@@ -455,76 +455,76 @@
       },
       {
         "region": "전북도",
-        "sale": "-0.0365928235371346",
+        "sale": "0.01",
         "saleSelection": {
-          "value": "-0.0365928235371346",
-          "providers": [
-            "kb"
-          ],
-          "comparison": "single_source"
-        },
-        "jeonse": "-0.0094404634841639",
-        "jeonseSelection": {
-          "value": "-0.0094404634841639",
-          "providers": [
-            "kb"
-          ],
-          "comparison": "single_source"
-        }
-      },
-      {
-        "region": "충청남도",
-        "sale": "0.08",
-        "saleSelection": {
-          "value": "0.08",
+          "value": "0.01",
           "providers": [
             "neonet"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.0127181774625391",
+        "jeonse": "0.01",
         "jeonseSelection": {
-          "value": "0.0127181774625391",
+          "value": "0.01",
           "providers": [
-            "kb"
+            "neonet"
+          ],
+          "comparison": "compared"
+        }
+      },
+      {
+        "region": "충청남도",
+        "sale": "0.13",
+        "saleSelection": {
+          "value": "0.13",
+          "providers": [
+            "neonet"
+          ],
+          "comparison": "compared"
+        },
+        "jeonse": "0.07",
+        "jeonseSelection": {
+          "value": "0.07",
+          "providers": [
+            "neonet"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "충청북도",
-        "sale": "0.05",
+        "sale": "0.07",
         "saleSelection": {
-          "value": "0.05",
+          "value": "0.07",
           "providers": [
             "neonet"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.21",
+        "jeonse": "0.0134974706643413",
         "jeonseSelection": {
-          "value": "0.21",
+          "value": "0.0134974706643413",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         }
       },
       {
         "region": "강원도",
-        "sale": "0.19",
+        "sale": "-0.024785337066189",
         "saleSelection": {
-          "value": "0.19",
+          "value": "-0.024785337066189",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         },
-        "jeonse": "0.30",
+        "jeonse": "0.0061632266371484",
         "jeonseSelection": {
-          "value": "0.30",
+          "value": "0.0061632266371484",
           "providers": [
-            "neonet"
+            "kb"
           ],
           "comparison": "compared"
         }
@@ -537,7 +537,7 @@
           "providers": [
             "kb"
           ],
-          "comparison": "compared"
+          "comparison": "single_source"
         },
         "jeonse": "-0.0295302920756625",
         "jeonseSelection": {
@@ -545,7 +545,7 @@
           "providers": [
             "kb"
           ],
-          "comparison": "compared"
+          "comparison": "single_source"
         }
       }
     ]
