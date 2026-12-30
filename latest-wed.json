@@ -1,8 +1,12 @@
 {
-  "updated_at_kst": "2026-12-30 10:43:00",
+  "updated_at_kst": "2026-12-30 10:45:53",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 30일 수요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "동부건설, SK하이닉스 용인서 3213억원 수주…반도체 산업시설 수주 1조 돌파",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743272"
+    },
     {
       "title": "LH, 내년 7조원 규모 주택 직접시행…공급 속도전",
       "url": "https://n.news.naver.com/mnews/article/629/0000566452"
@@ -38,10 +42,6 @@
     {
       "title": "LH, 올해 직접시행으로 6808가구 착공…목표 134% 초과 달성",
       "url": "https://n.news.naver.com/mnews/article/031/0001088129"
-    },
-    {
-      "title": "분당 목련마을 재건축 수주전 시동… 강민석 IPARK현산 대표 현장 점검",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214830"
     }
   ]
 }
