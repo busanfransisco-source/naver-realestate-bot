@@ -1,8 +1,12 @@
 {
-  "updated_at_kst": "2026-12-30 11:52:45",
+  "updated_at_kst": "2026-12-30 11:54:48",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 30일 수요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "LG전자 가산 연구소·샘표 창동 공장에 아파트 짓는다 [H-EXCLUSIVE]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743385"
+    },
     {
       "title": "초고속 착공 길 열렸지만, 교통개선대책 마련 공급 변수 [태릉CC 세계유산영향 평가 통과]",
       "url": "https://n.news.naver.com/mnews/article/016/0002743384"
@@ -32,16 +36,12 @@
       "url": "https://n.news.naver.com/mnews/article/243/0000107744"
     },
     {
-      "title": "“돌봄·육아를 아파트 안에서 해결?”…‘양육특화주택’ 수도권 1577가구",
+      "title": "\"돌봄·육아를 아파트 안에서 해결?\"…'양육특화주택' 수도권 1577가구",
       "url": "https://n.news.naver.com/mnews/article/015/0005371362"
     },
     {
       "title": "동부건설, SK하이닉스 용인서 3213억원 수주",
       "url": "https://n.news.naver.com/mnews/article/119/0003172250"
-    },
-    {
-      "title": "삼성물산, 2조 규모 광주 신가동 재개발 수주…광주 첫 래미안",
-      "url": "https://n.news.naver.com/mnews/article/421/0009372360"
     }
   ]
 }
