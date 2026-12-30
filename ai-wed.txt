@@ -1,31 +1,31 @@
 🤖 26년 12월 30일 수요일 AI 뉴스
 
-샤오펑 CEO "3~4년 내 휴머노이드 이익 자동차 추월할 것"
-https://www.aitimes.com/news/articleView.html?idxno=219012
+영국 금융당국 "AI 에이전트에 은행 비밀번호 알려주지 말라"
+https://www.aitimes.com/news/articleView.html?idxno=219033
 
-수학 '대통일 이론' 핵심 난제 증명 주장...MIT 수학자 검증 착수
-https://www.aitimes.com/news/articleView.html?idxno=219008
+포스코DX·더존비즈온, 공장 데이터와 ERP 잇는 제조 AX 공조
+https://www.aitimes.com/news/articleView.html?idxno=219032
 
-메타 AI 책임자 "인간은 너무 어리석어...AI가 사업도 더 잘할 것" 파문
-https://www.aitimes.com/news/articleView.html?idxno=219006
+채널코퍼레이션, AI 비서 서비스 '모모' 출시
+https://www.aitimes.com/news/articleView.html?idxno=219031
 
-미니맥스, AI 모의 공격에 내부망 뚫려...보안 체계 전면 개편
-https://www.aitimes.com/news/articleView.html?idxno=219004
+텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용
+https://www.aitimes.com/news/articleView.html?idxno=219027
 
-AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인
-https://www.aitimes.com/news/articleView.html?idxno=219001
+중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개
+https://www.aitimes.com/news/articleView.html?idxno=219026
 
-엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축
-https://www.aitimes.com/news/articleView.html?idxno=218997
+바이트댄스 AI 에이전트, 보안 패치 반년째 미배포...해킹 공격 포착
+https://www.aitimes.com/news/articleView.html?idxno=219025
 
-중국 무어스레드, GPU 10만개 연결 추진...10조 매개변수 AI 겨냥
-https://www.aitimes.com/news/articleView.html?idxno=218996
+내년 AI로 ‘대체불가 대한민국’ 가속…4.6조 '프론티어AI 기업' 출범
+https://www.aitimes.com/news/articleView.html?idxno=219023
 
-엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화
-https://www.aitimes.com/news/articleView.html?idxno=218995
+앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화
+https://www.aitimes.com/news/articleView.html?idxno=219020
 
-미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동
-https://www.aitimes.com/news/articleView.html?idxno=218992
+클릭AI, 공동대표에 닥터나우 장지호 전 대표 선임
+https://www.aitimes.com/news/articleView.html?idxno=219019
 
-래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개
-https://www.aitimes.com/news/articleView.html?idxno=218991
+미국, 영농형 태양광 지원 제한 폐지…농업 생산성 영향 조사한다
+https://www.aitimes.com/news/articleView.html?idxno=219018
