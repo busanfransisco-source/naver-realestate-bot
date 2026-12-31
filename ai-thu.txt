@@ -1,5 +1,14 @@
 🤖 26년 12월 31일 목요일 AI 뉴스
 
+산업은행, 반도체·AIDC 등 메가프로젝트에 4조 특별자금 공급
+https://www.aitimes.com/news/articleView.html?idxno=219049
+
+"매장 관리도 AI 비서에 맡겨"...네이버 버드에 스마트플레이스 연동
+https://www.aitimes.com/news/articleView.html?idxno=219046
+
+문체부, 국악·드론 영상 등 AI 학습용 문화데이터 90만 건 개방
+https://www.aitimes.com/news/articleView.html?idxno=219045
+
 앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단
 https://www.aitimes.com/news/articleView.html?idxno=219037
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219028
 
 텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용
 https://www.aitimes.com/news/articleView.html?idxno=219027
-
-중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개
-https://www.aitimes.com/news/articleView.html?idxno=219026
-
-바이트댄스 AI 에이전트, 보안 패치 반년째 미배포...해킹 공격 포착
-https://www.aitimes.com/news/articleView.html?idxno=219025
-
-내년 AI로 ‘대체불가 대한민국’ 가속…4.6조 '프론티어AI 기업' 출범
-https://www.aitimes.com/news/articleView.html?idxno=219023
