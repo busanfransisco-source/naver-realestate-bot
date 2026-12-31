@@ -1,8 +1,12 @@
 {
-  "updated_at_kst": "2026-12-31 10:23:34",
+  "updated_at_kst": "2026-12-31 10:26:29",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "26년 12월 31일 목요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "[2027 신년사] 대한주택건설협회 “주택산업 정상화와 재도약 원년, 규제 개선 추진”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001215080"
+    },
     {
       "title": "내년 혼인신고 하면 100만원…자영업자 육아수당 150만원",
       "url": "https://n.news.naver.com/mnews/article/015/0005371792"
@@ -38,10 +42,6 @@
     {
       "title": "\"피라미드에 로봇개가\"…장항준이 연출한 이 아파트 광고",
       "url": "https://n.news.naver.com/mnews/article/015/0005371788"
-    },
-    {
-      "title": "포스코이앤씨 '더샵 천안라크원', 보육시설에 빵·쌀 기부",
-      "url": "https://n.news.naver.com/mnews/article/014/0005627107"
     }
   ]
 }
