@@ -1,5 +1,8 @@
 🤖 26년 12월 31일 목요일 AI 뉴스
 
+MS 개발자, 앱 개발을 '잔디 깎기'에 비유..."코딩 기술 거의 쓸모없어"
+https://www.aitimes.com/news/articleView.html?idxno=219078
+
 "중국, 가중치 없이 AI 학습 기술만 훔쳐도 4개월 만에 미국 따라잡아"
 https://www.aitimes.com/news/articleView.html?idxno=219077
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219064
 
 "AI에 어디까지 맡길까"…NIA, '2027년 12대 AI·디지털 트렌드' 전망
 https://www.aitimes.com/news/articleView.html?idxno=219063
-
-오라클, 오픈AI 자체 칩 구매에 21조원 대출 확보...브로드컴, 엔비디아 압박
-https://www.aitimes.com/news/articleView.html?idxno=219062
