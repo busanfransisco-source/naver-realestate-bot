@@ -1,5 +1,11 @@
 🤖 27년 1월 1일 금요일 AI 뉴스
 
+2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다
+https://www.aitimes.com/news/articleView.html?idxno=219080
+
+[신년사] 배경훈 부총리 "프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전"
+https://www.aitimes.com/news/articleView.html?idxno=219079
+
 MS 개발자, 앱 개발을 '잔디 깎기'에 비유..."코딩 기술 거의 쓸모없어"
 https://www.aitimes.com/news/articleView.html?idxno=219078
 
@@ -23,9 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219067
 
 GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구
 https://www.aitimes.com/news/articleView.html?idxno=219065
-
-"중국, 엔비디아 AI 칩 밀수 사실상 묵인"...미국 수출 통제 실효성 도마
-https://www.aitimes.com/news/articleView.html?idxno=219064
-
-"AI에 어디까지 맡길까"…NIA, '2027년 12대 AI·디지털 트렌드' 전망
-https://www.aitimes.com/news/articleView.html?idxno=219063
