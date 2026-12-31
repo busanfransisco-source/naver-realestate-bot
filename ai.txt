@@ -1,5 +1,8 @@
 🤖 27년 1월 1일 금요일 AI 뉴스
 
+'그록 5' 베타 출시...지능 25점 상승하며 "AI 3강" 진입
+https://www.aitimes.com/news/articleView.html?idxno=219081
+
 2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다
 https://www.aitimes.com/news/articleView.html?idxno=219080
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219068
 
 바이트댄스, 첫 월드 모델 출시...가상세계 직접 설계·조종
 https://www.aitimes.com/news/articleView.html?idxno=219067
-
-GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구
-https://www.aitimes.com/news/articleView.html?idxno=219065
