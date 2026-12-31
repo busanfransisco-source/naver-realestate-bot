@@ -1,5 +1,11 @@
 🤖 26년 12월 31일 목요일 AI 뉴스
 
+앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단
+https://www.aitimes.com/news/articleView.html?idxno=219037
+
+스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단
+https://www.aitimes.com/news/articleView.html?idxno=219036
+
 영국 금융당국 "AI 에이전트에 은행 비밀번호 알려주지 말라"
 https://www.aitimes.com/news/articleView.html?idxno=219033
 
@@ -8,6 +14,9 @@ https://www.aitimes.com/news/articleView.html?idxno=219032
 
 채널코퍼레이션, AI 비서 서비스 '모모' 출시
 https://www.aitimes.com/news/articleView.html?idxno=219031
+
+[AI리더의 서가] "묻는 AI에서 일 맡기는 AI로" — 2026년 12월 영풍문고 AI 베스트셀러 10선
+https://www.aitimes.com/news/articleView.html?idxno=219028
 
 텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용
 https://www.aitimes.com/news/articleView.html?idxno=219027
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219025
 
 내년 AI로 ‘대체불가 대한민국’ 가속…4.6조 '프론티어AI 기업' 출범
 https://www.aitimes.com/news/articleView.html?idxno=219023
-
-구글, '차세대 AI 히트작' 찾기...엔지니어 1~2명씩 투입해 신제품 개발
-https://www.aitimes.com/news/articleView.html?idxno=219021
-
-앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화
-https://www.aitimes.com/news/articleView.html?idxno=219020
-
-클릭AI, 공동대표에 닥터나우 장지호 전 대표 선임
-https://www.aitimes.com/news/articleView.html?idxno=219019
