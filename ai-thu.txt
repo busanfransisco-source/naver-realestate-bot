@@ -1,10 +1,25 @@
 🤖 26년 12월 31일 목요일 AI 뉴스
 
+"중국, 가중치 없이 AI 학습 기술만 훔쳐도 4개월 만에 미국 따라잡아"
+https://www.aitimes.com/news/articleView.html?idxno=219077
+
+세계 곳곳서 연말 연쇄 해킹...프랑스 총리 "AI로 사이버 공격 산업화"
+https://www.aitimes.com/news/articleView.html?idxno=219076
+
+중국 생성 AI 이용자 7억1100만명...전체 인구 절반 넘어
+https://www.aitimes.com/news/articleView.html?idxno=219075
+
+세계 농지 1% 활용 시 영농형 태양광 잠재용량 33TW 추산
+https://www.aitimes.com/news/articleView.html?idxno=219070
+
 알리바바, '큐원 이미지 3.5' 출시..."500번 수정해도 원본 유지"
 https://www.aitimes.com/news/articleView.html?idxno=219068
 
 바이트댄스, 첫 월드 모델 출시...가상세계 직접 설계·조종
 https://www.aitimes.com/news/articleView.html?idxno=219067
+
+GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구
+https://www.aitimes.com/news/articleView.html?idxno=219065
 
 "중국, 엔비디아 AI 칩 밀수 사실상 묵인"...미국 수출 통제 실효성 도마
 https://www.aitimes.com/news/articleView.html?idxno=219064
@@ -14,18 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219063
 
 오라클, 오픈AI 자체 칩 구매에 21조원 대출 확보...브로드컴, 엔비디아 압박
 https://www.aitimes.com/news/articleView.html?idxno=219062
-
-화웨이, 연매출 사상 첫 1조위안 돌파 전망...내년 AI 인프라 투자 집중
-https://www.aitimes.com/news/articleView.html?idxno=219061
-
-AI·반도체에 돈 몰렸다…2026년 ETF 순자산 400조 돌파
-https://www.aitimes.com/news/articleView.html?idxno=219060
-
-카카오, AI 에이전트 안전 기준 강화...AI·기술윤리 보고서 발간
-https://www.aitimes.com/news/articleView.html?idxno=219057
-
-미 빅테크 5개사, 2027년 투자 1600조원 전망...나머지 S&P500 기업 합계 추월
-https://www.aitimes.com/news/articleView.html?idxno=219052
-
-오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화
-https://www.aitimes.com/news/articleView.html?idxno=219050
