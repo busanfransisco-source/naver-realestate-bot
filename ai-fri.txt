@@ -1,31 +1,31 @@
-🤖 26년 12월 25일 금요일 AI 뉴스
+🤖 27년 1월 1일 금요일 AI 뉴스
 
-아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의
-https://www.aitimes.com/news/articleView.html?idxno=218873
+MS 개발자, 앱 개발을 '잔디 깎기'에 비유..."코딩 기술 거의 쓸모없어"
+https://www.aitimes.com/news/articleView.html?idxno=219078
 
-"JEPA 해결했다"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어
-https://www.aitimes.com/news/articleView.html?idxno=218872
+"중국, 가중치 없이 AI 학습 기술만 훔쳐도 4개월 만에 미국 따라잡아"
+https://www.aitimes.com/news/articleView.html?idxno=219077
 
-오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용
-https://www.aitimes.com/news/articleView.html?idxno=218871
+세계 곳곳서 연말 연쇄 해킹...프랑스 총리 "AI로 사이버 공격 산업화"
+https://www.aitimes.com/news/articleView.html?idxno=219076
 
-MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러
-https://www.aitimes.com/news/articleView.html?idxno=218870
+중국 생성 AI 이용자 7억1100만명...전체 인구 절반 넘어
+https://www.aitimes.com/news/articleView.html?idxno=219075
 
-애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지
-https://www.aitimes.com/news/articleView.html?idxno=218868
+세계 농지 1% 활용 시 영농형 태양광 잠재용량 33TW 추산
+https://www.aitimes.com/news/articleView.html?idxno=219070
 
-EU AI 과학자문단 "AI의 재귀적 자기개선 막을 국제 협약 필요"
-https://www.aitimes.com/news/articleView.html?idxno=218867
+알리바바, '큐원 이미지 3.5' 출시..."500번 수정해도 원본 유지"
+https://www.aitimes.com/news/articleView.html?idxno=219068
 
-뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지
-https://www.aitimes.com/news/articleView.html?idxno=218866
+바이트댄스, 첫 월드 모델 출시...가상세계 직접 설계·조종
+https://www.aitimes.com/news/articleView.html?idxno=219067
 
-구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위
-https://www.aitimes.com/news/articleView.html?idxno=218865
+GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구
+https://www.aitimes.com/news/articleView.html?idxno=219065
 
-오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
-https://www.aitimes.com/news/articleView.html?idxno=218864
+"중국, 엔비디아 AI 칩 밀수 사실상 묵인"...미국 수출 통제 실효성 도마
+https://www.aitimes.com/news/articleView.html?idxno=219064
 
-코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리
-https://www.aitimes.com/news/articleView.html?idxno=218862
+"AI에 어디까지 맡길까"…NIA, '2027년 12대 AI·디지털 트렌드' 전망
+https://www.aitimes.com/news/articleView.html?idxno=219063
