@@ -1,1 +1,1 @@
-{"forecastDate": "2027-01-01", "attemptedAtKst": "2027-01-01T00:12:32+09:00", "status": "ok"}
+{"forecastDate": "2027-01-02", "attemptedAtKst": "2027-01-02T00:43:48+09:00", "status": "ok"}
