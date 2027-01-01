@@ -1,10 +1,25 @@
 🤖 27년 1월 1일 금요일 AI 뉴스
 
+미 FCC, 스타클라우드의 우주 데이터센터 위성 8만8000개 승인
+https://www.aitimes.com/news/articleView.html?idxno=219092
+
+스포티파이 인기 AI 가수 청취자 반년 새 42%↓...플랫폼도 잇단 제재
+https://www.aitimes.com/news/articleView.html?idxno=219091
+
+엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격
+https://www.aitimes.com/news/articleView.html?idxno=219090
+
 미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행
 https://www.aitimes.com/news/articleView.html?idxno=219088
 
+국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개...학습 GPU 시간 82분의 1
+https://www.aitimes.com/news/articleView.html?idxno=219085
+
 앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단
 https://www.aitimes.com/news/articleView.html?idxno=219084
+
+앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함
+https://www.aitimes.com/news/articleView.html?idxno=219082
 
 '그록 5' 베타 출시...지능 25점 상승하며 "AI 3강" 진입
 https://www.aitimes.com/news/articleView.html?idxno=219081
@@ -14,18 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219080
 
 [신년사] 배경훈 부총리 "프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전"
 https://www.aitimes.com/news/articleView.html?idxno=219079
-
-MS 개발자, 앱 개발을 '잔디 깎기'에 비유..."코딩 기술 거의 쓸모없어"
-https://www.aitimes.com/news/articleView.html?idxno=219078
-
-"중국, 가중치 없이 AI 학습 기술만 훔쳐도 4개월 만에 미국 따라잡아"
-https://www.aitimes.com/news/articleView.html?idxno=219077
-
-세계 곳곳서 연말 연쇄 해킹...프랑스 총리 "AI로 사이버 공격 산업화"
-https://www.aitimes.com/news/articleView.html?idxno=219076
-
-중국 생성 AI 이용자 7억1100만명...전체 인구 절반 넘어
-https://www.aitimes.com/news/articleView.html?idxno=219075
-
-이탈리아 연구진, 영농형 태양광 비교…남향형은 발전량, 수직형은 일사량 확보 유리
-https://www.aitimes.com/news/articleView.html?idxno=219071
