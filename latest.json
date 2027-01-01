@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2027-01-01 20:53:18",
+  "updated_at_kst": "2027-01-01 23:53:22",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "27년 1월 1일 금요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매입",
+      "url": "https://n.news.naver.com/mnews/article/008/0005462832"
+    },
+    {
+      "title": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
+      "url": "https://n.news.naver.com/mnews/article/011/0004698743"
+    },
     {
       "title": "새해 첫 주 ‘20억 로또’ 단지 뜬다…‘반포124’ 5일 일반분양",
       "url": "https://n.news.naver.com/mnews/article/021/0002843940"
@@ -34,14 +42,6 @@
     {
       "title": "\"올해 서울 집값 내린다\"",
       "url": "https://n.news.naver.com/mnews/article/015/0005372248"
-    },
-    {
-      "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
-      "url": "https://n.news.naver.com/mnews/article/009/0005785829"
-    },
-    {
-      "title": "[단독] 175억 고지서를 우편함에 '덜렁'",
-      "url": "https://n.news.naver.com/mnews/article/009/0005785828"
     }
   ]
 }
