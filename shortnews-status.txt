@@ -1,1 +1,1 @@
-{"attemptedAtKst": "2027-01-01T11:59:10.471778+09:00", "status": "ok", "issues": [], "collectionDiagnostics": {"empty_or_rejected_lead": 13}, "budgetExhausted": false}
+{"attemptedAtKst": "2027-01-01T12:20:29.231583+09:00", "status": "ok", "issues": [], "collectionDiagnostics": {"empty_or_rejected_lead": 16}, "budgetExhausted": false}
