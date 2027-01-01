@@ -1,5 +1,14 @@
 🤖 27년 1월 1일 금요일 AI 뉴스
 
+AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현
+https://www.aitimes.com/news/articleView.html?idxno=219104
+
+AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감
+https://www.aitimes.com/news/articleView.html?idxno=219103
+
+xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발
+https://www.aitimes.com/news/articleView.html?idxno=219102
+
 미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어
 https://www.aitimes.com/news/articleView.html?idxno=219098
 
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219092
 
 스포티파이 인기 AI 가수 청취자 반년 새 42%↓...플랫폼도 잇단 제재
 https://www.aitimes.com/news/articleView.html?idxno=219091
-
-엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격
-https://www.aitimes.com/news/articleView.html?idxno=219090
-
-테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반
-https://www.aitimes.com/news/articleView.html?idxno=219089
-
-미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행
-https://www.aitimes.com/news/articleView.html?idxno=219088
