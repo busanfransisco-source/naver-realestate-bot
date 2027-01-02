@@ -1,31 +1,31 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
+세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격
+https://www.aitimes.com/news/articleView.html?idxno=219117
+
+소비자용 SSD 가격 1분기 하락 전망...D램·PC 가격은 상승세
+https://www.aitimes.com/news/articleView.html?idxno=219115
+
 앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수
 https://www.aitimes.com/news/articleView.html?idxno=219114
+
+리플렉션, AI 성능 99% 유지하며 추론 GPU 절반으로 줄여
+https://www.aitimes.com/news/articleView.html?idxno=219113
 
 클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현
 https://www.aitimes.com/news/articleView.html?idxno=219112
 
+아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개
+https://www.aitimes.com/news/articleView.html?idxno=219111
+
+'AI 녹음기' 플라우드 해킹...사용자 녹음·녹취록·AI 요약 노출
+https://www.aitimes.com/news/articleView.html?idxno=219110
+
 오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과
 https://www.aitimes.com/news/articleView.html?idxno=219109
 
+10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론
+https://www.aitimes.com/news/articleView.html?idxno=219108
+
 LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력
 https://www.aitimes.com/news/articleView.html?idxno=219107
-
-중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한
-https://www.aitimes.com/news/articleView.html?idxno=219106
-
-미 민주당 차기 하원의장 "첨단 AI 개발 일시 중단해야"
-https://www.aitimes.com/news/articleView.html?idxno=219105
-
-AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현
-https://www.aitimes.com/news/articleView.html?idxno=219104
-
-AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감
-https://www.aitimes.com/news/articleView.html?idxno=219103
-
-xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발
-https://www.aitimes.com/news/articleView.html?idxno=219102
-
-[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제
-https://www.aitimes.com/news/articleView.html?idxno=219099
