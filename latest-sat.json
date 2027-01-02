@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2027-01-02 09:20:13",
+  "updated_at_kst": "2027-01-02 09:49:04",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "27년 1월 2일 토요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "한 달에 4000만원…지난해 서울 월세 최고가는 '나인원한남'",
+      "url": "https://n.news.naver.com/mnews/article/003/0014419968"
+    },
+    {
+      "title": "中법원, 헝다부동산 파산 선고…채권액 240조원 규모",
+      "url": "https://n.news.naver.com/mnews/article/001/0016532049"
+    },
     {
       "title": "[신년사] 홍지선 국토장관 \"지방이 성장 이끄는 국토 대전환 속도\"",
       "url": "https://n.news.naver.com/mnews/article/088/0001049053"
@@ -34,14 +42,6 @@
     {
       "title": "[분양캘린더] 1월 첫째 주 2083가구 청약…디에이치 반포124 출격",
       "url": "https://n.news.naver.com/mnews/article/421/0009377254"
-    },
-    {
-      "title": "목돈 없어 찾은 2평 고시원…평당 월세는 강남 아파트 웃돈다",
-      "url": "https://n.news.naver.com/mnews/article/421/0009377238"
-    },
-    {
-      "title": "서울 아파트 매매 10건 중 4건 동북권서…GTX·동북선 등 교통망 확충도",
-      "url": "https://n.news.naver.com/mnews/article/119/0003173223"
     }
   ]
 }

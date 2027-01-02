@@ -1,5 +1,8 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
+오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과
+https://www.aitimes.com/news/articleView.html?idxno=219109
+
 LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력
 https://www.aitimes.com/news/articleView.html?idxno=219107
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219096
 
 [신년사] 이정수 플리토 대표 "데이터로 AI 진화 이끌고, 솔루션으로 세계 연결"
 https://www.aitimes.com/news/articleView.html?idxno=219095
-
-[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”
-https://www.aitimes.com/news/articleView.html?idxno=219093
