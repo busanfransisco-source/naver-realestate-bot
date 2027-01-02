@@ -1,5 +1,8 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
+앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수
+https://www.aitimes.com/news/articleView.html?idxno=219114
+
 클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현
 https://www.aitimes.com/news/articleView.html?idxno=219112
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219099
 
 미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어
 https://www.aitimes.com/news/articleView.html?idxno=219098
-
-[신년사] 허양호 베스핀글로벌 대표 "AI 성과 증명의 해...실행형 AX 파트너로"
-https://www.aitimes.com/news/articleView.html?idxno=219097
