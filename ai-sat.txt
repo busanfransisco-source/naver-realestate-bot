@@ -1,5 +1,8 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
+'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여
+https://www.aitimes.com/news/articleView.html?idxno=219119
+
 세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격
 https://www.aitimes.com/news/articleView.html?idxno=219117
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219109
 
 10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론
 https://www.aitimes.com/news/articleView.html?idxno=219108
-
-LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력
-https://www.aitimes.com/news/articleView.html?idxno=219107
