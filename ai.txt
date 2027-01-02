@@ -1,5 +1,8 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
+LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력
+https://www.aitimes.com/news/articleView.html?idxno=219107
+
 AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현
 https://www.aitimes.com/news/articleView.html?idxno=219104
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219095
 
 [신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”
 https://www.aitimes.com/news/articleView.html?idxno=219093
-
-미 FCC, 스타클라우드의 우주 데이터센터 위성 8만8000개 승인
-https://www.aitimes.com/news/articleView.html?idxno=219092
