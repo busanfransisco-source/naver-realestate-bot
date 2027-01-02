@@ -1,31 +1,31 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
-알리바바, '큐원 이미지 3.5' 출시..."500번 수정해도 원본 유지"
-https://www.aitimes.com/news/articleView.html?idxno=219068
+앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수
+https://www.aitimes.com/news/articleView.html?idxno=219114
 
-AI로 닷새 만에 만든 103분짜리 '귀멸의 칼날'...소니, 저작권 신고로 삭제
-https://www.aitimes.com/news/articleView.html?idxno=218999
+클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현
+https://www.aitimes.com/news/articleView.html?idxno=219112
 
-클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공
-https://www.aitimes.com/news/articleView.html?idxno=218905
+오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과
+https://www.aitimes.com/news/articleView.html?idxno=219109
 
-MS 개발자, 앱 개발을 '잔디 깎기'에 비유..."코딩 기술 거의 쓸모없어"
-https://www.aitimes.com/news/articleView.html?idxno=219078
+LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력
+https://www.aitimes.com/news/articleView.html?idxno=219107
 
-엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개
-https://www.aitimes.com/news/articleView.html?idxno=218894
+중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한
+https://www.aitimes.com/news/articleView.html?idxno=219106
 
-'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생
-https://www.aitimes.com/news/articleView.html?idxno=218931
+미 민주당 차기 하원의장 "첨단 AI 개발 일시 중단해야"
+https://www.aitimes.com/news/articleView.html?idxno=219105
 
-수년 걸려 만든 앱도 AI가 순식간에 복제...개발자들 '소프트웨어 종말론'
-https://www.aitimes.com/news/articleView.html?idxno=218963
+AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현
+https://www.aitimes.com/news/articleView.html?idxno=219104
 
-'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발
-https://www.aitimes.com/news/articleView.html?idxno=218932
+AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감
+https://www.aitimes.com/news/articleView.html?idxno=219103
 
-구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개
-https://www.aitimes.com/news/articleView.html?idxno=218989
+xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발
+https://www.aitimes.com/news/articleView.html?idxno=219102
 
-스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단
-https://www.aitimes.com/news/articleView.html?idxno=219036
+[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제
+https://www.aitimes.com/news/articleView.html?idxno=219099
