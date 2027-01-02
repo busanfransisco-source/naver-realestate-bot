@@ -1,8 +1,16 @@
 {
-  "updated_at_kst": "2027-01-02 11:16:19",
+  "updated_at_kst": "2027-01-02 11:47:26",
   "source": "https://news.naver.com/breakingnews/section/101/260",
   "headline": "27년 1월 2일 토요일 부동산 주요뉴스",
   "articles": [
+    {
+      "title": "월세만 1년에 무려 ‘4억8000만원’…서울 최고가 찍은 아파트 어디길래",
+      "url": "https://n.news.naver.com/mnews/article/011/0004698809"
+    },
+    {
+      "title": "올해 강남 급매 늘고 내년엔 잠긴다? 종부세보다 큰 변수 ‘장특공 축소’ [2027 주택시장 전망]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002744335"
+    },
     {
       "title": "‘양극화’ 심화된 2026년 정비사업…내년 전망은[똑똑한부동산]",
       "url": "https://n.news.naver.com/mnews/article/018/0006433811"
@@ -34,14 +42,6 @@
     {
       "title": "[신년사] 홍지선 국토장관 \"지방이 성장 이끄는 국토 대전환 속도\"",
       "url": "https://n.news.naver.com/mnews/article/088/0001049053"
-    },
-    {
-      "title": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
-      "url": "https://n.news.naver.com/mnews/article/001/0016532031"
-    },
-    {
-      "title": "전기차 충전, 집 멀티탭에 꽂았다간 불난다…30분 만에 연기",
-      "url": "https://n.news.naver.com/mnews/article/003/0014419940"
     }
   ]
 }
