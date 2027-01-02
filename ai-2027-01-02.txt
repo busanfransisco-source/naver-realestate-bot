@@ -1,5 +1,8 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
+클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현
+https://www.aitimes.com/news/articleView.html?idxno=219112
+
 오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과
 https://www.aitimes.com/news/articleView.html?idxno=219109
 
@@ -26,6 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219097
 
 [신년사] 엑스엘에이트 "AI 통번역, 정확도 넘어 사용성...아시아 공략"
 https://www.aitimes.com/news/articleView.html?idxno=219096
-
-[신년사] 이정수 플리토 대표 "데이터로 AI 진화 이끌고, 솔루션으로 세계 연결"
-https://www.aitimes.com/news/articleView.html?idxno=219095
