@@ -1,7 +1,16 @@
 🤖 27년 1월 2일 토요일 AI 뉴스
 
+머스크 "그록으로 경쟁 AI 개발 허용"...증류는 금지
+https://www.aitimes.com/news/articleView.html?idxno=219121
+
+"AI 시대 유토피아와 디스토피아 가르는 것은 부의 분배"
+https://www.aitimes.com/news/articleView.html?idxno=219120
+
 '확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여
 https://www.aitimes.com/news/articleView.html?idxno=219119
+
+LG CNS, 사이버침해 여파 지속...LG AI연구원도 임직원 개인정보 유출
+https://www.aitimes.com/news/articleView.html?idxno=219118
 
 세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격
 https://www.aitimes.com/news/articleView.html?idxno=219117
@@ -20,12 +29,3 @@ https://www.aitimes.com/news/articleView.html?idxno=219112
 
 아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개
 https://www.aitimes.com/news/articleView.html?idxno=219111
-
-'AI 녹음기' 플라우드 해킹...사용자 녹음·녹취록·AI 요약 노출
-https://www.aitimes.com/news/articleView.html?idxno=219110
-
-오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과
-https://www.aitimes.com/news/articleView.html?idxno=219109
-
-10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론
-https://www.aitimes.com/news/articleView.html?idxno=219108
